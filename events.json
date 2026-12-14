@@ -23,7 +23,7 @@
    "access": "Paid; early bird from £14; 2-for-1 for students on Fridays",
    "date": "2026-10-01",
    "domains": [
-    "China & SEA",
+    "Asia-Pacific",
     "History & exhibitions"
    ],
    "endDate": "2027-01-31",
@@ -81,7 +81,7 @@
    "date": "2026-12-14",
    "domains": [
     "Geopolitics",
-    "China & SEA"
+    "Asia-Pacific"
    ],
    "format": "Talk on China’s nuclear capabilities, posture and diplomacy",
    "kind": "event",
@@ -99,7 +99,7 @@
    "date": "2026-12-14",
    "domains": [
     "Geopolitics",
-    "China & SEA"
+    "Asia-Pacific"
    ],
    "end": "15:00",
    "format": "Guest lecture",
@@ -410,7 +410,7 @@
   {
    "date": "2027-01-11",
    "domains": [
-    "China & SEA",
+    "Asia-Pacific",
     "Geopolitics"
    ],
    "format": "Book talk",
@@ -428,7 +428,7 @@
    "date": "2027-01-12",
    "domains": [
     "Dev Econ & Econ History",
-    "China & SEA"
+    "Asia-Pacific"
    ],
    "end": "13:00",
    "format": "Small seminar",
@@ -538,7 +538,7 @@
   {
    "date": "2027-01-18",
    "domains": [
-    "China & SEA"
+    "Asia-Pacific"
    ],
    "end": "13:15",
    "format": "Lunchtime book launch",
@@ -630,7 +630,7 @@
    "date": "2027-01-20",
    "domains": [
     "Geopolitics",
-    "China & SEA"
+    "Asia-Pacific"
    ],
    "format": "Book talk",
    "kind": "event",
@@ -753,7 +753,7 @@
   {
    "date": "2027-01-25",
    "domains": [
-    "China & SEA"
+    "Asia-Pacific"
    ],
    "end": "18:15",
    "format": "Book launch (Islamic Indonesia)",
@@ -770,7 +770,7 @@
   {
    "date": "2027-01-25",
    "domains": [
-    "China & SEA",
+    "Asia-Pacific",
     "Dev Econ & Econ History"
    ],
    "format": "Book talk",
@@ -964,7 +964,7 @@
    "domains": [
     "Geopolitics",
     "Dev Econ & Econ History",
-    "China & SEA",
+    "Asia-Pacific",
     "Climate & environment"
    ],
    "format": "Talk",
