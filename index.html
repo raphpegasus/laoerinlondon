@@ -12,12 +12,19 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&display=swap" rel="stylesheet">
 <style>
+/* ---------- tokens ---------- */
 :root {
-  --bg: #eceff3; --surface: #ffffff; --surface-2: #f4f6f9; --ink: #17202e; --muted: #576172;
-  --line: #d3d9e1; --accent: #1f4e9e; --warn: #8a5a00; --clash: #a3263a; --clash-bg: #fde7ea;
-  --t-geo: #b4343f; --t-china: #1d7a62; --t-econ: #9a6812; --t-phil: #6a4ba6; --t-hist: #2d6a98;
-  --t-tech: #0a7a96; --t-law: #8b4a2b; --t-clim: #4a7d22; --t-arts: #b02e6c; --t-behav: #b4520c;
+  --bg: #eceff3; --surface: #ffffff; --surface-2: #f3f5f8; --surface-3: #e6eaf0;
+  --ink: #17202e; --muted: #4c5667; --faint: #6f7a8a; --line: #d3d9e1;
+  --accent: #1f4e9e; --accent-ink: #ffffff;
+  --warn: #7a4f00; --warn-bg: #fff3d6; --clash: #a3263a; --clash-bg: #fde7ea; --note-bg: #edf0f5;
+  --t-geo: #b4343f; --t-china: #1d7a62; --t-econ: #946510; --t-behav: #b4520c; --t-phil: #6a4ba6;
+  --t-hist: #2d6a98; --t-tech: #3b4fd1; --t-law: #7a5a2c; --t-clim: #4a7d22; --t-arts: #b02e6c;
+  --fs-body: 1rem; --fs-meta: 0.92rem; --fs-small: 0.85rem;
+  --sp-1: 4px; --sp-2: 8px; --sp-3: 12px; --sp-4: 16px; --sp-5: 24px;
+  --radius: 8px;
   --hour: 46px;
+  --bar-h: 64px;
   color-scheme: light;
   box-sizing: border-box;
   padding-top: env(safe-area-inset-top, 0px);
@@ -25,173 +32,292 @@
 }
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #11161e; --surface: #19212c; --surface-2: #1f2834; --ink: #e6eaf0; --muted: #9aa5b4;
-    --line: #2d3746; --accent: #93b6f3; --warn: #f0c46a; --clash: #ff8c9c; --clash-bg: #41202a;
-    --t-geo: #e57a84; --t-china: #5cc3a5; --t-econ: #dcab4f; --t-phil: #ab8ee3; --t-hist: #73aedb;
-    --t-tech: #4cc3df; --t-law: #d79470; --t-clim: #8fc565; --t-arts: #ec7bb0; --t-behav: #f39a5a;
+    --bg: #11161e; --surface: #19212c; --surface-2: #1f2834; --surface-3: #283344;
+    --ink: #e8ecf2; --muted: #b1bbc8; --faint: #8b96a6; --line: #2f3a4a;
+    --accent: #93b6f3; --accent-ink: #0f1620;
+    --warn: #f2c76e; --warn-bg: #2f2711; --clash: #ff97a5; --clash-bg: #3d1f28; --note-bg: #1c2531;
+    --t-geo: #ef7a82; --t-china: #4fc59e; --t-econ: #e0b04a; --t-behav: #f08a4b; --t-phil: #b392f0;
+    --t-hist: #6cb4ee; --t-tech: #8ea2ff; --t-law: #d9c7a1; --t-clim: #a3d65c; --t-arts: #f07ab8;
     color-scheme: dark;
   }
 }
 *, *::before, *::after { box-sizing: inherit; }
-body { margin: 0; background: var(--bg); color: var(--ink); font-family: "Archivo", "Helvetica Neue", Arial, system-ui, sans-serif; font-size: 16px; line-height: 1.5; -webkit-font-smoothing: antialiased; }
+html { scroll-padding-top: calc(env(safe-area-inset-top, 0px) + var(--bar-h) + 12px); }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: "Archivo", "Helvetica Neue", Arial, system-ui, sans-serif; font-size: var(--fs-body); line-height: 1.5; -webkit-font-smoothing: antialiased; }
 body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg); }
 a { color: var(--accent); }
-button, input { font: inherit; color: inherit; }
+button, input, select { font: inherit; color: inherit; }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+[hidden] { display: none !important; }
 
-.masthead { padding: 34px 20px 16px; }
+/* ---------- shared controls ---------- */
+.ctl {
+  display: inline-flex; align-items: center; gap: 7px;
+  padding: 7px 12px; border: 1px solid var(--line); border-radius: var(--radius);
+  background: var(--surface); color: var(--ink); cursor: pointer; font-size: var(--fs-meta); font-weight: 600;
+  text-decoration: none; line-height: 1.2;
+}
+.ctl:hover { background: var(--surface-2); border-color: var(--faint); }
+.ctl:active { background: var(--surface-3); }
+.ctl[aria-pressed="true"], .ctl[aria-current="page"], .ctl[aria-checked="true"] { background: var(--ink); border-color: var(--ink); color: var(--bg); }
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; background: var(--surface); }
+.seg .ctl { border: 0; border-radius: 0; }
+.seg .ctl + .ctl { border-left: 1px solid var(--line); }
+.linkish { background: none; border: 0; padding: 4px 2px; color: var(--accent); text-decoration: underline; cursor: pointer; font-size: var(--fs-meta); }
+.linkish:hover { text-decoration-thickness: 2px; }
+
+/* ---------- masthead ---------- */
+.masthead { padding: 34px 20px 14px; }
 .masthead h1 { margin: 0; font-stretch: 66%; font-weight: 800; font-size: clamp(2.6rem, 7vw, 4.8rem); line-height: 0.92; letter-spacing: -0.01em; }
 .masthead p { margin: 10px 0 0; color: var(--muted); max-width: 62ch; }
+.masthead .updated { font-size: var(--fs-small); color: var(--faint); margin-top: 6px; }
 
-.bar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--bg); border-bottom: 1px solid var(--line); padding: 10px 0; }
-.bar .wrap { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
-.tabs { display: inline-flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: var(--surface); }
-.tabs a { padding: 8px 16px; text-decoration: none; color: var(--ink); font-weight: 600; font-size: 0.95rem; }
-.tabs a + a { border-left: 1px solid var(--line); }
-.tabs a[aria-current="page"] { background: var(--ink); color: var(--bg); }
-.search { flex: 1 1 220px; min-width: 0; padding: 8px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
+/* ---------- sticky bar ---------- */
+.bar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 6; background: var(--bg); border-bottom: 1px solid var(--line); }
+.bar-row { display: flex; flex-wrap: wrap; gap: var(--sp-2) var(--sp-3); align-items: center; padding-top: 10px; padding-bottom: 10px; }
+.search { flex: 1 1 200px; min-width: 0; padding: 8px 12px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
+.search:hover { border-color: var(--faint); }
+.minscore { display: inline-flex; align-items: center; gap: var(--sp-2); }
+.minscore > span { font-size: var(--fs-small); color: var(--muted); font-weight: 600; }
+.monthnav { display: flex; gap: var(--sp-2); overflow-x: auto; padding-bottom: 10px; scrollbar-width: thin; }
+.monthnav .ctl { flex: 0 0 auto; padding: 5px 11px; font-size: var(--fs-small); }
+.monthnav .ctl b { font-weight: 700; margin-left: 4px; color: inherit; opacity: 0.75; }
+.monthnav .ctl[aria-current="true"] { background: var(--ink); border-color: var(--ink); color: var(--bg); }
 
-.filters { padding: 10px 0 0; }
+/* ---------- filters ---------- */
+.filters { padding: 12px 0 0; }
 .filters summary { cursor: pointer; font-weight: 600; padding: 4px 0; width: max-content; }
-.filters .row { display: flex; flex-wrap: wrap; gap: 8px 10px; align-items: center; margin-top: 10px; }
-.chip { display: inline-flex; align-items: center; gap: 7px; padding: 5px 11px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); cursor: pointer; font-size: 0.9rem; }
-.chip .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--c, var(--muted)); }
+.filters .row { display: flex; flex-wrap: wrap; gap: var(--sp-2); align-items: center; margin-top: 10px; }
+.filters .row-label { font-size: var(--fs-small); color: var(--muted); width: 100%; margin: 6px 0 -4px; }
+.chip { display: inline-flex; align-items: center; gap: 7px; padding: 5px 11px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); cursor: pointer; font-size: var(--fs-small); }
+.chip:hover { border-color: var(--faint); background: var(--surface-2); }
+.chip .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--c, var(--faint)); }
 .chip[aria-pressed="true"] { background: var(--c, var(--ink)); border-color: var(--c, var(--ink)); color: var(--bg); font-weight: 600; }
 .chip[aria-pressed="true"] .dot { background: var(--bg); }
-.toggle { display: inline-flex; align-items: center; gap: 6px; font-size: 0.92rem; cursor: pointer; padding: 4px 2px; }
+.toggle { display: inline-flex; align-items: center; gap: 6px; font-size: var(--fs-meta); cursor: pointer; padding: 4px 2px; }
 .toggle input { width: 16px; height: 16px; accent-color: var(--accent); }
-.linkish { background: none; border: 0; padding: 4px 2px; color: var(--accent); text-decoration: underline; cursor: pointer; font-size: 0.92rem; }
-.hint { margin: 14px 0 0; color: var(--muted); font-size: 0.92rem; }
+.hint { margin: 12px 0 0; color: var(--muted); font-size: var(--fs-small); }
 
-.onnow { margin-top: 24px; }
-h2.section { font-stretch: 70%; font-weight: 700; font-size: 1.6rem; margin: 0 0 12px; line-height: 1.1; }
-.onnow-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; list-style: none; margin: 0; padding: 0; }
-.exh { background: var(--surface); border-left: 5px solid var(--c, var(--line)); padding: 12px 14px; border-radius: 2px 8px 8px 2px; }
-.exh h3 { margin: 6px 0 0; font-size: 1.05rem; line-height: 1.3; }
-.exh p { margin: 4px 0 0; color: var(--muted); font-size: 0.92rem; }
+/* ---------- section headings ---------- */
+h2.section { font-stretch: 70%; font-weight: 700; font-size: 1.6rem; margin: 0 0 var(--sp-3); line-height: 1.1; }
+.onnow { margin-top: var(--sp-5); }
+.onnow-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: var(--sp-3); list-style: none; margin: 0; padding: 0; }
 
-.month-h { margin: 40px 0 0; padding-bottom: 6px; border-bottom: 3px solid var(--ink); font-stretch: 70%; font-weight: 700; font-size: clamp(1.8rem, 4vw, 2.6rem); line-height: 1.1; }
-.day { display: grid; grid-template-columns: 6.5rem 1fr; gap: 0 24px; padding: 18px 0; border-bottom: 1px solid var(--line); }
-.rail { position: sticky; top: calc(env(safe-area-inset-top, 0px) + 72px); align-self: start; display: flex; flex-direction: column; line-height: 1; }
-.rail .dow { font-weight: 600; font-size: 0.95rem; color: var(--muted); }
+.month { margin-top: 36px; }
+.month-h { margin: 0; }
+.month-toggle {
+  width: 100%; display: flex; align-items: baseline; gap: var(--sp-3); flex-wrap: wrap;
+  background: none; border: 0; border-bottom: 3px solid var(--ink); padding: 0 0 6px; cursor: pointer; text-align: left;
+}
+.month-toggle .m-name { font-stretch: 70%; font-weight: 700; font-size: clamp(1.8rem, 4vw, 2.6rem); line-height: 1.1; }
+.month-toggle .m-sum { font-size: var(--fs-meta); color: var(--muted); }
+.month-toggle .m-caret { margin-left: auto; font-size: var(--fs-meta); color: var(--muted); font-weight: 600; }
+.month-toggle:hover .m-caret { color: var(--ink); }
+.month-collapsed { padding: var(--sp-3) 0 0; color: var(--muted); font-size: var(--fs-meta); }
+
+/* ---------- day groups ---------- */
+.day { display: grid; grid-template-columns: 6.5rem 1fr; gap: 0 var(--sp-5); padding: 18px 0; border-bottom: 1px solid var(--line); }
+.rail { position: sticky; top: calc(env(safe-area-inset-top, 0px) + var(--bar-h) + 12px); align-self: start; display: flex; flex-direction: column; line-height: 1; }
+.rail .dow { font-weight: 600; font-size: var(--fs-meta); color: var(--muted); }
 .rail .dnum { font-stretch: 62%; font-weight: 800; font-size: 4.2rem; line-height: 0.9; font-variant-numeric: tabular-nums; letter-spacing: -0.02em; }
-.rail .mon { font-size: 0.95rem; color: var(--muted); }
-.rail .today { margin-top: 6px; font-size: 0.8rem; font-weight: 700; color: var(--accent); }
-.events { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+.rail .mon { font-size: var(--fs-meta); color: var(--muted); }
+.rail .today { margin-top: 6px; font-size: var(--fs-small); font-weight: 700; color: var(--accent); }
+.events { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: var(--sp-3); }
 
-.card { display: grid; grid-template-columns: 6px 1fr; background: var(--surface); border-radius: 2px 8px 8px 2px; overflow: hidden; }
+/* ---------- event card ---------- */
+.card { display: grid; grid-template-columns: 6px 1fr; background: var(--surface); border-radius: 2px var(--radius) var(--radius) 2px; overflow: hidden; }
 .card.past { opacity: 0.6; }
 .spine { display: flex; flex-direction: column; }
 .spine span { flex: 1; background: var(--c); }
-.card-body { padding: 12px 16px 14px; min-width: 0; }
-.card-head { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; }
-.time { font-weight: 700; font-stretch: 85%; font-variant-numeric: tabular-nums; font-size: 1.02rem; }
+.card-body { padding: 14px 18px 14px; min-width: 0; display: flex; flex-direction: column; gap: 10px; }
+.card-top { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; }
+.time { font-weight: 700; font-stretch: 85%; font-variant-numeric: tabular-nums; font-size: 1.05rem; }
 .time.tbc { color: var(--muted); font-weight: 600; }
+.score { display: inline-flex; align-items: center; gap: 6px; font-size: var(--fs-small); font-weight: 700; color: var(--muted); font-variant-numeric: tabular-nums; }
+.score.must { color: var(--accent); }
 .pips { display: inline-flex; gap: 3px; align-items: center; }
-.pips i { width: 9px; height: 9px; border: 1.5px solid var(--ink); border-radius: 2px; }
-.pips i.on { background: var(--ink); }
-.badge { font-size: 0.78rem; font-weight: 700; padding: 2px 8px; border-radius: 999px; background: var(--surface-2); color: var(--muted); border: 1px solid var(--line); }
+.pips i { width: 8px; height: 8px; border: 1.5px solid currentColor; border-radius: 2px; }
+.pips i.on { background: currentColor; }
+.badge { font-size: 0.8rem; font-weight: 700; padding: 2px 8px; border-radius: 999px; background: var(--surface-2); color: var(--muted); border: 1px solid var(--line); line-height: 1.4; }
 .badge.clash { background: var(--clash-bg); color: var(--clash); border-color: transparent; }
-.badge.type { color: var(--ink); }
-.card h3 { margin: 6px 0 2px; font-size: 1.12rem; line-height: 1.3; font-weight: 650; max-width: 62ch; }
-.card h3 a, .exh h3 a { color: inherit; text-decoration-color: var(--line); text-underline-offset: 3px; }
-.card h3 a:hover, .exh h3 a:hover { text-decoration-color: currentColor; }
-.org { margin: 0; color: var(--muted); font-size: 0.95rem; }
-.themes-line { display: inline-flex; flex-wrap: wrap; gap: 2px 12px; font-size: 0.85rem; font-weight: 600; margin-left: 8px; }
-.themes-line span { color: var(--c); }
-.facts { margin: 8px 0 0; display: grid; grid-template-columns: max-content 1fr; gap: 3px 12px; font-size: 0.93rem; max-width: 72ch; }
-.facts dt { color: var(--muted); }
-.facts dd { margin: 0; min-width: 0; overflow-wrap: anywhere; }
-.why { margin: 10px 0 0; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: 0.82rem; }
-.why > span:first-child { color: var(--muted); font-weight: 600; margin-right: 2px; }
-.part { padding: 1px 8px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface-2); font-weight: 600; }
-.part.zero { color: var(--muted); font-weight: 500; }
-.why-note { margin: 4px 0 0; font-size: 0.85rem; color: var(--muted); max-width: 72ch; }
 .badge.tbc { color: var(--warn); }
 .badge.soon { background: var(--clash-bg); color: var(--clash); border-color: transparent; }
-.check { margin: 8px 0 0; font-size: 0.88rem; color: var(--warn); max-width: 72ch; }
-.overlap { margin: 6px 0 0; font-size: 0.88rem; color: var(--clash); max-width: 72ch; }
+.card-head h3, .exh h3 { margin: 0; font-size: 1.15rem; line-height: 1.3; font-weight: 700; max-width: 62ch; }
+.card-head h3 a, .exh h3 a { color: inherit; text-decoration-color: var(--line); text-underline-offset: 3px; }
+.card-head h3 a:hover, .exh h3 a:hover { text-decoration-color: currentColor; }
+.org { margin: 4px 0 0; font-size: var(--fs-meta); color: var(--muted); }
+.themes-line { display: inline-flex; flex-wrap: wrap; gap: 2px 10px; margin-left: 8px; font-size: var(--fs-small); font-weight: 600; }
+.themes-line span { color: var(--c); }
+.facts { margin: 0; display: grid; grid-template-columns: max-content 1fr; gap: 4px 14px; font-size: var(--fs-meta); max-width: 72ch; }
+.facts dt { color: var(--muted); }
+.facts dd { margin: 0; min-width: 0; overflow-wrap: anywhere; }
 
-.cal-nav { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 24px 0 14px; }
+/* editorial annotations: visually distinct from event facts */
+.annots { display: flex; flex-direction: column; gap: 6px; }
+.annot { margin: 0; padding: 5px 10px; border-left: 3px solid var(--faint); background: var(--note-bg); border-radius: 0 6px 6px 0; font-size: var(--fs-small); max-width: 72ch; }
+.annot b { font-weight: 700; margin-right: 4px; }
+.annot.clash { border-left-color: var(--clash); color: var(--clash); background: var(--clash-bg); }
+.annot.check { border-left-color: var(--warn); color: var(--warn); background: var(--warn-bg); }
+.annot.inferred { color: var(--muted); font-style: italic; }
+
+.more { border-top: 1px solid var(--line); padding-top: 8px; }
+.more summary { cursor: pointer; font-size: var(--fs-small); font-weight: 600; color: var(--muted); width: max-content; padding: 2px 0; }
+.more summary:hover { color: var(--ink); }
+.more[open] summary { margin-bottom: 8px; }
+.more-body { display: flex; flex-direction: column; gap: 8px; }
+.why { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: var(--fs-small); }
+.part { padding: 1px 8px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface-2); font-weight: 600; }
+.part.zero { color: var(--faint); font-weight: 500; }
+
+/* exhibitions */
+.exh { background: var(--surface); border-left: 5px solid var(--c, var(--line)); padding: 14px 16px; border-radius: 2px var(--radius) var(--radius) 2px; display: flex; flex-direction: column; gap: 8px; }
+.exh p { margin: 0; color: var(--muted); font-size: var(--fs-meta); }
+
+/* ---------- calendar shared ---------- */
+.cal-nav { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-2) 10px; margin: var(--sp-5) 0 14px; }
 .cal-nav h2 { margin: 0 auto 0 0; font-stretch: 70%; font-weight: 700; font-size: clamp(1.6rem, 4vw, 2.2rem); line-height: 1.1; }
-.btn { padding: 7px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); cursor: pointer; font-size: 0.92rem; }
-.scroll { overflow-x: auto; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
-
-.wk { display: grid; grid-template-columns: 52px repeat(7, minmax(112px, 1fr)); min-width: 840px; }
-.wk-h { padding: 8px 8px 6px; border-bottom: 1px solid var(--line); border-left: 1px solid var(--line); line-height: 1.1; }
-.wk-h b { display: block; font-stretch: 66%; font-weight: 800; font-size: 1.7rem; }
-.wk-h span { color: var(--muted); font-size: 0.85rem; }
-.wk-h.is-today b { color: var(--accent); }
-.wk-corner { border-bottom: 1px solid var(--line); }
-.wk-allday-label, .wk-gutter { font-size: 0.72rem; color: var(--muted); padding: 4px 6px; text-align: right; }
-.wk-allday { border-left: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 4px; display: flex; flex-direction: column; gap: 4px; min-height: 30px; }
-.wk-gutter { position: relative; height: calc(var(--hour) * 14); padding: 0; }
-.wk-gutter span { position: absolute; right: 6px; transform: translateY(-50%); }
-.wk-col { position: relative; height: calc(var(--hour) * 14); border-left: 1px solid var(--line);
-  background-image: repeating-linear-gradient(to bottom, var(--line) 0, var(--line) 1px, transparent 1px, transparent var(--hour)); }
-.wk-col.is-past, .wk-allday.is-past { background-color: var(--surface-2); }
-.blk { position: absolute; overflow: hidden; text-align: left; border: 0; border-left: 4px solid var(--c, var(--muted)); border-radius: 3px 6px 6px 3px; background: var(--surface-2); padding: 3px 6px; font-size: 0.78rem; line-height: 1.25; cursor: pointer; box-shadow: inset 0 0 0 1px var(--line); }
-.blk.clash { box-shadow: inset 0 0 0 1.5px var(--clash); }
-.blk b { display: block; font-variant-numeric: tabular-nums; }
-.blk[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
-.chipev { display: block; width: 100%; text-align: left; border: 0; border-left: 4px solid var(--c, var(--muted)); background: var(--surface-2); border-radius: 3px 6px 6px 3px; padding: 3px 6px; font-size: 0.76rem; line-height: 1.25; cursor: pointer; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.chipev[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
-.panel { margin-top: 16px; }
+.scroll { overflow-x: auto; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 10px 0 0; font-size: var(--fs-small); color: var(--muted); }
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+.panel { margin-top: var(--sp-4); }
 .panel .events { margin-top: 10px; }
 
+/* ---------- week grid ---------- */
+.wk { display: grid; grid-template-columns: 64px repeat(7, minmax(116px, 1fr)); min-width: 880px; }
+.wk-h { padding: 8px 8px 6px; border-bottom: 1px solid var(--line); border-left: 1px solid var(--line); line-height: 1.1; }
+.wk-h b { display: block; font-stretch: 66%; font-weight: 800; font-size: 1.7rem; }
+.wk-h span { color: var(--muted); font-size: var(--fs-small); }
+.wk-h .cnt { display: block; margin-top: 2px; }
+.wk-h.is-today b { color: var(--accent); }
+.wk-corner { border-bottom: 1px solid var(--line); }
+.wk-label { font-size: 0.78rem; color: var(--muted); padding: 6px; text-align: right; line-height: 1.2; }
+.wk-eve, .wk-allday { border-left: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 4px; display: flex; flex-direction: column; gap: 4px; min-height: 34px; }
+.wk-eve { background: var(--surface-2); }
+.wk-eve .free { font-size: 0.8rem; color: var(--faint); padding: 3px 4px; }
+.wk-gutter { position: relative; height: calc(var(--hour) * 14); }
+.wk-gutter span { position: absolute; right: 6px; transform: translateY(-50%); font-size: 0.78rem; color: var(--muted); }
+.wk-col { position: relative; height: calc(var(--hour) * 14); border-left: 1px solid var(--line);
+  background-image: repeating-linear-gradient(to bottom, var(--line) 0, var(--line) 1px, transparent 1px, transparent var(--hour)); }
+.wk-col::after { content: ""; position: absolute; left: 0; right: 0; top: calc(var(--hour) * 9); bottom: 0; background: var(--surface-2); opacity: 0.55; pointer-events: none; z-index: 0; }
+.wk-col.is-past, .wk-allday.is-past { background-color: var(--surface-2); }
+.blk { position: absolute; z-index: 1; overflow: hidden; text-align: left; border: 0; border-left: 4px solid var(--c, var(--faint)); border-radius: 3px 6px 6px 3px; background: var(--surface); padding: 3px 6px; font-size: 0.8rem; line-height: 1.25; cursor: pointer; box-shadow: inset 0 0 0 1px var(--line); }
+.blk:hover { background: var(--surface-2); }
+.blk.must { font-weight: 700; box-shadow: inset 0 0 0 1.5px var(--accent); }
+.blk.clash { box-shadow: inset 0 0 0 1.5px var(--clash); }
+.blk.must.clash { box-shadow: inset 0 0 0 1.5px var(--clash), inset 0 0 0 3px var(--accent); }
+.blk b { display: block; font-variant-numeric: tabular-nums; }
+.blk[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+.chipev { display: block; width: 100%; text-align: left; border: 0; border-left: 4px solid var(--c, var(--faint)); background: var(--surface); border-radius: 3px 6px 6px 3px; padding: 3px 6px; font-size: 0.8rem; line-height: 1.25; cursor: pointer; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; box-shadow: inset 0 0 0 1px var(--line); }
+.chipev:hover { background: var(--surface-2); }
+.chipev.must { font-weight: 700; }
+.chipev[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+
+/* ---------- week agenda ---------- */
+.agenda-day { padding: var(--sp-4) 0; border-bottom: 1px solid var(--line); }
+.agenda-h { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; margin: 0 0 10px; }
+.agenda-h b { font-stretch: 70%; font-weight: 800; font-size: 1.5rem; }
+.agenda-h .is-today { color: var(--accent); }
+.agenda-h span { font-size: var(--fs-meta); color: var(--muted); }
+.agenda-h .pick { color: var(--ink); }
+.overlap-group { border: 1.5px solid var(--clash); border-radius: var(--radius); padding: 10px; display: flex; flex-direction: column; gap: 10px; }
+.overlap-group > p { margin: 0; font-size: var(--fs-small); font-weight: 700; color: var(--clash); }
+.agenda-empty { color: var(--faint); font-size: var(--fs-meta); margin: 0; }
+
+/* ---------- month grid ---------- */
 .mo { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); }
-.mo-dow { padding: 6px 8px; font-size: 0.85rem; font-weight: 600; color: var(--muted); border-bottom: 1px solid var(--line); }
-.mo-cell { min-height: 112px; border-top: 1px solid var(--line); border-left: 1px solid var(--line); padding: 4px; display: flex; flex-direction: column; gap: 3px; min-width: 0; background: var(--surface); cursor: pointer; text-align: left; border-right: 0; border-bottom: 0; border-radius: 0; }
+.mo-dow { padding: 6px 8px; font-size: var(--fs-small); font-weight: 600; color: var(--muted); border-bottom: 1px solid var(--line); }
+.mo-cell { min-height: 118px; border: 0; border-top: 1px solid var(--line); border-left: 1px solid var(--line); padding: 6px; display: flex; flex-direction: column; gap: 5px; min-width: 0; background: var(--surface); cursor: pointer; text-align: left; border-radius: 0; }
 .mo-cell:nth-child(7n+1) { border-left: 0; }
-.mo-cell.out { background: var(--surface-2); color: var(--muted); }
-.mo-cell.is-past .mo-ev { opacity: 0.55; }
-.mo-cell[aria-pressed="true"] { box-shadow: inset 0 0 0 2px var(--accent); }
-.mo-num { font-stretch: 70%; font-weight: 800; font-size: 1.25rem; line-height: 1; padding: 2px 2px 4px; font-variant-numeric: tabular-nums; }
+.mo-cell:hover { background: var(--surface-2); }
+.mo-cell.out { background: var(--surface-2); color: var(--faint); }
+.mo-cell.busy { background: color-mix(in srgb, var(--accent) 7%, var(--surface)); }
+.mo-cell.has-must { box-shadow: inset 0 3px 0 var(--accent); }
+.mo-cell.is-past .mo-dots, .mo-cell.is-past .mo-ev { opacity: 0.5; }
+.mo-cell[aria-pressed="true"] { outline: 2px solid var(--accent); outline-offset: -2px; }
+.mo-top { display: flex; align-items: center; justify-content: space-between; gap: 4px; }
+.mo-num { font-stretch: 70%; font-weight: 800; font-size: 1.3rem; line-height: 1; font-variant-numeric: tabular-nums; }
 .mo-cell.is-today .mo-num { color: var(--accent); }
-.mo-ev { display: block; border-left: 3px solid var(--c, var(--muted)); padding: 1px 5px; font-size: 0.74rem; line-height: 1.3; background: var(--surface-2); border-radius: 2px 4px 4px 2px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.mo-more { font-size: 0.74rem; color: var(--muted); padding: 0 4px; }
+.mo-count { font-size: 0.75rem; font-weight: 700; padding: 1px 7px; border-radius: 999px; background: var(--surface-3); color: var(--ink); }
+.mo-dots { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; }
+.mo-dots i { width: 8px; height: 8px; border-radius: 50%; background: var(--c, var(--faint)); }
+.mo-dots i.must { width: 11px; height: 11px; box-shadow: 0 0 0 2px var(--surface), 0 0 0 3.5px var(--c, var(--faint)); margin: 2px; }
+.mo-dots em { font-style: normal; font-size: 0.72rem; color: var(--muted); }
+.mo-ev { display: block; border-left: 3px solid var(--c, var(--faint)); padding: 1px 5px; font-size: 0.76rem; line-height: 1.3; background: var(--surface-2); border-radius: 2px 4px 4px 2px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.mo-ev.must { font-weight: 700; }
+.legend .ldot { width: 9px; height: 9px; border-radius: 50%; background: var(--muted); display: inline-block; }
+.legend .ldot.must { width: 11px; height: 11px; box-shadow: 0 0 0 2px var(--bg), 0 0 0 3.5px var(--muted); margin: 0 3px; }
+.legend .lbusy { width: 14px; height: 14px; border-radius: 3px; background: color-mix(in srgb, var(--accent) 18%, var(--surface)); border: 1px solid var(--line); display: inline-block; }
+
+/* ---------- floating button ---------- */
+.today-btn { position: fixed; right: max(16px, env(safe-area-inset-right, 0px)); bottom: calc(16px + env(safe-area-inset-bottom, 0px)); z-index: 7; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25); }
 
 .empty { padding: 30px 0; color: var(--muted); }
-footer { padding: 40px 20px 50px; color: var(--muted); font-size: 0.88rem; }
+footer { padding: 40px 20px 70px; color: var(--muted); font-size: var(--fs-small); }
 footer p { margin: 0 0 8px; max-width: 72ch; }
 
+/* ---------- responsive ---------- */
+@media (max-width: 900px) {
+  .day { grid-template-columns: 5rem 1fr; gap: 0 var(--sp-4); }
+  .rail .dnum { font-size: 3.4rem; }
+}
 @media (max-width: 640px) {
   .wrap { padding: 0 14px; }
   .masthead { padding: 26px 14px 12px; }
-  .day { grid-template-columns: 1fr; gap: 10px; }
+  .bar-row { gap: var(--sp-2); }
+  .bar-row .tabs { order: 1; }
+  .bar-row .minscore { order: 2; }
+  .bar-row .search { order: 3; flex-basis: 100%; }
+  .day { grid-template-columns: 1fr; gap: 10px; padding: 14px 0; }
   .rail { position: static; flex-direction: row; align-items: baseline; gap: 8px; }
-  .rail .dnum { font-size: 2.4rem; }
-  .mo-cell { min-height: 64px; }
-  .mo-ev { font-size: 0; height: 6px; padding: 0; border-left-width: 0; background: var(--c, var(--muted)); border-radius: 3px; }
-  .mo-more { font-size: 0.7rem; }
+  .rail .dnum { font-size: 2.2rem; }
+  .rail .today { margin: 0 0 0 4px; }
+  .card-body { padding: 12px 14px; }
+  .facts { grid-template-columns: 1fr; gap: 0; }
+  .facts dt { font-size: var(--fs-small); margin-top: 4px; }
+  .themes-line { display: flex; margin: 2px 0 0; }
+  .mo-cell { min-height: 70px; padding: 4px; }
+  .mo-ev { display: none; }
+  .mo-count { font-size: 0.7rem; padding: 0 5px; }
+  .mo-dots i { width: 7px; height: 7px; }
+  .mo-dots i.must { width: 9px; height: 9px; }
+  .today-btn { left: 50%; right: auto; transform: translateX(-50%); }
 }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 </style>
 </head>
 <body>
 <header class="masthead wrap">
   <h1>London events</h1>
   <p>Talks, book launches, screenings and exhibitions worth crossing town for. Each one is scored for how unmissable it is.</p>
-  <p id="updated"></p>
+  <p class="updated" id="updated"></p>
 </header>
 
-<div class="bar">
-  <div class="wrap">
-    <nav class="tabs" aria-label="Views">
-      <a href="#list" data-view="list">List</a><a href="#week" data-view="week">Week</a><a href="#month" data-view="month">Month</a>
+<div class="bar" id="bar">
+  <div class="wrap bar-row">
+    <nav class="seg tabs" aria-label="Views">
+      <a class="ctl" href="#list" data-view="list">List</a><a class="ctl" href="#week" data-view="week">Week</a><a class="ctl" href="#month" data-view="month">Month</a>
     </nav>
+    <div class="minscore">
+      <span id="minscore-label">Score</span>
+      <div class="seg" role="radiogroup" aria-labelledby="minscore-label" id="minscore"></div>
+    </div>
     <input class="search" id="q" type="search" placeholder="Search speakers, titles, venues" aria-label="Search events">
+  </div>
+  <div class="wrap">
+    <nav class="monthnav" id="monthnav" aria-label="Jump to month" hidden></nav>
   </div>
 </div>
 
 <div class="wrap">
   <details class="filters" id="filters">
-    <summary>Filters</summary>
-    <div class="row" id="themes" role="group" aria-label="Themes"></div>
+    <summary>Topics and event types</summary>
+    <p class="row-label">Topics</p>
+    <div class="row" id="themes" role="group" aria-label="Topics"></div>
+    <p class="row-label">Event types</p>
     <div class="row" id="types" role="group" aria-label="Event types"></div>
     <div class="row">
-      <label class="toggle"><input type="checkbox" id="mustgo" checked> Must-go only (4 or more out of 6)</label>
       <label class="toggle"><input type="checkbox" id="online"> Hide online-only</label>
       <button class="linkish" id="clear" type="button">Reset filters</button>
     </div>
@@ -209,13 +335,15 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
   <section id="view-month" hidden></section>
 </main>
 
+<button class="ctl today-btn" id="today-btn" type="button" hidden>Back to today</button>
+
 <footer class="wrap">
-  <p>How events are scored, out of 6: 1 point for being in person (online-only events get 0); up to 3 for the speaker’s stature, from an established academic (1) to a household name or top office (3); 1 if it’s rare, such as a flagship annual lecture or a speaker who seldom comes to London; and 1 if it’s up close, roughly under 50 people in a seminar-style room.</p>
+  <p>How events are scored, out of 6: 1 point for being in person (online-only events get 0); up to 3 for the speaker’s stature, from an established academic (1) to a household name or top office (3); 1 if it’s rare, such as a flagship annual lecture or a speaker who seldom comes to London; and 1 if it’s up close, roughly under 50 people in a seminar-style room. 4 or more is a must-go.</p>
   <p>Exhibitions are scored separately: 1 for being in person, up to 3 for how significant the objects are, and up to 2 for rarity. Events whose speakers aren’t announced yet are marked “Speakers TBC” and rescored once they are.</p>
   <p>Details change. Check the organiser’s page and booking before you go.</p>
 </footer>
 
-<script type="application/json" id="seed">{"updated":"2026-12-11","events":[{"access":"Timed booking","date":"2026-09-10","domains":["History & exhibitions"],"endDate":"2027-07-11","format":"Exhibition","kind":"exhibition","notes":"Ticket availability not verified.","org":"British Museum","score":6,"title":"The Bayeux Tapestry (historic loan from France)","type":"Exhibition","url":"https://britishmuseum.org/exhibitions-events","venue":"British Museum","id":"exh_british-museum-bayeux-tapestry","scoreParts":{"base":1,"significance":3,"rarity":2},"provisional":false,"scoreNote":"Rarity: historic loan from France."},{"access":"Paid; early bird from £14; 2-for-1 for students on Fridays","date":"2026-10-01","domains":["Asia-Pacific","History & exhibitions"],"endDate":"2027-01-31","format":"Exhibition: 2,000 years of Korean art, 23 National Treasures and Treasures","kind":"exhibition","org":"British Museum","score":5,"title":"Korea","type":"Exhibition","url":"https://www.britishmuseum.org/exhibitions/korea","venue":"Room 35, Joseph Hotung Great Court Gallery, British Museum","id":"exh_british-museum-korea","scoreParts":{"base":1,"significance":2,"rarity":2},"provisional":false,"scoreNote":"Rarity: first major Korea exhibition at the British Museum in over 40 years."},{"access":"Open to the public unless stated; tell the event contact","date":"2026-12-11","domains":["Dev Econ & Econ History"],"format":"Research conference","kind":"event","notes":"Venue and finish time differ between STICERD listings (14:00 or 17:00).","org":"LSE Hayek Programme / STICERD","score":3,"speakers":"Xavier Jaravel, Laura Veldkamp, Chad Jones (keynote), Chen Lian, Alex Imas and others","start":"09:30","title":"Emerging Technologies conference (day 2)","type":"Conference & workshop","url":"https://sticerd.lse.ac.uk/_new/events/event/?index=10828","venue":"LSE (Hong Kong Theatre or Old Theatre; listings disagree)","id":"2026-12-11_lse-emerging-technologies-day2","scoreParts":{"base":1,"stature":2,"rarity":0,"intimacy":0},"provisional":false,"scoreNote":""},{"access":"Free, registration required; seats first-come","date":"2026-12-11","domains":["Geopolitics","Dev Econ & Econ History"],"end":"19:30","format":"Public panel with Q&A","kind":"event","org":"SOAS (Tony Allan Society and SOAS Middle East Institute)","score":1,"speakers":"Panel from water law, political economy, international politics and development studies","start":"17:30","title":"How have water and food been instrumentalised in the WANA region?","type":"Talk","url":"https://interestingtalks.in/London/have-water-and-food-been-instrumentalised-in-the-middle-east-2026-12-11","venue":"Khalili Lecture Theatre, SOAS Main Building","id":"2026-12-11_soas-water-food-wana","scoreParts":{"base":1,"stature":0,"rarity":0,"intimacy":0},"provisional":true,"scoreNote":""},{"access":"Free","date":"2026-12-14","domains":["Geopolitics","Asia-Pacific"],"format":"Talk on China’s nuclear capabilities, posture and diplomacy","kind":"event","notes":"Venue and speakers not shown on the listing.","org":"King’s College London","score":1,"start":"10:00","title":"China’s Evolving Nuclear Strategy and Its Security Implications","type":"Talk","url":"https://londontalks.uk/events/12987","id":"2026-12-14_kcl-china-nuclear-strategy","scoreParts":{"base":1,"stature":0,"rarity":0,"intimacy":0},"provisional":true,"scoreNote":""},{"access":"Free; register via Eventbrite","date":"2026-12-14","domains":["Geopolitics","Asia-Pacific"],"end":"15:00","format":"Guest lecture","kind":"event","org":"King’s College London, Department of European & International Studies","score":5,"speakers":"Prof Victor Cha (Georgetown; CSIS Korea Chair; US NSC 2004–07)","start":"14:00","title":"The Season of Summits: US-China-Russia-North Korea","type":"Talk","url":"https://www.kcl.ac.uk/events/the-season-of-summits-us-china-russia-north-korea","venue":"Room 1.01, Bush House South East Wing, Strand Campus","id":"2026-12-14_kcl-season-of-summits-cha","scoreParts":{"base":1,"stature":2,"rarity":1,"intimacy":1},"provisional":false,"scoreNote":"Rarity: US-based, rarely speaks in London. Up close: seminar room (inferred)."},{"access":"Register interest","date":"2026-12-14","domains":["Geopolitics","Dev Econ & Econ History"],"end":"19:30","format":"Half-day briefing","kind":"event","org":"Canning House","score":3,"speakers":"Includes Michael Stott (FT) and Irene Mia (IISS) on the security outlook","start":"15:30","title":"LatAm Outlook 2027 launch","type":"Conference & workshop","url":"https://www.canninghouse.org/events/latam-outlook-2027-launch","venue":"Bloomberg, 3 Queen Victoria Street","id":"2026-12-14_canning-house-latam-outlook-2027","scoreParts":{"base":1,"stature":1,"rarity":1,"intimacy":0},"provisional":false,"scoreNote":"Rarity: annual outlook launch."},{"access":"Book via listing","date":"2026-12-15","domains":["Geopolitics"],"end":"11:30","format":"Panel","kind":"event","org":"Think Labour","score":1,"start":"10:00","title":"Readiness and resilience: What will it take to be ready for war within 1,000 days?","type":"Talk","url":"https://smartthinking.org.uk/event/readiness-and-resilience-what-will-it-take-to-be-ready-for-war-within-1000-days/","venue":"Central London (exact venue on booking)","id":"2026-12-15_think-labour-readiness-resilience","scoreParts":{"base":1,"stature":0,"rarity":0,"intimacy":0},"provisional":true,"scoreNote":""},{"access":"Online","date":"2026-12-15","domains":["Philosophy"],"end":"17:00","format":"Lecture","kind":"event","online":true,"org":"Bright Blue (Ludgate Lecture)","score":3,"speakers":"Prof Cass Sunstein on ‘Animals Matter’","start":"16:00","title":"The advance of liberty: A bill of rights for animals?","type":"Talk","url":"https://smartthinking.org.uk/event/the-advance-of-liberty-a-bill-of-rights-for-animals/","id":"2026-12-15_bright-blue-sunstein-animals","scoreParts":{"base":0,"stature":3,"rarity":0,"intimacy":0},"provisional":false,"scoreNote":"Online only, so no in-person point."},{"access":"Free; book on the Birkbeck page","date":"2026-12-15","domains":["Geopolitics","Philosophy"],"format":"Colloquium and launch of the Research Handbook on the Law and Politics of Sovereignty","kind":"event","org":"Birkbeck","score":3,"start":"18:00","title":"The Many Lives of Sovereignty","type":"Book launch","url":"https://londontalks.uk/events/13073","venue":"Birkbeck Main Building, Malet Street","id":"2026-12-15_birkbeck-many-lives-sovereignty","scoreParts":{"base":1,"stature":1,"rarity":0,"intimacy":1},"provisional":false,"scoreNote":"Up close: colloquium format (inferred)."},{"access":"Usually open to all, no booking; limited Zoom places","date":"2026-12-15","domains":["Dev Econ & Econ History","History & exhibitions"],"end":"20:30","format":"Lecture with reception","kind":"event","org":"Royal Asiatic Society (Maritime Asia series)","score":3,"speakers":"Dr Mahmood Kooria (Edinburgh)","start":"18:30","title":"Indians in the Ocean: Promises of Slaves and Pirates, 1000–1500 CE","type":"Talk","venue":"RAS Lecture Theatre, 14 Stephenson Way","id":"2026-12-15_ras-kooria-indians-in-the-ocean","scoreParts":{"base":1,"stature":1,"rarity":0,"intimacy":1},"provisional":false,"scoreNote":"Up close: small lecture room with reception."},{"date":"2026-12-15","domains":["Geopolitics"],"format":"Report launch (survey covers conflicts July 2025 – June 2026)","kind":"event","notes":"Time, venue and access not published yet; IISS is based at Arundel House.","org":"IISS","score":2,"title":"The Armed Conflict Survey 2026 launch","type":"Talk","url":"https://www.iiss.org/events/","id":"2026-12-15_iiss-armed-conflict-survey-2026","scoreParts":{"base":1,"stature":0,"rarity":1,"intimacy":0},"provisional":true,"scoreNote":"Rarity: annual flagship report launch."},{"access":"Open to the public; tell the event contact","date":"2026-12-17","domains":["Dev Econ & Econ History"],"end":"15:00","format":"Working-paper seminar","kind":"event","notes":"Title TBC.","org":"IFS / STICERD / UCL","score":2,"speakers":"Karmini Sharma (Imperial)","start":"14:00","title":"Development Work-in-Progress Seminar","type":"Talk","venue":"IFS, 7 Ridgmount Street","id":"2026-12-17_ifs-dev-wip-sharma","scoreParts":{"base":1,"stature":0,"rarity":0,"intimacy":1},"provisional":false,"scoreNote":"Up close: working-paper seminar."},{"access":"In person only","date":"2026-12-17","domains":["Philosophy"],"end":"18:30","format":"Panel with Q&A","kind":"event","org":"King’s College London, Arts & Humanities","score":4,"speakers":"Wendy Hui Kyong Chun, Nick Couldry, Michael Dieter, Anna Watkins Fisher, Joanna Zylinska; chair Mercedes Bunz","start":"17:00","title":"Arts, Humanities, Knowledge and AI: Between Recalibration and Resistance","type":"Talk","url":"https://www.kcl.ac.uk/events/arts-humanities-knowledge-and-ai-between-recalibration-and-resistance","venue":"Macadam Building, Strand Campus","id":"2026-12-17_kcl-arts-humanities-ai","scoreParts":{"base":1,"stature":2,"rarity":0,"intimacy":1},"provisional":false,"scoreNote":"Up close: panel with reception (inferred)."},{"date":"2026-12-17","domains":["Geopolitics"],"end":"20:30","format":"Talk on the 2025 people’s tribunal into Britain’s role","kind":"event","notes":"Venue TBC.","org":"Birkbeck","score":2,"speakers":"Prof Oscar Guardiola-Rivera","start":"18:30","title":"The Gaza Tribunal: Inquiry Into War Crimes","type":"Talk","url":"https://www.bbk.ac.uk/events/event/68592/the-gaza-tribunal-inquiry-into-war-crimes","id":"2026-12-17_birkbeck-gaza-tribunal","scoreParts":{"base":1,"stature":1,"rarity":0,"intimacy":0},"provisional":false,"scoreNote":""},{"date":"2027-01-05","domains":["Dev Econ & Econ History"],"end":"10:45","format":"Economic outlook for 2027","kind":"event","org":"Resolution Foundation","score":3,"start":"09:30","title":"Prices, productivity and population change","type":"Talk","url":"https://smartthinking.org.uk/event/prices-productivity-and-population-change/","venue":"Resolution Foundation, 2 Queen Anne’s Gate, and online","id":"2027-01-05_resolution-foundation-outlook-2027","scoreParts":{"base":1,"stature":1,"rarity":1,"intimacy":0},"provisional":false,"scoreNote":"Rarity: annual outlook."},{"date":"2027-01-11","domains":["Philosophy"],"end":"16:00","format":"Research seminar","kind":"event","org":"Institute of Classical Studies, Ancient Philosophy Seminar","score":3,"speakers":"Michail Peramatzis (Oxford)","start":"14:00","title":"Defining the soul in De Anima II.1–2","type":"Talk","venue":"Room 261, Senate House","id":"2027-01-11_ics-ancient-philosophy-peramatzis","scoreParts":{"base":1,"stature":1,"rarity":0,"intimacy":1},"provisional":false,"scoreNote":"Up close: research seminar."},{"access":"In person; register (members get priority)","date":"2027-01-11","domains":["Geopolitics"],"end":"19:00","format":"Documentary screening and discussion on justice and capital punishment in Iran","kind":"event","org":"Chatham House","score":1,"start":"17:30","title":"Film screening: An Eye for An Eye","type":"Screening","url":"https://www.chathamhouse.org/events/upcoming","venue":"Chatham House, 10 St James’s Square","id":"2027-01-11_chatham-house-film-eye-for-an-eye","scoreParts":{"base":1,"stature":0,"rarity":0,"intimacy":0},"provisional":true,"scoreNote":""},{"access":"Free, ticketed","date":"2027-01-11","domains":["Philosophy","Tech & AI policy"],"end":"20:00","format":"Public panel, in person and online","kind":"event","org":"LSE","score":4,"speakers":"Jonathan Birch, Patrick Butlin, Megan Peters, Anil Seth","start":"18:30","title":"Should we worry about the possibility that AI could be conscious?","type":"Talk","url":"https://londontalks.uk/events/12466","venue":"LSE campus (venue to ticketholders)","id":"2027-01-11_lse-ai-consciousness","scoreParts":{"base":1,"stature":3,"rarity":0,"intimacy":0},"provisional":false,"scoreNote":"Stature: Anil Seth."},{"date":"2027-01-11","domains":["Asia-Pacific","Geopolitics"],"format":"Book talk","kind":"event","notes":"Time and whether it is online or in person not confirmed.","org":"SOAS China Institute","score":2,"speakers":"Audrye Wong","title":"Subversion and Seduction: China’s Economic Statecraft","type":"Book launch","url":"https://londontalks.uk/events/13005","id":"2027-01-11_soas-wong-subversion-seduction","scoreParts":{"base":1,"stature":1,"rarity":0,"intimacy":0},"provisional":false,"scoreNote":""},{"date":"2027-01-12","domains":["Dev Econ & Econ History","Asia-Pacific"],"end":"13:00","format":"Small seminar","kind":"event","org":"LSE Economic History, Work-in-Progress Seminar","score":2,"speakers":"Yuankai Jin","start":"12:00","title":"Factor use and productivity in early-20th-century Chinese agriculture","type":"Talk","venue":"CBG 203, LSE","id":"2027-01-12_lse-econ-history-wip-jin","scoreParts":{"base":1,"stature":0,"rarity":0,"intimacy":1},"provisional":false,"scoreNote":"Up close: small seminar."},{"access":"Register; members get priority","date":"2027-01-12","domains":["Geopolitics"],"end":"19:00","format":"Flagship lecture","kind":"event","org":"Chatham House","score":4,"speakers":"Bronwen Maddox","start":"18:00","title":"The Director’s Annual Lecture 2027","type":"Talk","url":"https://www.chathamhouse.org/events/upcoming","venue":"Chatham House, 10 St James’s Square, and online","id":"2027-01-12_chatham-house-directors-lecture-2027","scoreParts":{"base":1,"stature":2,"rarity":1,"intimacy":0},"provisional":false,"scoreNote":"Rarity: flagship annual lecture."},{"access":"Register; members get priority","date":"2027-01-13","domains":["Geopolitics","Dev Econ & Econ History"],"end":"19:00","format":"Panel","kind":"event","org":"Chatham House","score":1,"start":"18:00","title":"How can the Middle East turn trade routes into regional cooperation?","type":"Talk","url":"https://smartthinking.org.uk/event/how-can-the-middle-east-turn-trade-routes-into-regional-cooperation/","venue":"Chatham House, 10 St James’s Square, and online","id":"2027-01-13_chatham-house-middle-east-trade-routes","scoreParts":{"base":1,"stature":0,"rarity":0,"intimacy":0},"provisional":true,"scoreNote":""},{"access":"Free","date":"2027-01-13","domains":["Geopolitics","History & exhibitions"],"end":"19:30","format":"Public event, in person and online","kind":"event","org":"LSE","score":3,"speakers":"Ali Acikgoz, Dr Orçun Can Okan, Dr Hande Yalnızoğlu Altınay","start":"18:00","title":"Researching the Middle East in the British and Ottoman archives: approaches and challenges","type":"Talk","url":"https://londontalks.uk/events/12546","venue":"MAR.1.08, Marshall Building, LSE","id":"2027-01-13_lse-middle-east-archives","scoreParts":{"base":1,"stature":1,"rarity":0,"intimacy":1},"provisional":false,"scoreNote":"Up close: seminar-size room (inferred)."},{"access":"Register; members get priority","date":"2027-01-14","domains":["Geopolitics"],"end":"19:00","format":"Panel on International Crisis Group’s annual list","kind":"event","org":"Chatham House","score":2,"start":"18:00","title":"Ten conflicts to watch in 2027","type":"Talk","url":"https://www.chathamhouse.org/events/upcoming","venue":"Chatham House, 10 St James’s Square, and online","id":"2027-01-14_chatham-house-ten-conflicts-2027","scoreParts":{"base":1,"stature":0,"rarity":1,"intimacy":0},"provisional":true,"scoreNote":"Rarity: flagship annual event."},{"access":"Free","date":"2027-01-18","domains":["Dev Econ & Econ History"],"endDate":"2027-01-20","format":"Workshop, including how trade and investment ties link economies","kind":"event","org":"King’s College London","score":2,"start":"10:30","title":"Network Analysis: A Gentle Introduction (three-day workshop)","type":"Conference & workshop","url":"https://londontalks.uk/events/12827","id":"2027-01-18_kcl-network-analysis-workshop","scoreParts":{"base":1,"stature":0,"rarity":0,"intimacy":1},"provisional":false,"scoreNote":"Up close: workshop."},{"date":"2027-01-18","domains":["Asia-Pacific"],"end":"13:15","format":"Lunchtime book launch","kind":"event","org":"LSE Saw Swee Hock Southeast Asia Centre","score":3,"speakers":"Edoardo Siani","start":"12:00","title":"Political Divinations: Making Citizens Sovereign in Buddhist Thailand","type":"Book launch","venue":"KSW.G.01, 20 Kingsway","id":"2027-01-18_lse-seac-political-divinations","scoreParts":{"base":1,"stature":1,"rarity":0,"intimacy":1},"provisional":false,"scoreNote":"Up close: lunchtime book launch in a seminar room."},{"access":"Free; membership not required","date":"2027-01-18","domains":["Philosophy"],"end":"19:45","format":"Paper and discussion","kind":"event","notes":"One version of the programme page lists a different speaker for this date.","org":"Aristotelian Society","score":3,"speakers":"Poppy Mankowitz (Bristol)","start":"18:15","title":"Are Good People Perfectly Good?","type":"Talk","venue":"Senate House","id":"2027-01-18_aristotelian-mankowitz","scoreParts":{"base":1,"stature":1,"rarity":0,"intimacy":1},"provisional":false,"scoreNote":"Up close: paper and discussion."},{"date":"2027-01-18","domains":["Dev Econ & Econ History"],"format":"High-level dialogue","kind":"event","org":"SOAS","score":2,"start":"18:30","title":"SOAS DLD High-Level Dialogue 2027: Green Industrialisation in Africa","type":"Talk","url":"https://interestingtalks.in/London/soas-dld-high-level-dialogue-2027-green-industrialisation-in-africa-2027-01-18","venue":"SOAS Gallery Lecture Theatre, 10 Thornhaugh Street","id":"2027-01-18_soas-dld-green-industrialisation-africa","scoreParts":{"base":1,"stature":0,"rarity":1,"intimacy":0},"provisional":true,"scoreNote":"Rarity: annual high-level dialogue."},{"access":"Free, ticketed","date":"2027-01-18","domains":["Dev Econ & Econ History","Philosophy"],"end":"20:00","kind":"event","org":"LSE","score":3,"speakers":"Francisco Ferreira, Naila Kabeer, Ingrid Robeyns","start":"18:30","title":"Six challenges for the social sciences: inequality","type":"Talk","url":"https://londontalks.uk/events/12821","venue":"LSE campus (venue to ticketholders)","id":"2027-01-18_lse-six-challenges-inequality","scoreParts":{"base":1,"stature":2,"rarity":0,"intimacy":0},"provisional":false,"scoreNote":""},{"access":"Paid tickets","date":"2027-01-18","domains":["Geopolitics","History & exhibitions"],"format":"Talk","kind":"event","org":"Intelligence Squared","score":4,"speakers":"Peter Frankopan","start":"19:00","title":"A New History of Our Future","type":"Talk","url":"https://londontalks.uk/events/7331","venue":"Barbican Hall","id":"2027-01-18_isq-frankopan-new-history-future","scoreParts":{"base":1,"stature":3,"rarity":0,"intimacy":0},"provisional":false,"scoreNote":""},{"access":"Online","date":"2027-01-20","domains":["Geopolitics","Asia-Pacific"],"format":"Book talk","kind":"event","online":true,"org":"Royal Society for Asian Affairs","score":1,"speakers":"Dr Edward Howell","start":"18:30","title":"A New Axis of Upheaval: North Korea, Russia, China, Iran","type":"Book launch","url":"https://rsaa.org.uk/?p=32447","id":"2027-01-20_rsaa-howell-axis-of-upheaval-online","scoreParts":{"base":0,"stature":1,"rarity":0,"intimacy":0},"provisional":false,"scoreNote":"Online only, so no in-person point."},{"access":"Free, ticketed","date":"2027-01-20","domains":["Geopolitics"],"end":"20:00","format":"Public event, in person and online","kind":"event","org":"LSE Department of International Relations (centenary)","score":4,"speakers":"Prof Michael Cox, Prof Kimberly Hutchings, Dr Peter Wilson","start":"18:30","title":"International relations in a changing world: past, present and future","type":"Talk","url":"https://londontalks.uk/events/12900","venue":"LSE campus (venue to ticketholders)","id":"2027-01-20_lse-ir-centenary-opener","scoreParts":{"base":1,"stature":2,"rarity":1,"intimacy":0},"provisional":false,"scoreNote":"Rarity: department centenary opener."},{"access":"Free, ticketed","date":"2027-01-20","domains":["Geopolitics","Dev Econ & Econ History"],"kind":"event","org":"LSE","score":2,"speakers":"Jenny Bates","start":"18:30","title":"Navigating the changing global economic order: a refreshed UK strategy","type":"Talk","url":"https://londontalks.uk/events/12981","venue":"LSE campus (venue to ticketholders)","id":"2027-01-20_lse-bates-uk-strategy-global-economic-order","scoreParts":{"base":1,"stature":1,"rarity":0,"intimacy":0},"provisional":false,"scoreNote":""},{"access":"Register; members get priority","date":"2027-01-21","domains":["Geopolitics"],"end":"19:00","format":"Panel","kind":"event","notes":"Chatham House listed 21 Jan 18:00; Smart Thinking now lists 14 Jan 15:00. Confirm the date.","org":"Chatham House","score":1,"start":"18:00","title":"Europe Elects: What does 2027 have in store for Europe?","type":"Talk","url":"https://smartthinking.org.uk/event/europe-elects-what-does-2027-have-in-store-for-europe/","venue":"Chatham House, 10 St James’s Square, and online","id":"2027-01-21_chatham-house-europe-elects-2027","scoreParts":{"base":1,"stature":0,"rarity":0,"intimacy":0},"provisional":true,"scoreNote":""},{"access":"Paid tickets","date":"2027-01-21","domains":["Geopolitics"],"format":"Talk","kind":"event","org":"Intelligence Squared","score":4,"speakers":"Tim Marshall","start":"19:00","title":"How Geography Explains Our World","type":"Talk","url":"https://londontalks.uk/events/7311","venue":"Barbican Hall","id":"2027-01-21_isq-tim-marshall-geography","scoreParts":{"base":1,"stature":3,"rarity":0,"intimacy":0},"provisional":false,"scoreNote":"No rarity point: part of a UK tour."},{"access":"Free","date":"2027-01-21","domains":["Philosophy"],"kind":"event","notes":"Time not listed.","org":"Royal Institute of Philosophy (London Lectures: Children in Philosophy)","score":3,"speakers":"Adam Swift","title":"Family Values in the Real World","type":"Talk","url":"https://londontalks.uk/events/9758","venue":"Room 349, Senate House","id":"2027-01-21_rip-swift-family-values","scoreParts":{"base":1,"stature":1,"rarity":0,"intimacy":1},"provisional":false,"scoreNote":"Up close: seminar room."},{"date":"2027-01-22","domains":["Dev Econ & Econ History"],"format":"Workshop","kind":"event","notes":"Time and access not listed.","org":"LSE Economic History","score":2,"title":"Ninth Annual Historical Economic Demography Workshop","type":"Conference & workshop","venue":"LSE","id":"2027-01-22_lse-historical-economic-demography-workshop","scoreParts":{"base":1,"stature":0,"rarity":0,"intimacy":1},"provisional":true,"scoreNote":"Up close: workshop."},{"date":"2027-01-25","domains":["Asia-Pacific"],"end":"18:15","format":"Book launch (Islamic Indonesia)","kind":"event","org":"LSE Saw Swee Hock Southeast Asia Centre","score":3,"speakers":"Dr Verena Meyer","start":"17:00","title":"Theologies of Remembering","type":"Book launch","venue":"MAR.2.06, Marshall Building, LSE","id":"2027-01-25_lse-seac-theologies-of-remembering","scoreParts":{"base":1,"stature":1,"rarity":0,"intimacy":1},"provisional":false,"scoreNote":"Up close: seminar room."},{"date":"2027-01-25","domains":["Asia-Pacific","Dev Econ & Econ History"],"format":"Book talk","kind":"event","notes":"Time not confirmed.","org":"SOAS China Institute","score":3,"speakers":"George Magnus","title":"Peak China? The battle for global economic supremacy","type":"Book launch","venue":"SOAS","id":"2027-01-25_soas-magnus-peak-china","scoreParts":{"base":1,"stature":2,"rarity":0,"intimacy":0},"provisional":false,"scoreNote":""},{"date":"2027-01-26","domains":["Dev Econ & Econ History"],"end":"20:00","format":"Public event","kind":"event","notes":"Venue not confirmed.","org":"LSE International Development","score":1,"start":"18:30","title":"Coming full circle? Sir Arthur Lewis and the future of development theory","type":"Talk","id":"2027-01-26_lse-arthur-lewis-development-theory","scoreParts":{"base":1,"stature":0,"rarity":0,"intimacy":0},"provisional":true,"scoreNote":""},{"access":"In-person public event","date":"2027-01-26","domains":["Geopolitics"],"end":"20:00","format":"Book launch with drinks reception and signing","kind":"event","org":"LSE","score":5,"speakers":"Mary Kaldor, Anne-Marie Slaughter","start":"18:30","title":"Experimental Junctures (book launch)","type":"Book launch","venue":"PAN.G.01, Pankhurst House, LSE","id":"2027-01-26_lse-kaldor-experimental-junctures","scoreParts":{"base":1,"stature":3,"rarity":1,"intimacy":0},"provisional":false,"scoreNote":"Rarity: Slaughter is US-based and rarely speaks in London."},{"date":"2027-01-28","domains":["Geopolitics"],"end":"20:00","format":"Public event, in person and online","kind":"event","notes":"Speaker not confirmed.","org":"LSE Phelan US Centre","score":1,"start":"18:30","title":"Preparing for an uncertain world: what America needs to do","type":"Talk","venue":"LSE","id":"2027-01-28_lse-phelan-uncertain-world","scoreParts":{"base":1,"stature":0,"rarity":0,"intimacy":0},"provisional":true,"scoreNote":""},{"date":"2027-01-28","domains":["Dev Econ & Econ History","Geopolitics"],"end":"20:00","format":"Public event","kind":"event","org":"LSE Economic History","score":3,"speakers":"Alan Beattie, Miriam Manchin, Kevin O’Rourke","start":"18:30","title":"The international trade order and its discontents","type":"Talk","venue":"LSE","id":"2027-01-28_lse-trade-order-discontents","scoreParts":{"base":1,"stature":2,"rarity":0,"intimacy":0},"provisional":false,"scoreNote":"Stature: Kevin O’Rourke."},{"access":"Free","date":"2027-01-28","domains":["Philosophy"],"kind":"event","notes":"Time not listed.","org":"Royal Institute of Philosophy (London Lectures: Children in Philosophy)","score":3,"speakers":"Anca Gheaus","title":"Socialist childhood?","type":"Talk","url":"https://londontalks.uk/events/9759","venue":"Room 349, Senate House","id":"2027-01-28_rip-gheaus-socialist-childhood","scoreParts":{"base":1,"stature":1,"rarity":0,"intimacy":1},"provisional":false,"scoreNote":"Up close: seminar room."},{"access":"Paid tickets","date":"2027-02-02","domains":["History & exhibitions"],"format":"Talk","kind":"event","org":"Intelligence Squared","score":2,"speakers":"James McAuley","start":"19:00","title":"The Making of Holocaust Memory","type":"Talk","url":"https://londontalks.uk/events/7806","venue":"Swedenborg House","id":"2027-02-02_isq-mcauley-holocaust-memory","scoreParts":{"base":1,"stature":1,"rarity":0,"intimacy":0},"provisional":false,"scoreNote":""},{"access":"Free","date":"2027-02-04","domains":["Philosophy"],"kind":"event","notes":"Time not listed.","org":"Royal Institute of Philosophy (London Lectures: Children in Philosophy)","score":3,"speakers":"Prof Christopher Bennett","title":"Can children be blamed?","type":"Talk","url":"https://londontalks.uk/events/11156","venue":"Room 349, Senate House","id":"2027-02-04_rip-bennett-can-children-be-blamed","scoreParts":{"base":1,"stature":1,"rarity":0,"intimacy":1},"provisional":false,"scoreNote":"Up close: seminar room."},{"access":"Free","date":"2027-02-11","domains":["Philosophy"],"kind":"event","notes":"Time not listed.","org":"Royal Institute of Philosophy (London Lectures: Children in Philosophy)","score":3,"speakers":"Anastasia Berg","title":"Coming to an End: Why Care About the Survival of Humanity?","type":"Talk","url":"https://londontalks.uk/events/11157","venue":"Room 349, Senate House","id":"2027-02-11_rip-berg-survival-of-humanity","scoreParts":{"base":1,"stature":1,"rarity":0,"intimacy":1},"provisional":false,"scoreNote":"Up close: seminar room."},{"access":"Paid tickets; likely to sell fast","date":"2027-02-17","domains":["Philosophy","Tech & AI policy"],"format":"Conversation on AI and humanity’s future","kind":"event","org":"Intelligence Squared","score":5,"speakers":"Geoffrey Hinton, Yuval Noah Harari","start":"19:00","title":"Geoffrey Hinton & Yuval Noah Harari: AI and Humanity’s Future","type":"Talk","url":"https://londontalks.uk/events/11765","venue":"Barbican Hall","id":"2027-02-17_hinton-harari-barbican","scoreParts":{"base":1,"stature":3,"rarity":1,"intimacy":0},"provisional":false,"scoreNote":"Rarity: rare joint appearance."},{"access":"Free","date":"2027-02-18","domains":["Philosophy"],"kind":"event","notes":"Time not listed.","org":"Royal Institute of Philosophy (London Lectures: Children in Philosophy)","score":3,"speakers":"Dr Phillip Cook","title":"Is There Any Difference Between Justice in Schooling and Justice in Education?","type":"Talk","url":"https://londontalks.uk/events/11359","venue":"Room 349, Senate House","id":"2027-02-18_rip-cook-justice-schooling","scoreParts":{"base":1,"stature":1,"rarity":0,"intimacy":1},"provisional":false,"scoreNote":"Up close: seminar room."},{"access":"Ticketed; check price","date":"2027-02-24","domains":["Geopolitics","Dev Econ & Econ History","Asia-Pacific","Climate & environment"],"format":"Talk","kind":"event","org":"Intelligence Squared","score":4,"speakers":"Adam Tooze","start":"19:30","title":"Has the West Lost the Green-Energy Race to China?","type":"Talk","url":"https://londontalks.uk/events/12975","venue":"Conway Hall","id":"2027-02-24_isq-tooze-green-energy-china","scoreParts":{"base":1,"stature":3,"rarity":0,"intimacy":0},"provisional":false,"scoreNote":""},{"date":"2027-03-02","domains":["Geopolitics"],"format":"Conference on offensive cyber effects operations","kind":"event","notes":"Time and access not listed.","org":"RUSI","score":1,"title":"UK Cyber Effects Network Conference 2027","type":"Conference & workshop","url":"https://londontalks.uk/events/8677","venue":"London","id":"2027-03-02_rusi-uk-cyber-effects-conference","scoreParts":{"base":1,"stature":0,"rarity":0,"intimacy":0},"provisional":true,"scoreNote":""},{"access":"Free","date":"2027-03-04","domains":["Philosophy"],"kind":"event","notes":"Time not listed.","org":"Royal Institute of Philosophy (London Lectures: Children in Philosophy)","score":3,"speakers":"Prof Serena Olsaretti","title":"The Ethics of Pronatalism","type":"Talk","url":"https://londontalks.uk/events/12202","venue":"Room 349, Senate House","id":"2027-03-04_rip-olsaretti-pronatalism","scoreParts":{"base":1,"stature":1,"rarity":0,"intimacy":1},"provisional":false,"scoreNote":"Up close: seminar room."},{"access":"Free","date":"2027-03-11","domains":["Philosophy"],"kind":"event","notes":"Time not listed.","org":"Royal Institute of Philosophy (London Lectures: Children in Philosophy)","score":3,"speakers":"Prof Katrien Schaubroeck","title":"Can being loved as a child make you a better person?","type":"Talk","url":"https://londontalks.uk/events/12678","venue":"Room 349, Senate House","id":"2027-03-11_rip-schaubroeck-loved-as-child","scoreParts":{"base":1,"stature":1,"rarity":0,"intimacy":1},"provisional":false,"scoreNote":"Up close: seminar room."},{"date":"2027-04-29","domains":["Philosophy"],"format":"Annual London Lecture","kind":"event","notes":"Venue and time TBC.","org":"Royal Institute of Philosophy","score":4,"speakers":"Prof Tim Crane","title":"How is the human mind embodied?","type":"Talk","url":"https://londontalks.uk/events/12980","id":"2027-04-29_rip-crane-annual-london-lecture","scoreParts":{"base":1,"stature":2,"rarity":1,"intimacy":0},"provisional":false,"scoreNote":"Rarity: Annual London Lecture."}]}</script>
+<script type="application/json" id="seed">{"updated":"2026-12-15","events":[{"id":"exh_british-library-american-revolution-250","kind":"exhibition","online":false,"provisional":false,"scoreNote":"","title":"American Revolution: 250 Years from the Declaration of Independence","org":"British Library","date":"2026-06-29","endDate":"2027-01-17","type":"Exhibition","domains":["History & exhibitions"],"venue":"British Library, 96 Euston Road","access":"Free display","url":"https://thewrittencorner.substack.com/p/free-museums-and-exhibitions-in-london","scoreParts":{"base":1,"significance":1,"rarity":0},"score":2},{"id":"exh_british-museum-bayeux-tapestry","access":"Timed tickets £27 off-peak, £33 peak; under-16s free. 2026 sold out; Jan–Mar 2027 on sale.","date":"2026-09-10","domains":["History & exhibitions"],"endDate":"2027-07-11","format":"Exhibition","kind":"exhibition","notes":"Prices and availability from a press roundup; check the British Museum site.","org":"British Museum","provisional":false,"score":6,"scoreNote":"Rarity: historic loan from France.","scoreParts":{"base":1,"rarity":2,"significance":3},"title":"The Bayeux Tapestry (historic loan from France)","type":"Exhibition","url":"https://britishmuseum.org/exhibitions-events","venue":"Sainsbury Exhibition Gallery, British Museum"},{"id":"exh_british-museum-korea","access":"Paid; early bird from £14; 2-for-1 for students on Fridays","date":"2026-10-01","domains":["Asia-Pacific","History & exhibitions"],"endDate":"2027-01-31","format":"Exhibition: 2,000 years of Korean art, 23 National Treasures and Treasures","kind":"exhibition","org":"British Museum","provisional":false,"score":5,"scoreNote":"Rarity: first major Korea exhibition at the British Museum in over 40 years.","scoreParts":{"base":1,"rarity":2,"significance":2},"title":"Korea","type":"Exhibition","url":"https://www.britishmuseum.org/exhibitions/korea","venue":"Room 35, Joseph Hotung Great Court Gallery, British Museum"},{"id":"exh_lse-library-stolen-theft-in-the-archives","kind":"exhibition","online":false,"provisional":false,"scoreNote":"","title":"Stolen! Theft in the archives","org":"LSE Library","date":"2026-10-12","endDate":"2027-03-18","type":"Exhibition","domains":["History & exhibitions"],"venue":"LSE Library Gallery","access":"Free","url":"https://www.lse.ac.uk/library/whats-on/events/stolen-theft-in-the-archives","scoreParts":{"base":1,"significance":1,"rarity":0},"score":2},{"id":"exh_dulwich-hokusai-mount-fuji","kind":"exhibition","online":false,"provisional":false,"scoreNote":"Major temporary show; closes 17 Jan.","title":"Hokusai: Thirty-Six Views of Mount Fuji from the Iuchi Collection","org":"Dulwich Picture Gallery","date":"2026-10-20","endDate":"2027-01-17","type":"Exhibition","domains":["Asia-Pacific","History & exhibitions"],"venue":"Dulwich Picture Gallery, Gallery Road","access":"Paid (price not checked)","url":"https://www.londondaily.news/london-autumn-winter-2026-exhibitions-dates/","scoreParts":{"base":1,"significance":2,"rarity":1},"score":4},{"id":"exh_va-constantinople-to-istanbul","kind":"exhibition","online":false,"provisional":false,"scoreNote":"Rarity: first UK exhibition on the city’s full history.","title":"Constantinople to Istanbul: One City, Two Empires","org":"V&A","date":"2026-11-07","endDate":"2027-05-09","type":"Exhibition","domains":["History & exhibitions"],"venue":"V&A South Kensington","format":"1,600 years of the city (AD 330–1922); 200+ objects, many new to the UK","access":"£25 weekdays, £27 weekends; open to 22:00 on Fridays","url":"https://londontopia.net/culture/museums/londons-must-see-winter-exhibitions-2026-27-van-eyck-peggy-guggenheim-agatha-christie-and-more/","notes":"Price from a press roundup; check for student rates.","scoreParts":{"base":1,"significance":2,"rarity":2},"score":5},{"id":"exh_national-gallery-van-eyck-portraits","kind":"exhibition","online":false,"provisional":false,"scoreNote":"Rarity: first time all ten portraits are shown together.","title":"Van Eyck: The Portraits","org":"National Gallery","date":"2026-11-21","endDate":"2027-04-11","type":"Exhibition","domains":["History & exhibitions"],"venue":"National Gallery, Trafalgar Square","format":"All ten surviving Van Eyck portraits together for the first time","access":"£18 incl. audio guide; under-18s free; timed entry, book ahead","url":"https://londontopia.net/culture/museums/londons-must-see-winter-exhibitions-2026-27-van-eyck-peggy-guggenheim-agatha-christie-and-more/","notes":"Price from a press roundup; confirm on the National Gallery site.","scoreParts":{"base":1,"significance":3,"rarity":2},"score":6},{"id":"exh_london-museum-smithfield","kind":"exhibition","online":false,"provisional":false,"scoreNote":"Permanent galleries, so no rarity points; newly opened.","title":"London Museum, Smithfield (new museum)","org":"London Museum","date":"2026-11-28","type":"Exhibition","domains":["History & exhibitions"],"venue":"London Museum, West Smithfield","format":"London’s story from prehistory to today, in the former Smithfield and Poultry markets","access":"Permanent galleries free","url":"https://londontopia.net/culture/museums/londons-must-see-winter-exhibitions-2026-27-van-eyck-peggy-guggenheim-agatha-christie-and-more/","notes":"Expect queues in the opening weeks.","scoreParts":{"base":1,"significance":3,"rarity":0},"score":4},{"id":"2026-12-11_lse-emerging-technologies-day2","access":"Open to the public unless stated; tell the event contact","date":"2026-12-11","domains":["Dev Econ & Econ History"],"format":"Research conference","kind":"event","notes":"Venue and finish time differ between STICERD listings (14:00 or 17:00).","org":"LSE Hayek Programme / STICERD","provisional":false,"score":3,"scoreNote":"","scoreParts":{"base":1,"intimacy":0,"rarity":0,"stature":2},"speakers":"Xavier Jaravel, Laura Veldkamp, Chad Jones (keynote), Chen Lian, Alex Imas and others","start":"09:30","title":"Emerging Technologies conference (day 2)","type":"Conference & workshop","url":"https://sticerd.lse.ac.uk/_new/events/event/?index=10828","venue":"LSE (Hong Kong Theatre or Old Theatre; listings disagree)"},{"id":"2026-12-11_soas-water-food-wana","access":"Free, registration required; seats first-come","date":"2026-12-11","domains":["Geopolitics","Dev Econ & Econ History"],"end":"19:30","format":"Public panel with Q&A","kind":"event","org":"SOAS (Tony Allan Society and SOAS Middle East Institute)","provisional":true,"score":1,"scoreNote":"","scoreParts":{"base":1,"intimacy":0,"rarity":0,"stature":0},"speakers":"Panel from water law, political economy, international politics and development studies","start":"17:30","title":"How have water and food been instrumentalised in the WANA region?","type":"Talk","url":"https://interestingtalks.in/London/have-water-and-food-been-instrumentalised-in-the-middle-east-2026-12-11","venue":"Khalili Lecture Theatre, SOAS Main Building"},{"id":"2026-12-14_kcl-china-nuclear-strategy","access":"Free","date":"2026-12-14","domains":["Geopolitics","Asia-Pacific"],"format":"Talk on China’s nuclear capabilities, posture and diplomacy","kind":"event","notes":"Venue and speakers not shown on the listing.","org":"King’s College London","provisional":true,"score":1,"scoreNote":"","scoreParts":{"base":1,"intimacy":0,"rarity":0,"stature":0},"start":"10:00","title":"China’s Evolving Nuclear Strategy and Its Security Implications","type":"Talk","url":"https://londontalks.uk/events/12987"},{"id":"2026-12-14_kcl-season-of-summits-cha","access":"Free; register via Eventbrite","date":"2026-12-14","domains":["Geopolitics","Asia-Pacific"],"end":"15:00","format":"Guest lecture","kind":"event","org":"King’s College London, Department of European & International Studies","provisional":false,"score":5,"scoreNote":"Rarity: US-based, rarely speaks in London. Up close: seminar room (inferred).","scoreParts":{"base":1,"intimacy":1,"rarity":1,"stature":2},"speakers":"Prof Victor Cha (Georgetown; CSIS Korea Chair; US NSC 2004–07)","start":"14:00","title":"The Season of Summits: US-China-Russia-North Korea","type":"Talk","url":"https://www.kcl.ac.uk/events/the-season-of-summits-us-china-russia-north-korea","venue":"Room 1.01, Bush House South East Wing, Strand Campus"},{"id":"2026-12-14_canning-house-latam-outlook-2027","access":"Register interest","date":"2026-12-14","domains":["Geopolitics","Dev Econ & Econ History"],"end":"19:30","format":"Half-day briefing","kind":"event","org":"Canning House","provisional":false,"score":3,"scoreNote":"Rarity: annual outlook launch.","scoreParts":{"base":1,"intimacy":0,"rarity":1,"stature":1},"speakers":"Includes Michael Stott (FT) and Irene Mia (IISS) on the security outlook","start":"15:30","title":"LatAm Outlook 2027 launch","type":"Conference & workshop","url":"https://www.canninghouse.org/events/latam-outlook-2027-launch","venue":"Bloomberg, 3 Queen Victoria Street"},{"id":"2026-12-15_think-labour-readiness-resilience","access":"Book via listing","date":"2026-12-15","domains":["Geopolitics"],"end":"11:30","format":"Panel","kind":"event","org":"Think Labour","provisional":true,"score":1,"scoreNote":"","scoreParts":{"base":1,"intimacy":0,"rarity":0,"stature":0},"start":"10:00","title":"Readiness and resilience: What will it take to be ready for war within 1,000 days?","type":"Talk","url":"https://smartthinking.org.uk/event/readiness-and-resilience-what-will-it-take-to-be-ready-for-war-within-1000-days/","venue":"Central London (exact venue on booking)"},{"id":"2026-12-15_bright-blue-sunstein-animals","access":"Online","date":"2026-12-15","domains":["Philosophy"],"end":"17:00","format":"Lecture","kind":"event","online":true,"org":"Bright Blue (Ludgate Lecture)","provisional":false,"score":3,"scoreNote":"Online only, so no in-person point.","scoreParts":{"base":0,"intimacy":0,"rarity":0,"stature":3},"speakers":"Prof Cass Sunstein on ‘Animals Matter’","start":"16:00","title":"The advance of liberty: A bill of rights for animals?","type":"Talk","url":"https://smartthinking.org.uk/event/the-advance-of-liberty-a-bill-of-rights-for-animals/"},{"id":"2026-12-15_birkbeck-many-lives-sovereignty","access":"Free; book on the Birkbeck page","date":"2026-12-15","domains":["Geopolitics","Philosophy"],"format":"Colloquium and launch of the Research Handbook on the Law and Politics of Sovereignty","kind":"event","org":"Birkbeck","provisional":false,"score":3,"scoreNote":"Up close: colloquium format (inferred).","scoreParts":{"base":1,"intimacy":1,"rarity":0,"stature":1},"start":"18:00","title":"The Many Lives of Sovereignty","type":"Book launch","url":"https://londontalks.uk/events/13073","venue":"Birkbeck Main Building, Malet Street"},{"id":"2026-12-15_ras-kooria-indians-in-the-ocean","access":"Usually open to all, no booking; limited Zoom places","date":"2026-12-15","domains":["Dev Econ & Econ History","History & exhibitions"],"end":"20:30","format":"Lecture with reception","kind":"event","org":"Royal Asiatic Society (Maritime Asia series)","provisional":false,"score":3,"scoreNote":"Up close: small lecture room with reception.","scoreParts":{"base":1,"intimacy":1,"rarity":0,"stature":1},"speakers":"Dr Mahmood Kooria (Edinburgh)","start":"18:30","title":"Indians in the Ocean: Promises of Slaves and Pirates, 1000–1500 CE","type":"Talk","venue":"RAS Lecture Theatre, 14 Stephenson Way","url":"https://royalasiaticsociety.org/lectures-events/"},{"id":"2026-12-15_iiss-armed-conflict-survey-2026","date":"2026-12-15","domains":["Geopolitics"],"format":"Report launch (survey covers conflicts July 2025 – June 2026)","kind":"event","notes":"Time, venue and access not published yet; IISS is based at Arundel House.","org":"IISS","provisional":true,"score":2,"scoreNote":"Rarity: annual flagship report launch.","scoreParts":{"base":1,"intimacy":0,"rarity":1,"stature":0},"title":"The Armed Conflict Survey 2026 launch","type":"Talk","url":"https://www.iiss.org/events/"},{"id":"2026-12-17_ifs-dev-wip-sharma","access":"Open to the public; tell the event contact","date":"2026-12-17","domains":["Dev Econ & Econ History"],"end":"15:00","format":"Working-paper seminar","kind":"event","notes":"Title TBC.","org":"IFS / STICERD / UCL","provisional":false,"score":2,"scoreNote":"Up close: working-paper seminar.","scoreParts":{"base":1,"intimacy":1,"rarity":0,"stature":0},"speakers":"Karmini Sharma (Imperial)","start":"14:00","title":"Development Work-in-Progress Seminar","type":"Talk","venue":"IFS, 7 Ridgmount Street"},{"id":"2026-12-17_kcl-arts-humanities-ai","access":"Free; in person only; register on Tickettailor","date":"2026-12-17","domains":["Philosophy"],"end":"18:30","format":"Panel with Q&A","kind":"event","org":"King’s College London, Arts & Humanities","provisional":false,"score":4,"scoreNote":"Up close: 4th-floor seminar room with reception.","scoreParts":{"base":1,"intimacy":1,"rarity":0,"stature":2},"speakers":"Wendy Hui Kyong Chun, Nick Couldry, Michael Dieter, Anna Watkins Fisher, Joanna Zylinska; chair Mercedes Bunz","start":"17:00","title":"Arts, Humanities, Knowledge and AI: Between Recalibration and Resistance","type":"Talk","url":"https://www.tickettailor.com/events/digitalhumanitieskcl/2539889","venue":"Room KIN427, King’s Building (4th floor), Strand Campus"},{"id":"2026-12-17_birkbeck-gaza-tribunal","date":"2026-12-17","domains":["Geopolitics"],"end":"20:30","format":"Talk on the 2025 people’s tribunal into Britain’s role","kind":"event","notes":"Venue TBC.","org":"Birkbeck","provisional":false,"score":2,"scoreNote":"","scoreParts":{"base":1,"intimacy":0,"rarity":0,"stature":1},"speakers":"Prof Oscar Guardiola-Rivera","start":"18:30","title":"The Gaza Tribunal: Inquiry Into War Crimes","type":"Talk","url":"https://www.bbk.ac.uk/events/event/68592/the-gaza-tribunal-inquiry-into-war-crimes"},{"id":"2027-01-05_resolution-foundation-outlook-2027","date":"2027-01-05","domains":["Dev Econ & Econ History"],"end":"10:45","format":"Economic outlook for 2027","kind":"event","org":"Resolution Foundation","provisional":false,"score":3,"scoreNote":"Rarity: annual outlook.","scoreParts":{"base":1,"intimacy":0,"rarity":1,"stature":1},"start":"09:30","title":"Prices, productivity and population change","type":"Talk","url":"https://smartthinking.org.uk/event/prices-productivity-and-population-change/","venue":"Resolution Foundation, 2 Queen Anne’s Gate, and online"},{"id":"2027-01-10_conway-hall-how-to-live-with-each-other","kind":"event","online":false,"provisional":true,"scoreNote":"","title":"Ethical Matters: How to Live With Each Other","org":"Conway Hall Ethical Society","date":"2027-01-10","start":"15:00","type":"Talk","domains":["Philosophy"],"venue":"Conway Hall, 25 Red Lion Square","format":"Sunday ethics talk on living well with difference","access":"Check listing (price not verified)","url":"https://londontalks.uk/events/13069","notes":"Speaker not shown on the listing.","scoreParts":{"base":1,"stature":0,"rarity":0,"intimacy":0},"score":1},{"id":"2027-01-11_ics-ancient-philosophy-peramatzis","date":"2027-01-11","domains":["Philosophy"],"end":"16:00","format":"Research seminar","kind":"event","org":"Institute of Classical Studies, Ancient Philosophy Seminar","provisional":false,"score":3,"scoreNote":"Up close: research seminar.","scoreParts":{"base":1,"intimacy":1,"rarity":0,"stature":1},"speakers":"Michail Peramatzis (Oxford)","start":"14:00","title":"Defining the soul in De Anima II.1–2","type":"Talk","venue":"Room 261, Senate House"},{"id":"2027-01-11_chatham-house-film-eye-for-an-eye","access":"In person; register (members get priority)","date":"2027-01-11","domains":["Geopolitics"],"end":"19:00","format":"Documentary screening and discussion on justice and capital punishment in Iran","kind":"event","org":"Chatham House","provisional":true,"score":1,"scoreNote":"","scoreParts":{"base":1,"intimacy":0,"rarity":0,"stature":0},"start":"17:30","title":"Film screening: An Eye for An Eye","type":"Screening","url":"https://www.chathamhouse.org/events/upcoming","venue":"Chatham House, 10 St James’s Square","notes":"Chatham House listing appears to show it as fully booked; check for a waitlist."},{"id":"2027-01-11_lse-ai-consciousness","access":"Free, ticketed","date":"2027-01-11","domains":["Philosophy","Tech & AI policy"],"end":"20:00","format":"Public panel, in person and online","kind":"event","org":"LSE","provisional":false,"score":3,"scoreNote":"Rescored: Anil Seth no longer on LSE’s speaker list; stature now Jonathan Birch.","scoreParts":{"base":1,"stature":2,"rarity":0,"intimacy":0},"speakers":"Jonathan Birch, Patrick Butlin, Megan Peters, Mazviita Chirimuuta","start":"18:30","title":"Should we worry about the possibility that AI could be conscious?","type":"Talk","url":"https://www.lse.ac.uk/events/ai-conscious","venue":"LSE campus (venue to ticketholders)","notes":"LSE now lists Mazviita Chirimuuta instead of Anil Seth; London Talks still shows Seth."},{"id":"2027-01-11_soas-wong-subversion-seduction","date":"2027-01-11","domains":["Asia-Pacific","Geopolitics"],"format":"Book talk","kind":"event","notes":"Time and whether it is online or in person not confirmed.","org":"SOAS China Institute","provisional":false,"score":2,"scoreNote":"","scoreParts":{"base":1,"intimacy":0,"rarity":0,"stature":1},"speakers":"Audrye Wong","title":"Subversion and Seduction: China’s Economic Statecraft","type":"Book launch","url":"https://londontalks.uk/events/13005"},{"id":"2027-01-12_lse-econ-history-wip-jin","date":"2027-01-12","domains":["Dev Econ & Econ History","Asia-Pacific"],"end":"13:00","format":"Small seminar","kind":"event","org":"LSE Economic History, Work-in-Progress Seminar","provisional":false,"score":2,"scoreNote":"Up close: small seminar.","scoreParts":{"base":1,"intimacy":1,"rarity":0,"stature":0},"speakers":"Yuankai Jin","start":"12:00","title":"Factor use and productivity in early-20th-century Chinese agriculture","type":"Talk","venue":"CBG 203, LSE"},{"id":"2027-01-12_chatham-house-directors-lecture-2027","access":"Register; members get priority","date":"2027-01-12","domains":["Geopolitics"],"end":"19:00","format":"Flagship lecture","kind":"event","org":"Chatham House","provisional":false,"score":4,"scoreNote":"Rarity: flagship annual lecture.","scoreParts":{"base":1,"intimacy":0,"rarity":1,"stature":2},"speakers":"Bronwen Maddox","start":"18:00","title":"The Director’s Annual Lecture 2027: The space between peace and war","type":"Talk","url":"https://www.chathamhouse.org/events/all/standard-event/directors-annual-lecture-2027","venue":"Chatham House, 10 St James’s Square, and online"},{"id":"2027-01-12_lse-pershing-lecture","kind":"event","online":false,"provisional":false,"scoreNote":"","title":"A lecture by Jonathan Pershing","org":"LSE","date":"2027-01-12","start":"18:30","end":"20:00","type":"Talk","domains":["Climate & environment"],"speakers":"Prof Jonathan Pershing","venue":"LSE campus (venue to ticketholders)","format":"Public lecture, in person and online","access":"Free, ticketed","url":"https://www.lse.ac.uk/events/inaugural-1","notes":"Page address suggests an inaugural lecture; not stated on the listing. Stature based on his past US climate-envoy role.","scoreParts":{"base":1,"stature":2,"rarity":0,"intimacy":0},"score":3},{"id":"2027-01-13_lse-indonesia-critical-minerals","kind":"event","online":false,"provisional":false,"scoreNote":"Rarity: US-based, rarely speaks in London. Up close: afternoon departmental seminar (inferred).","title":"Who Wins from Industrial Policy? Evidence from Indonesia’s Critical Minerals Strategy","org":"LSE Department of Government","date":"2027-01-13","start":"14:30","end":"16:00","type":"Talk","domains":["Asia-Pacific","Dev Econ & Econ History"],"speakers":"Prof Teri Caraway (Minnesota); chair Prof Stephanie Rickard","venue":"LSE (room not listed)","format":"Department of Government public seminar","access":"Public; check the programme page for booking","url":"https://www.lse.ac.uk/government/events/events-programme","notes":"Room and booking details not shown.","scoreParts":{"base":1,"stature":1,"rarity":1,"intimacy":1},"score":4},{"id":"2027-01-13_kcl-tony-allan-memorial-lecture","kind":"event","online":false,"provisional":false,"scoreNote":"Rarity: annual named lecture.","title":"Tony Allan Memorial Lecture: One Sea, Separate Sectors – Rethinking Water Security from the Northern Gulf","org":"King’s College London, King’s Water Centre","date":"2027-01-13","start":"16:00","end":"17:30","type":"Talk","domains":["Geopolitics","Climate & environment"],"speakers":"Prof Mohammad M. Alsahli","venue":"King’s College London (venue not listed)","format":"Annual memorial lecture","access":"Free (check registration)","url":"https://www.kcl.ac.uk/geography/about/events","notes":"KCL pages disagree on the date: Geography and SSPP say 13 Jan, Global Affairs says 27 Jan (both 16:00–17:30).","scoreParts":{"base":1,"stature":1,"rarity":1,"intimacy":0},"score":3},{"id":"2027-01-13_chatham-house-middle-east-trade-routes","access":"Register; members get priority","date":"2027-01-13","domains":["Geopolitics","Dev Econ & Econ History"],"end":"19:00","format":"Panel","kind":"event","org":"Chatham House","provisional":true,"score":1,"scoreNote":"","scoreParts":{"base":1,"intimacy":0,"rarity":0,"stature":0},"start":"18:00","title":"How can the Middle East turn trade routes into regional cooperation?","type":"Talk","url":"https://smartthinking.org.uk/event/how-can-the-middle-east-turn-trade-routes-into-regional-cooperation/","venue":"Chatham House, 10 St James’s Square, and online"},{"id":"2027-01-13_lse-middle-east-archives","access":"Free","date":"2027-01-13","domains":["Geopolitics","History & exhibitions"],"end":"19:30","format":"Public event, in person and online","kind":"event","org":"LSE","provisional":false,"score":3,"scoreNote":"Up close: seminar-size room (inferred).","scoreParts":{"base":1,"intimacy":1,"rarity":0,"stature":1},"speakers":"Ali Acikgoz, Dr Orçun Can Okan, Dr Hande Yalnızoğlu Altınay","start":"18:00","title":"Researching the Middle East in the British and Ottoman archives: approaches and challenges","type":"Talk","url":"https://londontalks.uk/events/12546","venue":"MAR.1.08, Marshall Building, LSE"},{"id":"2027-01-21_chatham-house-europe-elects-2027","access":"Register; members get priority","date":"2027-01-14","domains":["Geopolitics"],"end":"16:00","format":"Panel","kind":"event","notes":"Moved from 21 Jan; Chatham House confirms 14 Jan 15:00 (record ID keeps the old date).","org":"Chatham House","provisional":true,"score":1,"scoreNote":"","scoreParts":{"base":1,"intimacy":0,"rarity":0,"stature":0},"start":"15:00","title":"Europe Elects: What does 2027 have in store for Europe?","type":"Talk","url":"https://www.chathamhouse.org/events/all/standard-event/europe-elects-what-does-2027-have-store-europe","venue":"Chatham House, 10 St James’s Square, and online"},{"id":"2027-01-14_chatham-house-ten-conflicts-2027","access":"Register; members get priority","date":"2027-01-14","domains":["Geopolitics"],"end":"19:00","format":"Panel on International Crisis Group’s annual list","kind":"event","org":"Chatham House","provisional":true,"score":2,"scoreNote":"Rarity: flagship annual event.","scoreParts":{"base":1,"intimacy":0,"rarity":1,"stature":0},"start":"18:00","title":"Ten conflicts to watch in 2027","type":"Talk","url":"https://www.chathamhouse.org/events/all/standard-event/ten-conflicts-watch-2027","venue":"Chatham House, 10 St James’s Square, and online"},{"id":"2027-01-14_ras-khutba-scrolls-maritime-southeast-asia","kind":"event","online":false,"provisional":true,"scoreNote":"Up close: small lecture room with reception.","title":"Beyond the codex: The materiality of sermon (khutba) scrolls in maritime Southeast Asia","org":"Royal Asiatic Society (Maritime Asia series)","date":"2027-01-14","type":"Talk","domains":["Asia-Pacific","History & exhibitions"],"venue":"RAS Lecture Theatre, 14 Stephenson Way","format":"Lecture with reception","access":"Usually free, no booking; limited Zoom places","url":"https://royalasiaticsociety.org/lectures-events/","notes":"Speaker and time not yet listed (RAS lectures usually start 18:30).","scoreParts":{"base":1,"stature":0,"rarity":0,"intimacy":1},"score":2},{"id":"exh_soas-gallery-in-visible-spectrums-ii","kind":"exhibition","online":false,"provisional":false,"scoreNote":"","title":"In-/Visible Spectrums II: Unfinished Modernity","org":"SOAS Gallery","date":"2027-01-14","type":"Exhibition","domains":["Asia-Pacific","History & exhibitions"],"venue":"SOAS Gallery","format":"Young overseas Chinese artists and Chinese internet celebrities; moving image, installation, photography","access":"Free","url":"https://londontalks.uk/events/13215","notes":"Closing date not listed (still open on 22 Feb per a related event).","scoreParts":{"base":1,"significance":1,"rarity":0},"score":2},{"id":"2027-01-15_kcl-florence-report-europe","kind":"event","online":false,"provisional":true,"scoreNote":"","title":"The Florence Report: Reconfiguring Europe in a Fractured Global Economy","org":"King’s College London, Jean Monnet Centre of Excellence","date":"2027-01-15","start":"17:00","end":"18:30","type":"Talk","domains":["Geopolitics","Dev Econ & Econ History"],"venue":"King’s College London, Strand (room not listed)","format":"Report presentation and panel","url":"https://www.kcl.ac.uk/sspp/events.aspx","notes":"Speakers not listed; the report’s editors are Marco Buti, Giancarlo Corsetti and Anna Peychev (EUI).","scoreParts":{"base":1,"stature":0,"rarity":0,"intimacy":0},"score":1},{"id":"2027-01-18_kcl-network-analysis-workshop","access":"Free","date":"2027-01-18","domains":["Dev Econ & Econ History"],"endDate":"2027-01-20","format":"Workshop, including how trade and investment ties link economies","kind":"event","org":"King’s College London","provisional":false,"score":2,"scoreNote":"Up close: workshop.","scoreParts":{"base":1,"intimacy":1,"rarity":0,"stature":0},"start":"10:30","title":"Network Analysis: A Gentle Introduction (three-day workshop)","type":"Conference & workshop","url":"https://londontalks.uk/events/12827"},{"id":"2027-01-18_lse-seac-political-divinations","date":"2027-01-18","domains":["Asia-Pacific"],"end":"13:15","format":"Lunchtime book launch","kind":"event","org":"LSE Saw Swee Hock Southeast Asia Centre","provisional":false,"score":3,"scoreNote":"Up close: lunchtime book launch in a seminar room.","scoreParts":{"base":1,"intimacy":1,"rarity":0,"stature":1},"speakers":"Edoardo Siani","start":"12:00","title":"Political Divinations: Making Citizens Sovereign in Buddhist Thailand","type":"Book launch","venue":"KSW.G.01, 20 Kingsway"},{"id":"2027-01-18_kcl-ai-creative-industries-work","kind":"event","online":false,"provisional":true,"scoreNote":"","title":"AI Adoption and the Future of Work in the Creative Industries","org":"King’s College London, Arts & Humanities","date":"2027-01-18","start":"17:45","end":"18:45","type":"Talk","domains":["Tech & AI policy"],"speakers":"Academic and industry panel (names not listed)","venue":"King’s College London (venue not listed)","format":"Panel","url":"https://www.kcl.ac.uk/artshums/events/","scoreParts":{"base":1,"stature":0,"rarity":0,"intimacy":0},"score":1},{"id":"2027-01-18_aristotelian-mankowitz","access":"Free; membership not required","date":"2027-01-18","domains":["Philosophy"],"end":"19:45","format":"Paper and discussion","kind":"event","notes":"One version of the programme page lists a different speaker for this date.","org":"Aristotelian Society","provisional":false,"score":3,"scoreNote":"Up close: paper and discussion.","scoreParts":{"base":1,"intimacy":1,"rarity":0,"stature":1},"speakers":"Poppy Mankowitz (Bristol)","start":"18:15","title":"Are Good People Perfectly Good?","type":"Talk","venue":"Senate House"},{"id":"2027-01-18_lse-six-challenges-inequality","access":"Free, ticketed","date":"2027-01-18","domains":["Dev Econ & Econ History","Philosophy"],"end":"20:00","kind":"event","org":"LSE","provisional":false,"score":3,"scoreNote":"","scoreParts":{"base":1,"intimacy":0,"rarity":0,"stature":2},"speakers":"Francisco Ferreira, Naila Kabeer, Ingrid Robeyns","start":"18:30","title":"Six challenges for the social sciences: inequality","type":"Talk","url":"https://www.lse.ac.uk/events/inequality-2","venue":"LSE campus (venue to ticketholders)"},{"id":"2027-01-18_soas-dld-green-industrialisation-africa","date":"2027-01-18","domains":["Dev Econ & Econ History"],"format":"High-level dialogue","kind":"event","org":"SOAS","provisional":true,"score":2,"scoreNote":"Rarity: annual high-level dialogue.","scoreParts":{"base":1,"intimacy":0,"rarity":1,"stature":0},"start":"18:30","title":"SOAS DLD High-Level Dialogue 2027: Green Industrialisation in Africa","type":"Talk","url":"https://interestingtalks.in/London/soas-dld-high-level-dialogue-2027-green-industrialisation-in-africa-2027-01-18","venue":"SOAS Gallery Lecture Theatre, 10 Thornhaugh Street"},{"id":"2027-01-18_isq-frankopan-new-history-future","access":"Paid tickets","date":"2027-01-18","domains":["Geopolitics","History & exhibitions"],"format":"Talk","kind":"event","org":"Intelligence Squared","provisional":false,"score":4,"scoreNote":"","scoreParts":{"base":1,"intimacy":0,"rarity":0,"stature":3},"speakers":"Peter Frankopan","start":"19:00","title":"A New History of Our Future","type":"Talk","url":"https://londontalks.uk/events/7331","venue":"Barbican Hall"},{"id":"2027-01-19_lse-ai-miscarriages-of-justice","kind":"event","online":false,"provisional":false,"scoreNote":"Up close: seminar series in the moot court room (inferred).","title":"The Impact of AI on Miscarriages of Justice: A Risk or a Mitigating Factor?","org":"LSE Law School, Criminal Justice Forum","date":"2027-01-19","start":"18:00","end":"20:00","type":"Talk","domains":["Law & human rights","Tech & AI policy"],"speakers":"Giulia Lasagni","venue":"Moot Court Room, 7th floor, Cheng Kin Ku Building, LSE","format":"Seminar series","access":"Public (check listing for registration)","url":"https://www.lse.ac.uk/law/events","scoreParts":{"base":1,"stature":1,"rarity":0,"intimacy":1},"score":3},{"id":"2027-01-20_soas-cleopatra-japanese-manga","kind":"event","online":false,"provisional":true,"scoreNote":"","title":"Cleopatra in Japanese Manga and Animation: Reimagining Ancient Egypt and Rome in the Shōwa Era","org":"SOAS","date":"2027-01-20","start":"17:00","type":"Talk","domains":["Asia-Pacific","History & exhibitions"],"venue":"Khalili Lecture Theatre, SOAS College Buildings, Russell Square","url":"https://interestingtalks.in/London/cleopatra-in-japanese-manga-and-animation-reimagining-ancient-egypt-and-rome-in-the-sh-wa-era-2027-01-20","notes":"Speaker not shown on the listing.","scoreParts":{"base":1,"stature":0,"rarity":0,"intimacy":0},"score":1},{"id":"2027-01-20_soas-inaugural-sultany-hamzic","kind":"event","online":false,"provisional":false,"scoreNote":"","title":"Inaugural Lectures: Professors Nimer Sultany and Vanja Hamzić","org":"SOAS","date":"2027-01-20","start":"18:00","type":"Talk","domains":["Law & human rights"],"speakers":"Prof Nimer Sultany, Prof Vanja Hamzić","venue":"SOAS Gallery Lecture Theatre, 10 Thornhaugh Street","format":"Inaugural lectures","access":"Free","url":"https://interestingtalks.in/London/inaugural-lecture-series-professors-nimer-sultany-and-vanja-hamzi-2027-01-20","scoreParts":{"base":1,"stature":1,"rarity":0,"intimacy":0},"score":2},{"id":"2027-01-20_lse-bates-uk-strategy-global-economic-order","access":"Free, ticketed","date":"2027-01-20","domains":["Geopolitics","Dev Econ & Econ History"],"kind":"event","org":"LSE","provisional":false,"score":2,"scoreNote":"","scoreParts":{"base":1,"intimacy":0,"rarity":0,"stature":1},"speakers":"Jenny Bates","start":"18:30","title":"Navigating the changing global economic order: a refreshed UK strategy","type":"Talk","url":"https://www.lse.ac.uk/school-of-public-policy/events/2026-27/navigating-the-changing-global-economic-order-a-refreshed-uk-strategy","venue":"LSE campus (venue to ticketholders)"},{"id":"2027-01-20_lse-ir-centenary-opener","access":"Free, ticketed","date":"2027-01-20","domains":["Geopolitics"],"end":"20:00","format":"Public event, in person and online","kind":"event","org":"LSE Department of International Relations (centenary)","provisional":false,"score":4,"scoreNote":"Rarity: department centenary opener.","scoreParts":{"base":1,"intimacy":0,"rarity":1,"stature":2},"speakers":"Prof Michael Cox, Prof Kimberly Hutchings, Dr Peter Wilson","start":"18:30","title":"International relations in a changing world: past, present and future","type":"Talk","url":"https://www.lse.ac.uk/events/international-relations-lse","venue":"LSE campus (venue to ticketholders)"},{"id":"2027-01-20_rsaa-howell-axis-of-upheaval-online","access":"Online","date":"2027-01-20","domains":["Geopolitics","Asia-Pacific"],"format":"Book talk","kind":"event","online":true,"org":"Royal Society for Asian Affairs","provisional":false,"score":1,"scoreNote":"Online only, so no in-person point.","scoreParts":{"base":0,"intimacy":0,"rarity":0,"stature":1},"speakers":"Dr Edward Howell","start":"18:30","title":"A New Axis of Upheaval: North Korea, Russia, China, Iran","type":"Book launch","url":"https://rsaa.org.uk/?p=32447"},{"id":"2027-01-21_isq-tim-marshall-geography","access":"Paid tickets","date":"2027-01-21","domains":["Geopolitics"],"format":"Talk","kind":"event","org":"Intelligence Squared","provisional":false,"score":4,"scoreNote":"No rarity point: part of a UK tour.","scoreParts":{"base":1,"intimacy":0,"rarity":0,"stature":3},"speakers":"Tim Marshall","start":"19:00","title":"How Geography Explains Our World","type":"Talk","url":"https://londontalks.uk/events/7311","venue":"Barbican Hall"},{"id":"2027-01-21_rip-swift-family-values","access":"Free","date":"2027-01-21","domains":["Philosophy"],"kind":"event","notes":"Time not listed.","org":"Royal Institute of Philosophy (London Lectures: Children in Philosophy)","provisional":false,"score":3,"scoreNote":"Up close: seminar room.","scoreParts":{"base":1,"intimacy":1,"rarity":0,"stature":1},"speakers":"Adam Swift","title":"Family Values in the Real World","type":"Talk","url":"https://londontalks.uk/events/9758","venue":"Room 349, Senate House"},{"id":"2027-01-22_lse-historical-economic-demography-workshop","date":"2027-01-22","domains":["Dev Econ & Econ History"],"format":"Workshop","kind":"event","notes":"Time and access not listed.","org":"LSE Economic History","provisional":true,"score":2,"scoreNote":"Up close: workshop.","scoreParts":{"base":1,"intimacy":1,"rarity":0,"stature":0},"title":"Ninth Annual Historical Economic Demography Workshop","type":"Conference & workshop","venue":"LSE"},{"id":"2027-01-25_chatham-house-miliband-emergency-watchlist","kind":"event","online":false,"provisional":false,"scoreNote":"Stature: former Foreign Secretary. Rarity: centenary lecture and annual Watchlist launch; US-based.","title":"Centenary Lecture Series: David Miliband on the human cost of forever wars","org":"Chatham House","date":"2027-01-25","start":"12:00","end":"13:00","type":"Talk","domains":["Geopolitics"],"speakers":"David Miliband (International Rescue Committee; former UK Foreign Secretary)","venue":"Chatham House, 10 St James’s Square, and online","format":"Lecture launching the IRC’s 2027 Emergency Watchlist","access":"Register; members get priority","url":"https://www.chathamhouse.org/events/upcoming","scoreParts":{"base":1,"stature":3,"rarity":1,"intimacy":0},"score":5},{"id":"2027-01-25_lse-seac-theologies-of-remembering","date":"2027-01-25","domains":["Asia-Pacific"],"end":"18:15","format":"Book launch (Islamic Indonesia)","kind":"event","org":"LSE Saw Swee Hock Southeast Asia Centre","provisional":false,"score":3,"scoreNote":"Up close: seminar room.","scoreParts":{"base":1,"intimacy":1,"rarity":0,"stature":1},"speakers":"Dr Verena Meyer","start":"17:00","title":"Theologies of Remembering","type":"Book launch","venue":"MAR.2.06, Marshall Building, LSE"},{"id":"2027-01-25_soas-magnus-peak-china","date":"2027-01-25","domains":["Asia-Pacific","Dev Econ & Econ History"],"format":"Book talk","kind":"event","notes":"","org":"SOAS China Institute","provisional":false,"score":3,"scoreNote":"","scoreParts":{"base":1,"intimacy":0,"rarity":0,"stature":2},"speakers":"George Magnus","title":"Peak China? The battle for global economic supremacy","type":"Book launch","venue":"Room RG01, SOAS Main Building","start":"17:00","url":"https://interestingtalks.in/London/peak-china-the-battle-for-global-economic-supremacy-2027-01-25"},{"id":"2027-01-25_lse-global-justice-report","kind":"event","online":false,"provisional":false,"scoreNote":"Piketty joins online only, so stature reflects the speakers in the room.","title":"Discussing the Global Justice Report","org":"LSE (Alternatives to Capitalism and LSE Law School)","date":"2027-01-25","start":"18:30","end":"20:00","type":"Talk","domains":["Dev Econ & Econ History","Climate & environment"],"speakers":"Lucas Chancel; Thomas Piketty (joining online); discussant Tania Burchardt; Lea Ypi","venue":"LSE campus (venue to ticketholders)","format":"Public event, in person and online","access":"Free, ticketed","url":"https://www.lse.ac.uk/events/justice-1","notes":"Lea Ypi’s role (chair or speaker) is not clear on the page.","scoreParts":{"base":1,"stature":2,"rarity":0,"intimacy":0},"score":3},{"id":"2027-01-26_lse-arthur-lewis-development-theory","date":"2027-01-26","domains":["Dev Econ & Econ History"],"end":"20:00","format":"Public event","kind":"event","notes":"Venue not confirmed.","org":"LSE International Development","provisional":true,"score":1,"scoreNote":"","scoreParts":{"base":1,"intimacy":0,"rarity":0,"stature":0},"start":"18:30","title":"Coming full circle? Sir Arthur Lewis and the future of development theory","type":"Talk"},{"id":"2027-01-26_lse-kaldor-experimental-junctures","access":"In-person public event","date":"2027-01-26","domains":["Geopolitics"],"end":"20:00","format":"Book launch with drinks reception and signing","kind":"event","org":"LSE","provisional":false,"score":5,"scoreNote":"Rarity: Slaughter is US-based and rarely speaks in London.","scoreParts":{"base":1,"intimacy":0,"rarity":1,"stature":3},"speakers":"Mary Kaldor, Anne-Marie Slaughter","start":"18:30","title":"Experimental Junctures (book launch)","type":"Book launch","venue":"PAN.G.01, Pankhurst House, LSE"},{"id":"2027-01-26_5x15-bregman-moral-revolution","kind":"event","online":false,"provisional":false,"scoreNote":"No rarity point: book-launch tour.","title":"5x15 Special: Rutger Bregman on Why We Need a Moral Revolution","org":"5x15 at Conway Hall","date":"2027-01-26","start":"19:00","end":"20:15","type":"Book launch","domains":["Philosophy","History & exhibitions"],"speakers":"Rutger Bregman (2025 Reith Lecturer)","venue":"Conway Hall, 25 Red Lion Square (doors 18:30)","format":"In conversation; each ticket includes a discounted copy of Moral Revolution","access":"Paid tickets (price not checked)","url":"https://www.conwayhall.org.uk/whats-on/event/rutger-bregman-on-why-we-need-a-moral-revolution/","scoreParts":{"base":1,"stature":3,"rarity":0,"intimacy":0},"score":4},{"id":"2027-01-26_soas-tim-lang-food-defence","kind":"event","online":false,"provisional":false,"scoreNote":"Rarity: annual distinguished lecture.","title":"The return of food defence: why food weaponisation brings realism to food security","org":"SOAS Food Studies Centre (Annual Distinguished Lecture 2027)","date":"2027-01-26","start":"19:00","end":"21:00","type":"Talk","domains":["Geopolitics","Dev Econ & Econ History"],"speakers":"Prof Tim Lang (City St George’s)","venue":"SOAS Gallery, SOAS","format":"Annual distinguished lecture","access":"Check the SOAS page for registration","url":"https://www.soas.ac.uk/about/event/professor-tim-lang-return-food-defence","scoreParts":{"base":1,"stature":2,"rarity":1,"intimacy":0},"score":4},{"id":"2027-01-27_ifg-ai-public-services","kind":"event","online":false,"provisional":true,"scoreNote":"","title":"How can government turn AI ambition into improved public services?","org":"Institute for Government","date":"2027-01-27","start":"12:30","type":"Talk","domains":["Tech & AI policy"],"venue":"Institute for Government (hybrid)","format":"Expert panel","access":"Free","url":"https://londontalks.uk/events/12835","notes":"Panel names not listed.","scoreParts":{"base":1,"stature":0,"rarity":0,"intimacy":0},"score":1},{"id":"2027-01-27_chatham-house-road-to-2028","kind":"event","online":false,"provisional":true,"scoreNote":"","title":"The Road to 2028: What will be America’s global role?","org":"Chatham House","date":"2027-01-27","start":"18:00","end":"19:00","type":"Talk","domains":["Geopolitics"],"venue":"Chatham House, 10 St James’s Square","format":"Panel (in person only)","access":"Register; members get priority","url":"https://www.chathamhouse.org/events/upcoming/event_format/364","notes":"Speakers not yet announced.","scoreParts":{"base":1,"stature":0,"rarity":0,"intimacy":0},"score":1},{"id":"2027-01-27_lse-predatory-ai","kind":"event","online":false,"provisional":false,"scoreNote":"","title":"Predatory AI: how we can resist corporate capture of the human mind","org":"LSE","date":"2027-01-27","start":"18:30","end":"20:00","type":"Talk","domains":["Tech & AI policy"],"speakers":"Prof Nick Couldry, Prof Gina Neff","venue":"LSE campus (venue to ticketholders)","format":"Public event, in person and online","access":"Free, ticketed","url":"https://www.lse.ac.uk/events/search-events","scoreParts":{"base":1,"stature":2,"rarity":0,"intimacy":0},"score":3},{"id":"2027-01-27_soas-digital-food-failures","kind":"event","online":false,"provisional":false,"scoreNote":"Stature: David Keen.","title":"Digital food failures and capital accumulation across the globe","org":"SOAS Food Studies Centre","date":"2027-01-27","type":"Talk","domains":["Dev Econ & Econ History"],"speakers":"David Keen, Sarah El-Kazaz, Susanne Jaspars","venue":"SOAS","notes":"Time and room not checked.","scoreParts":{"base":1,"stature":2,"rarity":0,"intimacy":0},"score":3},{"id":"2027-01-28_lse-phelan-uncertain-world","date":"2027-01-28","domains":["Geopolitics"],"end":"20:00","format":"Public lecture, in person and online","kind":"event","notes":"","org":"LSE Phelan US Centre","provisional":false,"score":5,"scoreNote":"Rescored: stature for a former Director of National Intelligence; rarity as she is US-based and rarely speaks in London.","scoreParts":{"base":1,"stature":3,"rarity":1,"intimacy":0},"start":"18:30","title":"Preparing for an uncertain world: what America needs to do","type":"Talk","venue":"LSE campus (venue to ticketholders)","speakers":"Avril Haines (President, Carnegie Endowment; US Director of National Intelligence 2021–25)","access":"Free, ticketed","url":"https://www.lse.ac.uk/events/uncertain-world"},{"id":"2027-01-28_lse-trade-order-discontents","date":"2027-01-28","domains":["Dev Econ & Econ History","Geopolitics"],"end":"20:00","format":"Public event","kind":"event","org":"LSE Economic History","provisional":false,"score":3,"scoreNote":"Stature: Kevin O’Rourke.","scoreParts":{"base":1,"intimacy":0,"rarity":0,"stature":2},"speakers":"Alan Beattie, Miriam Manchin, Kevin O’Rourke","start":"18:30","title":"The international trade order and its discontents","type":"Talk","venue":"Alumni Theatre, Cheng Kin Ku Building (CKK), LSE","url":"https://www.lse.ac.uk/economic-history/events/economic-history-event-listing"},{"id":"2027-01-28_kcl-china-male-marriage-squeeze","kind":"event","online":false,"provisional":true,"scoreNote":"Up close: research-group seminar (inferred).","title":"Masculine imaginaries and imagined masculinities in China: the male marriage squeeze as discursive practice","org":"King’s College London, Creative Contestations and Social Justice Research Group","date":"2027-01-28","type":"Talk","domains":["Asia-Pacific"],"speakers":"Dr Lisa (surname cut off on the listing)","venue":"King’s College London","url":"https://www.kcl.ac.uk/sspp/schools/global-affairs/index.aspx","notes":"Time, room and full speaker name not checked.","scoreParts":{"base":1,"stature":0,"rarity":0,"intimacy":1},"score":2},{"id":"2027-01-28_rip-gheaus-socialist-childhood","access":"Free","date":"2027-01-28","domains":["Philosophy"],"kind":"event","notes":"Time not listed.","org":"Royal Institute of Philosophy (London Lectures: Children in Philosophy)","provisional":false,"score":3,"scoreNote":"Up close: seminar room.","scoreParts":{"base":1,"intimacy":1,"rarity":0,"stature":1},"speakers":"Anca Gheaus","title":"Socialist childhood?","type":"Talk","url":"https://londontalks.uk/events/9759","venue":"Room 349, Senate House"},{"id":"2027-01-28_rip-philosophers-yard-time","kind":"event","online":false,"provisional":true,"scoreNote":"Up close: small-group discussion format (inferred).","title":"The Philosophers’ Yard: Time","org":"Royal Institute of Philosophy","date":"2027-01-28","type":"Talk","domains":["Philosophy"],"format":"Talks, a Kathak dance performance and small-group discussions","access":"Free","url":"https://londontalks.uk/events/12543","notes":"Venue, time and speakers not listed.","scoreParts":{"base":1,"stature":0,"rarity":0,"intimacy":1},"score":2},{"id":"2027-01-28_soas-food-assistance-india","kind":"event","online":false,"provisional":true,"scoreNote":"","title":"Digitalisation and Food Assistance in India: Marginalising the marginalised","org":"SOAS","date":"2027-01-28","type":"Talk","domains":["Dev Econ & Econ History"],"venue":"SOAS","notes":"Speaker, time and room not checked.","scoreParts":{"base":1,"stature":0,"rarity":0,"intimacy":0},"score":1},{"id":"2027-02-02_isq-mcauley-holocaust-memory","access":"Paid tickets","date":"2027-02-02","domains":["History & exhibitions"],"format":"Talk","kind":"event","org":"Intelligence Squared","provisional":false,"score":2,"scoreNote":"","scoreParts":{"base":1,"intimacy":0,"rarity":0,"stature":1},"speakers":"James McAuley","start":"19:00","title":"The Making of Holocaust Memory","type":"Talk","url":"https://londontalks.uk/events/7806","venue":"Swedenborg House"},{"id":"2027-02-03_chatham-house-mena-next-decade","kind":"event","online":false,"provisional":true,"scoreNote":"","title":"The Middle East and North Africa: Shaping the next decade","org":"Chatham House","date":"2027-02-03","start":"08:30","end":"19:15","type":"Conference & workshop","domains":["Geopolitics"],"venue":"Chatham House, 10 St James’s Square","access":"Conference; likely paid (not checked)","url":"https://www.chathamhouse.org/topics/politics-and-law","notes":"Speakers and pricing not checked.","scoreParts":{"base":1,"stature":0,"rarity":0,"intimacy":0},"score":1},{"id":"2027-02-03_soas-light-novels-healing-fiction","kind":"event","online":false,"provisional":true,"scoreNote":"","title":"Between Light Novels and Healing Fiction","org":"SOAS","date":"2027-02-03","type":"Talk","domains":["Asia-Pacific"],"format":"Talk on Japanese popular fiction","venue":"SOAS","url":"https://www.soas.ac.uk/study/find-course/ma-chinese-studies","notes":"Speaker, time and room not checked.","scoreParts":{"base":1,"stature":0,"rarity":0,"intimacy":0},"score":1},{"id":"2027-02-04_rip-bennett-can-children-be-blamed","access":"Free","date":"2027-02-04","domains":["Philosophy"],"kind":"event","notes":"Time not listed.","org":"Royal Institute of Philosophy (London Lectures: Children in Philosophy)","provisional":false,"score":3,"scoreNote":"Up close: seminar room.","scoreParts":{"base":1,"intimacy":1,"rarity":0,"stature":1},"speakers":"Prof Christopher Bennett","title":"Can children be blamed?","type":"Talk","url":"https://londontalks.uk/events/11156","venue":"Room 349, Senate House"},{"id":"2027-02-08_lse-six-challenges-political-economy","kind":"event","online":false,"provisional":true,"scoreNote":"","title":"Six challenges for the social sciences: political economy","org":"LSE","date":"2027-02-08","start":"18:30","end":"20:00","type":"Talk","domains":["Dev Econ & Econ History"],"speakers":"To be announced (series chaired by LSE President Larry Kramer)","venue":"LSE campus","format":"Public event","url":"https://www.lse.ac.uk/government/events/events-programme","scoreParts":{"base":1,"stature":0,"rarity":0,"intimacy":0},"score":1},{"id":"2027-02-11_rip-berg-survival-of-humanity","access":"Free","date":"2027-02-11","domains":["Philosophy"],"kind":"event","notes":"Time not listed.","org":"Royal Institute of Philosophy (London Lectures: Children in Philosophy)","provisional":false,"score":3,"scoreNote":"Up close: seminar room.","scoreParts":{"base":1,"intimacy":1,"rarity":0,"stature":1},"speakers":"Anastasia Berg","title":"Coming to an End: Why Care About the Survival of Humanity?","type":"Talk","url":"https://londontalks.uk/events/11157","venue":"Room 349, Senate House"},{"id":"2027-02-17_hinton-harari-barbican","access":"Paid tickets; likely to sell fast","date":"2027-02-17","domains":["Philosophy","Tech & AI policy"],"format":"Conversation on AI and humanity’s future","kind":"event","org":"Intelligence Squared","provisional":false,"score":5,"scoreNote":"Rarity: rare joint appearance.","scoreParts":{"base":1,"intimacy":0,"rarity":1,"stature":3},"speakers":"Geoffrey Hinton, Yuval Noah Harari","start":"19:00","title":"Geoffrey Hinton & Yuval Noah Harari: AI and Humanity’s Future","type":"Talk","url":"https://londontalks.uk/events/11765","venue":"Barbican Hall"},{"id":"2027-02-18_rip-cook-justice-schooling","access":"Free","date":"2027-02-18","domains":["Philosophy"],"kind":"event","notes":"Time not listed.","org":"Royal Institute of Philosophy (London Lectures: Children in Philosophy)","provisional":false,"score":3,"scoreNote":"Up close: seminar room.","scoreParts":{"base":1,"intimacy":1,"rarity":0,"stature":1},"speakers":"Dr Phillip Cook","title":"Is There Any Difference Between Justice in Schooling and Justice in Education?","type":"Talk","url":"https://londontalks.uk/events/11359","venue":"Room 349, Senate House"},{"id":"2027-02-24_isq-tooze-green-energy-china","access":"Ticketed; check price","date":"2027-02-24","domains":["Geopolitics","Dev Econ & Econ History","Asia-Pacific","Climate & environment"],"format":"Talk","kind":"event","org":"Intelligence Squared","provisional":false,"score":4,"scoreNote":"","scoreParts":{"base":1,"intimacy":0,"rarity":0,"stature":3},"speakers":"Adam Tooze","start":"19:30","title":"Has the West Lost the Green-Energy Race to China?","type":"Talk","url":"https://londontalks.uk/events/12975","venue":"Conway Hall"},{"id":"2027-03-02_rusi-uk-cyber-effects-conference","date":"2027-03-02","domains":["Geopolitics"],"format":"Conference on offensive cyber effects operations","kind":"event","notes":"Time and access not listed.","org":"RUSI","provisional":true,"score":1,"scoreNote":"","scoreParts":{"base":1,"intimacy":0,"rarity":0,"stature":0},"title":"UK Cyber Effects Network Conference 2027","type":"Conference & workshop","url":"https://my.rusi.org/events/uk-cyber-effects-network-conference-2027.html","venue":"London","endDate":"2027-03-03"},{"id":"2027-03-04_rip-olsaretti-pronatalism","access":"Free","date":"2027-03-04","domains":["Philosophy"],"kind":"event","notes":"Time not listed.","org":"Royal Institute of Philosophy (London Lectures: Children in Philosophy)","provisional":false,"score":3,"scoreNote":"Up close: seminar room.","scoreParts":{"base":1,"intimacy":1,"rarity":0,"stature":1},"speakers":"Prof Serena Olsaretti","title":"The Ethics of Pronatalism","type":"Talk","url":"https://londontalks.uk/events/12202","venue":"Room 349, Senate House"},{"id":"2027-03-11_rip-schaubroeck-loved-as-child","access":"Free","date":"2027-03-11","domains":["Philosophy"],"kind":"event","notes":"Time not listed.","org":"Royal Institute of Philosophy (London Lectures: Children in Philosophy)","provisional":false,"score":3,"scoreNote":"Up close: seminar room.","scoreParts":{"base":1,"intimacy":1,"rarity":0,"stature":1},"speakers":"Prof Katrien Schaubroeck","title":"Can being loved as a child make you a better person?","type":"Talk","url":"https://londontalks.uk/events/12678","venue":"Room 349, Senate House"},{"id":"2027-04-29_rip-crane-annual-london-lecture","date":"2027-04-29","domains":["Philosophy"],"format":"Annual London Lecture","kind":"event","notes":"Venue and time TBC.","org":"Royal Institute of Philosophy","provisional":false,"score":4,"scoreNote":"Rarity: Annual London Lecture.","scoreParts":{"base":1,"intimacy":0,"rarity":1,"stature":2},"speakers":"Prof Tim Crane","title":"How is the human mind embodied?","type":"Talk","url":"https://londontalks.uk/events/12980"}]}</script>
 <script>
 (function () {
   "use strict";
@@ -233,6 +361,8 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
     { key: "Arts & culture nights", c: "var(--t-arts)" }
   ];
   var TYPES = ["Talk", "Book launch", "Exhibition", "Screening", "Conference & workshop"];
+  var SCORE_STEPS = [{ v: 0, label: "All" }, { v: 3, label: "3+" }, { v: 4, label: "4+" }, { v: 5, label: "5+" }];
+  var EVENING = 17 * 60;
   var COLOR = {};
   THEMES.forEach(function (t) { COLOR[t.key] = t.c; });
 
@@ -244,6 +374,8 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
   function asDate(s) { return new Date(s + "T12:00:00"); }
   function addDays(s, n) { var d = asDate(s); d.setDate(d.getDate() + n); return ymd(d); }
   function mondayOf(s) { var d = asDate(s); d.setDate(d.getDate() - ((d.getDay() + 6) % 7)); return ymd(d); }
+  function monthKey(s) { return s.slice(0, 7); }
+  function nextMonthKey(k) { var y = +k.slice(0, 4), m = +k.slice(5, 7); m++; if (m > 12) { m = 1; y++; } return y + "-" + pad(m); }
   function fmt(s, o) { try { return asDate(s).toLocaleDateString("en-GB", o); } catch (e) { return s; } }
   function mins(t) { var m = /^(\d{1,2}):(\d{2})$/.exec(str(t).trim()); return m ? (+m[1]) * 60 + (+m[2]) : null; }
   function el(tag, cls, text) { var n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; }
@@ -251,10 +383,15 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
   function today() { return ymd(new Date()); }
   function load(k, f) { try { var v = localStorage.getItem(k); return v ? JSON.parse(v) : f; } catch (e) { return f; } }
   function save(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
-  function colorOf(e) { var d = (e.domains || [])[0]; return COLOR[d] || "var(--muted)"; }
-  function endOf(e) { return str(e.endDate) || str(e.date); }
+  function colorOf(e) { var d = (e.domains || [])[0]; return COLOR[d] || "var(--faint)"; }
+  function endOf(e) { return str(e.endDate) || (isExhibition(e) ? "9999-12-31" : str(e.date)); }
+  function isMulti(e) { return !!(e.endDate && e.endDate !== e.date); }
   function isExhibition(e) { return e.kind === "exhibition" || e.type === "Exhibition"; }
+  function isMust(e) { return e.score >= 4; }
   function timeText(e) { var s = str(e.start), n = str(e.end); return s ? (n ? s + "\u2013" + n : s) : "Time TBC"; }
+  function reduceMotion() { return !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches); }
+  function narrow() { return !!(window.matchMedia && window.matchMedia("(max-width: 640px)").matches); }
+  function scrollToEl(node) { if (node && node.scrollIntoView) node.scrollIntoView({ behavior: reduceMotion() ? "auto" : "smooth", block: "start" }); }
 
   /* ---------- data ---------- */
   function clean(raw) {
@@ -281,25 +418,30 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
 
   /* ---------- state ---------- */
   var prefs = load("le-prefs", {}) || {};
+  var startMin = typeof prefs.minScore === "number" ? prefs.minScore : (prefs.mustGo === false ? 0 : 4);
+  if (!SCORE_STEPS.some(function (s) { return s.v === startMin; })) startMin = 4;
   var state = {
     view: "list",
     q: "",
     themes: new Set(Array.isArray(prefs.themes) ? prefs.themes.filter(function (k) { return COLOR[k]; }) : []),
-    types: new Set(Array.isArray(prefs.types) ? prefs.types : []),
-    mustGo: prefs.mustGo !== false,
+    types: new Set(Array.isArray(prefs.types) ? prefs.types.filter(function (k) { return TYPES.indexOf(k) >= 0; }) : []),
+    minScore: startMin,
     hideOnline: !!prefs.hideOnline,
     weekStart: mondayOf(today()),
-    monthStart: today().slice(0, 7) + "-01",
+    monthStart: monthKey(today()) + "-01",
+    weekMode: prefs.weekMode === "grid" || prefs.weekMode === "agenda" ? prefs.weekMode : (narrow() ? "agenda" : "grid"),
     selected: null,
-    selectedDay: null
+    selectedDay: null,
+    collapsed: new Set(),
+    knownMonths: new Set(),
+    open: new Set()
   };
   function savePrefs() {
-    save("le-prefs", { themes: Array.from(state.themes), types: Array.from(state.types), mustGo: state.mustGo, hideOnline: state.hideOnline });
+    save("le-prefs", { themes: Array.from(state.themes), types: Array.from(state.types), minScore: state.minScore, hideOnline: state.hideOnline, weekMode: state.weekMode });
   }
 
-  /* ---------- filters UI ---------- */
-  var themesBox = document.getElementById("themes");
-  var typesBox = document.getElementById("types");
+  /* ---------- controls ---------- */
+  var themesBox = document.getElementById("themes"), typesBox = document.getElementById("types");
   function makeChip(label, set, color, box) {
     var b = el("button", "chip"); b.type = "button";
     if (color) b.style.setProperty("--c", color);
@@ -316,16 +458,39 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
   THEMES.forEach(function (t) { makeChip(t.key, state.themes, t.c, themesBox); });
   TYPES.forEach(function (t) { makeChip(t, state.types, null, typesBox); });
 
-  var cbMust = document.getElementById("mustgo"), cbOn = document.getElementById("online");
-  cbMust.checked = state.mustGo; cbOn.checked = state.hideOnline;
-  cbMust.addEventListener("change", function () { state.mustGo = cbMust.checked; savePrefs(); render(); });
+  var scoreBox = document.getElementById("minscore");
+  SCORE_STEPS.forEach(function (s) {
+    var b = el("button", "ctl", s.label); b.type = "button";
+    b.setAttribute("role", "radio");
+    b.setAttribute("aria-label", s.v ? "Score " + s.label + (s.v === 4 ? " (must-go)" : "") : "All scores");
+    b.addEventListener("click", function () { state.minScore = s.v; savePrefs(); syncScore(); render(); });
+    b.dataset.v = String(s.v);
+    scoreBox.appendChild(b);
+  });
+  function syncScore() {
+    Array.prototype.forEach.call(scoreBox.children, function (b) {
+      var on = +b.dataset.v === state.minScore;
+      b.setAttribute("aria-checked", on ? "true" : "false");
+      b.tabIndex = on ? 0 : -1;
+    });
+  }
+  scoreBox.addEventListener("keydown", function (ev) {
+    if (ev.key !== "ArrowRight" && ev.key !== "ArrowLeft") return;
+    var i = SCORE_STEPS.findIndex(function (s) { return s.v === state.minScore; });
+    i = (i + (ev.key === "ArrowRight" ? 1 : -1) + SCORE_STEPS.length) % SCORE_STEPS.length;
+    state.minScore = SCORE_STEPS[i].v; savePrefs(); syncScore(); render();
+    scoreBox.children[i].focus(); ev.preventDefault();
+  });
+  syncScore();
+
+  var cbOn = document.getElementById("online");
+  cbOn.checked = state.hideOnline;
   cbOn.addEventListener("change", function () { state.hideOnline = cbOn.checked; savePrefs(); render(); });
   document.getElementById("clear").addEventListener("click", function () {
-    state.themes.clear(); state.types.clear(); state.mustGo = true; state.hideOnline = false; state.q = "";
-    document.getElementById("q").value = "";
-    cbMust.checked = true; cbOn.checked = false;
+    state.themes.clear(); state.types.clear(); state.minScore = 4; state.hideOnline = false; state.q = "";
+    document.getElementById("q").value = ""; cbOn.checked = false;
     Array.prototype.forEach.call(document.querySelectorAll(".chip"), function (c) { c.setAttribute("aria-pressed", "false"); });
-    savePrefs(); render();
+    savePrefs(); syncScore(); render();
   });
   var qTimer = null;
   document.getElementById("q").addEventListener("input", function (ev) {
@@ -333,11 +498,14 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
     var v = ev.target.value;
     qTimer = setTimeout(function () { state.q = v.trim().toLowerCase(); render(); }, 150);
   });
-  if (window.matchMedia && window.matchMedia("(min-width: 641px)").matches) document.getElementById("filters").open = true;
+  if (!narrow()) document.getElementById("filters").open = true;
 
   function passes(e) {
-    if (state.mustGo && e.score < 4 && !(e.provisional && num(e.parts.rarity) >= 1)) return false;
     if (e.restricted) return false;
+    if (state.minScore > 0) {
+      var flagshipTBC = e.provisional && num(e.parts.rarity) >= 1 && state.minScore <= 4;
+      if (e.score < state.minScore && !flagshipTBC) return false;
+    }
     if (state.hideOnline && e.online) return false;
     if (state.themes.size && !e.domains.some(function (d) { return state.themes.has(d); })) return false;
     if (state.types.size && !state.types.has(e.type)) return false;
@@ -348,13 +516,57 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
     return true;
   }
 
-  /* ---------- shared renderers ---------- */
+  /* ---------- clash and layout helpers ---------- */
+  function span(e) {
+    var s = mins(e.start); if (s == null || isMulti(e)) return null;
+    var en = mins(e.end); if (en == null || en <= s) en = s + 90;
+    return { s: s, e: en };
+  }
+  function clashes(list) {
+    var out = {};
+    var timed = list.filter(function (e) { return !e.online && span(e); });
+    for (var i = 0; i < timed.length; i++) {
+      var a = timed[i], sa = span(a);
+      for (var j = i + 1; j < timed.length; j++) {
+        var c = timed[j], sc = span(c);
+        if (sa.s < sc.e && sc.s < sa.e) { (out[a.id] = out[a.id] || []).push(c); (out[c.id] = out[c.id] || []).push(a); }
+      }
+    }
+    return out;
+  }
+  function byTime(a, b) {
+    var am = mins(a.start), bm = mins(b.start);
+    if (am == null && bm == null) return a.title.localeCompare(b.title);
+    if (am == null) return 1; if (bm == null) return -1; return am - bm;
+  }
+  function byScoreThenTime(a, b) { return (b.score - a.score) || byTime(a, b); }
+  function covers(e, day) { return e.date <= day && endOf(e) >= day; }
+  function clusterize(items) {
+    var sorted = items.slice().sort(function (a, b) { return a.s - b.s || b.en - a.en; });
+    var out = [], cur = [], curEnd = -1;
+    sorted.forEach(function (it) {
+      if (cur.length && it.s >= curEnd) { out.push(cur); cur = []; curEnd = -1; }
+      cur.push(it); curEnd = Math.max(curEnd, it.en);
+    });
+    if (cur.length) out.push(cur);
+    return out;
+  }
+  function bestEvening(dayEvs) {
+    var eve = dayEvs.filter(function (e) { var s = span(e); return s && !e.online && s.e > EVENING + 30; });
+    eve.sort(byScoreThenTime);
+    return { best: eve[0] || null, count: eve.length };
+  }
+
+  /* ---------- card ---------- */
   function pips(score) {
-    var w = el("span", "pips");
-    w.setAttribute("role", "img");
-    w.setAttribute("aria-label", "Must-go score " + score + " of 6");
-    w.title = "Must-go " + score + "/6";
-    for (var i = 1; i <= 6; i++) w.appendChild(el("i", i <= score ? "on" : ""));
+    var w = el("span", "score" + (score >= 4 ? " must" : ""));
+    var p = el("span", "pips");
+    p.setAttribute("aria-hidden", "true");
+    for (var i = 1; i <= 6; i++) p.appendChild(el("i", i <= score ? "on" : ""));
+    w.appendChild(p);
+    w.appendChild(el("span", null, score + "/6"));
+    w.title = "Must-go score " + score + " of 6";
+    w.setAttribute("aria-label", "Score " + score + " of 6" + (score >= 4 ? ", must-go" : ""));
     return w;
   }
   function titleInto(h, e) {
@@ -369,93 +581,150 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
       ? [["In person", p.base], ["Significance", p.significance], ["Rarity", p.rarity]]
       : [[num(p.base) ? "In person" : "Online only", p.base], ["Stature", p.stature], ["Rare", p.rarity], ["Up close", p.intimacy]];
     var w = el("div", "why");
-    w.appendChild(el("span", null, "Score " + e.score + "/6"));
-    rows.forEach(function (r) {
-      var v = num(r[1]);
-      w.appendChild(el("span", "part" + (v ? "" : " zero"), r[0] + " +" + v));
-    });
-    var frag = document.createDocumentFragment();
-    frag.appendChild(w);
-    if (e.scoreNote) frag.appendChild(el("p", "why-note", e.scoreNote));
-    return frag;
+    rows.forEach(function (r) { var v = num(r[1]); w.appendChild(el("span", "part" + (v ? "" : " zero"), r[0] + " +" + v)); });
+    return w;
+  }
+  function annot(cls, label, text) {
+    var p = el("p", "annot " + cls);
+    if (label) p.appendChild(el("b", null, label));
+    p.appendChild(document.createTextNode(text));
+    return p;
+  }
+  function moreSection(e, extraFacts) {
+    var d = el("details", "more");
+    if (state.open.has(e.id)) d.open = true;
+    d.addEventListener("toggle", function () { if (d.open) state.open.add(e.id); else state.open.delete(e.id); });
+    d.appendChild(el("summary", null, "Score breakdown and details"));
+    var body = el("div", "more-body");
+    var dl = el("dl", "facts");
+    (extraFacts || []).forEach(function (f) { if (!f[1]) return; dl.appendChild(el("dt", null, f[0])); dl.appendChild(el("dd", null, f[1])); });
+    if (dl.children.length) body.appendChild(dl);
+    body.appendChild(breakdown(e));
+    if (e.scoreNote) body.appendChild(annot("inferred", "Why:", e.scoreNote));
+    d.appendChild(body);
+    return d;
   }
   function card(e, clashWith) {
     var t = today();
     var li = el("li", "card" + (endOf(e) < t ? " past" : ""));
+    li.id = "ev-" + e.id;
     var sp = el("div", "spine");
     (e.domains.length ? e.domains : [""]).forEach(function (d) { var s = el("span"); s.style.setProperty("--c", COLOR[d] || "var(--line)"); sp.appendChild(s); });
     li.appendChild(sp);
     var b = el("div", "card-body");
-    var h = el("div", "card-head");
-    h.appendChild(el("span", "time" + (e.start ? "" : " tbc"), timeText(e)));
-    h.appendChild(pips(e.score));
-    h.appendChild(el("span", "badge type", e.type));
-    if (clashWith && clashWith.length) h.appendChild(el("span", "badge clash", "Clash"));
-    if (e.provisional) h.appendChild(el("span", "badge tbc", "Speakers TBC"));
-    if (e.online) h.appendChild(el("span", "badge", "Online only"));
-    if (e.endDate && e.endDate !== e.date) h.appendChild(el("span", "badge", "Until " + fmt(e.endDate, { weekday: "short", day: "numeric", month: "short" })));
-    b.appendChild(h);
-    b.appendChild(titleInto(el("h3"), e));
+
+    var top = el("div", "card-top");
+    top.appendChild(el("span", "time" + (e.start ? "" : " tbc"), timeText(e)));
+    top.appendChild(pips(e.score));
+    if (clashWith && clashWith.length) top.appendChild(el("span", "badge clash", "Clash"));
+    if (e.provisional) top.appendChild(el("span", "badge tbc", "Speakers TBC"));
+    if (e.online) top.appendChild(el("span", "badge", "Online only"));
+    if (isMulti(e)) top.appendChild(el("span", "badge", "Until " + fmt(e.endDate, { weekday: "short", day: "numeric", month: "short" })));
+    b.appendChild(top);
+
+    var head = el("div", "card-head");
+    head.appendChild(titleInto(el("h3"), e));
     var org = el("p", "org", e.org);
     var tl = el("span", "themes-line");
     e.domains.forEach(function (d) { var s = el("span", null, d); s.style.setProperty("--c", COLOR[d] || "var(--muted)"); tl.appendChild(s); });
     org.appendChild(tl);
-    b.appendChild(org);
+    head.appendChild(org);
+    b.appendChild(head);
+
     var dl = el("dl", "facts");
-    [["Speakers", e.speakers], ["Where", e.venue], ["About", e.format], ["Access", e.access]].forEach(function (p) {
+    [["Speakers", e.speakers], ["Where", e.venue], ["Access", e.access]].forEach(function (p) {
       if (!p[1]) return; dl.appendChild(el("dt", null, p[0])); dl.appendChild(el("dd", null, p[1]));
     });
     if (dl.children.length) b.appendChild(dl);
-    b.appendChild(breakdown(e));
-    if (clashWith && clashWith.length) b.appendChild(el("p", "overlap", "Overlaps with " + clashWith.map(function (o) { return "\u201C" + o.title + "\u201D"; }).join(", ")));
-    if (e.notes) b.appendChild(el("p", "check", "Check: " + e.notes));
+
+    var notes = el("div", "annots");
+    if (clashWith && clashWith.length) notes.appendChild(annot("clash", "Clashes with", clashWith.map(function (o) { return "\u201C" + o.title + "\u201D"; }).join(", ")));
+    if (e.notes) notes.appendChild(annot("check", "Check:", e.notes));
+    if (notes.children.length) b.appendChild(notes);
+
+    b.appendChild(moreSection(e, [["About", e.format], ["Type", e.type]]));
     li.appendChild(b);
     return li;
   }
-  function clashes(list) {
-    var out = {};
-    var timed = list.filter(function (e) { return !e.online && mins(e.start) != null && !(e.endDate && e.endDate !== e.date); });
-    for (var i = 0; i < timed.length; i++) {
-      var a = timed[i], as = mins(a.start), ae = mins(a.end); if (ae == null || ae <= as) ae = as + 90;
-      for (var j = i + 1; j < timed.length; j++) {
-        var c = timed[j], cs = mins(c.start), ce = mins(c.end); if (ce == null || ce <= cs) ce = cs + 90;
-        if (as < ce && cs < ae) { (out[a.id] = out[a.id] || []).push(c); (out[c.id] = out[c.id] || []).push(a); }
-      }
-    }
-    return out;
-  }
-  function byTime(a, b) {
-    var am = mins(a.start), bm = mins(b.start);
-    if (am == null && bm == null) return a.title.localeCompare(b.title);
-    if (am == null) return 1; if (bm == null) return -1; return am - bm;
-  }
-  function covers(e, day) { return e.date <= day && endOf(e) >= day; }
 
   /* ---------- list view ---------- */
+  var monthNav = document.getElementById("monthnav");
+  var todayAnchor = null;
   function renderList(box, visible) {
     var t = today();
     var list = visible.filter(function (e) { return !isExhibition(e) && endOf(e) >= t; });
     list.sort(function (a, b) { return a.date.localeCompare(b.date) || byTime(a, b); });
-    if (!list.length) { box.appendChild(el("p", "empty", "No upcoming events match these filters.")); return; }
+    monthNav.textContent = "";
+    todayAnchor = null;
+    if (!list.length) { box.appendChild(el("p", "empty", "No upcoming events match these filters. Try a lower score or reset the filters.")); monthNav.hidden = true; return; }
+
     var groups = {};
     list.forEach(function (e) { var d = e.date < t ? t : e.date; (groups[d] = groups[d] || []).push(e); });
-    var lastMonth = "";
-    Object.keys(groups).sort().forEach(function (d) {
-      if (d.slice(0, 7) !== lastMonth) { box.appendChild(el("h2", "month-h", fmt(d, { month: "long", year: "numeric" }))); lastMonth = d.slice(0, 7); }
-      var evs = groups[d], cl = clashes(evs);
-      var sec = el("section", "day");
-      sec.setAttribute("aria-label", fmt(d, { weekday: "long", day: "numeric", month: "long" }));
-      var r = el("div", "rail");
-      r.appendChild(el("span", "dow", fmt(d, { weekday: "short" })));
-      r.appendChild(el("span", "dnum", String(asDate(d).getDate())));
-      r.appendChild(el("span", "mon", fmt(d, { month: "short" })));
-      if (d === t) r.appendChild(el("span", "today", "Today"));
-      sec.appendChild(r);
-      var ol = el("ol", "events");
-      evs.forEach(function (e) { ol.appendChild(card(e, cl[e.id])); });
-      sec.appendChild(ol);
-      box.appendChild(sec);
+    var byMonth = {};
+    Object.keys(groups).sort().forEach(function (d) { (byMonth[monthKey(d)] = byMonth[monthKey(d)] || []).push(d); });
+    var limit = nextMonthKey(monthKey(t));
+    Object.keys(byMonth).forEach(function (m) {
+      if (!state.knownMonths.has(m)) { state.knownMonths.add(m); if (m > limit) state.collapsed.add(m); }
     });
+
+    Object.keys(byMonth).sort().forEach(function (m) {
+      var days = byMonth[m];
+      var evs = []; days.forEach(function (d) { evs = evs.concat(groups[d]); });
+      var mustN = evs.filter(isMust).length;
+      var label = fmt(m + "-01", { month: "long", year: "numeric" });
+      var sec = el("section", "month");
+      sec.id = "m-" + m;
+      sec.dataset.month = m;
+      var h = el("h2", "month-h");
+      var tg = el("button", "month-toggle"); tg.type = "button";
+      var collapsed = state.collapsed.has(m);
+      tg.setAttribute("aria-expanded", collapsed ? "false" : "true");
+      tg.appendChild(el("span", "m-name", label));
+      tg.appendChild(el("span", "m-sum", evs.length + (evs.length === 1 ? " event" : " events") + (mustN ? ", " + mustN + " must-go" : "")));
+      tg.appendChild(el("span", "m-caret", collapsed ? "Show" : "Hide"));
+      tg.addEventListener("click", function () {
+        if (state.collapsed.has(m)) state.collapsed.delete(m); else state.collapsed.add(m);
+        render();
+        scrollToEl(document.getElementById("m-" + m));
+      });
+      h.appendChild(tg);
+      sec.appendChild(h);
+
+      if (collapsed) {
+        sec.appendChild(el("p", "month-collapsed", "Collapsed. Select the month name to show its events."));
+      } else {
+        days.forEach(function (d) {
+          var dayEvs = groups[d], cl = clashes(dayEvs);
+          var ds = el("section", "day");
+          ds.id = "d-" + d;
+          ds.setAttribute("aria-label", fmt(d, { weekday: "long", day: "numeric", month: "long" }));
+          var r = el("div", "rail");
+          r.appendChild(el("span", "dow", fmt(d, { weekday: "short" })));
+          r.appendChild(el("span", "dnum", String(asDate(d).getDate())));
+          r.appendChild(el("span", "mon", fmt(d, { month: "short" })));
+          if (d === t) r.appendChild(el("span", "today", "Today"));
+          ds.appendChild(r);
+          var ol = el("ol", "events");
+          dayEvs.forEach(function (e) { ol.appendChild(card(e, cl[e.id])); });
+          ds.appendChild(ol);
+          sec.appendChild(ds);
+          if (!todayAnchor) todayAnchor = ds;
+        });
+      }
+      box.appendChild(sec);
+
+      var nb = el("button", "ctl"); nb.type = "button";
+      nb.dataset.month = m;
+      nb.appendChild(document.createTextNode(fmt(m + "-01", { month: "short", year: "numeric" })));
+      nb.appendChild(el("b", null, String(evs.length)));
+      nb.setAttribute("aria-label", label + ", " + evs.length + " events");
+      nb.addEventListener("click", function () {
+        if (state.collapsed.has(m)) { state.collapsed.delete(m); render(); }
+        scrollToEl(document.getElementById("m-" + m));
+      });
+      monthNav.appendChild(nb);
+    });
+    monthNav.hidden = false;
   }
 
   function renderOnNow(visible) {
@@ -465,30 +734,31 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
     var ul = document.getElementById("onnow-list"); ul.textContent = "";
     exh.forEach(function (e) {
       var li = el("li", "exh"); li.style.setProperty("--c", colorOf(e));
-      var top = el("div", "card-head");
+      var top = el("div", "card-top");
       top.appendChild(pips(e.score));
       if (endOf(e) <= addDays(t, 21)) top.appendChild(el("span", "badge soon", "Closes soon"));
       li.appendChild(top);
       li.appendChild(titleInto(el("h3"), e));
       if (e.venue) li.appendChild(el("p", null, e.venue));
-      li.appendChild(el("p", null, ["Until " + fmt(endOf(e), { day: "numeric", month: "long", year: "numeric" }), e.access].filter(Boolean).join(". ")));
-      li.appendChild(breakdown(e));
-      if (e.notes) li.appendChild(el("p", "check", "Check: " + e.notes));
+      li.appendChild(el("p", null, [e.endDate ? "Until " + fmt(e.endDate, { day: "numeric", month: "long", year: "numeric" }) : "No closing date listed", e.access].filter(Boolean).join(". ")));
+      if (e.notes) li.appendChild(annot("check", "Check:", e.notes));
+      li.appendChild(moreSection(e, []));
       ul.appendChild(li);
     });
     document.getElementById("onnow").hidden = !(state.view === "list" && exh.length);
   }
 
-  /* ---------- week view ---------- */
-  function navBar(title, onPrev, onNow, onNext, nowLabel) {
+  /* ---------- calendar shared ---------- */
+  function navBar(title, onPrev, onNow, onNext, nowLabel, extra) {
     var nav = el("div", "cal-nav");
     nav.appendChild(el("h2", null, title));
+    if (extra) nav.appendChild(extra);
     [["\u2039 Previous", onPrev], [nowLabel, onNow], ["Next \u203A", onNext]].forEach(function (p) {
-      var b = el("button", "btn", p[0]); b.type = "button"; b.addEventListener("click", p[1]); nav.appendChild(b);
+      var b = el("button", "ctl", p[0]); b.type = "button"; b.addEventListener("click", p[1]); nav.appendChild(b);
     });
     return nav;
   }
-  function detailPanel(list, heading) {
+  function panelOf(list, heading) {
     var p = el("div", "panel");
     if (heading) p.appendChild(el("h2", "section", heading));
     var ol = el("ol", "events");
@@ -497,41 +767,84 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
     p.appendChild(ol);
     return p;
   }
+
+  /* ---------- week view ---------- */
   function renderWeek(box, visible) {
     var t = today(), ws = state.weekStart, days = [];
     for (var i = 0; i < 7; i++) days.push(addDays(ws, i));
     var title = fmt(days[0], { day: "numeric", month: "short" }) + " \u2013 " + fmt(days[6], { day: "numeric", month: "short", year: "numeric" });
+    var mode = el("div", "seg");
+    [["grid", "Grid"], ["agenda", "Agenda"]].forEach(function (m) {
+      var b = el("button", "ctl", m[1]); b.type = "button";
+      b.setAttribute("aria-pressed", state.weekMode === m[0] ? "true" : "false");
+      b.addEventListener("click", function () { state.weekMode = m[0]; savePrefs(); render(); });
+      mode.appendChild(b);
+    });
     box.appendChild(navBar(title,
       function () { state.weekStart = addDays(ws, -7); state.selected = null; render(); },
       function () { state.weekStart = mondayOf(t); state.selected = null; render(); },
-      function () { state.weekStart = addDays(ws, 7); state.selected = null; render(); }, "This week"));
+      function () { state.weekStart = addDays(ws, 7); state.selected = null; render(); }, "This week", mode));
 
     var evs = visible.filter(function (e) { return !isExhibition(e) && e.date <= days[6] && endOf(e) >= days[0]; });
+    var perDay = days.map(function (d) { return evs.filter(function (e) { return covers(e, d); }).sort(byTime); });
+
+    if (state.weekMode === "agenda") renderAgenda(box, days, perDay);
+    else renderWeekGrid(box, days, perDay);
+
+    if (!evs.length) box.appendChild(el("p", "empty", "Nothing this week with these filters. Try the next week or a lower score."));
+    if (state.weekMode === "grid") {
+      var sel = evs.filter(function (e) { return e.id === state.selected; });
+      if (sel.length) box.appendChild(panelOf(sel));
+      else if (evs.length) box.appendChild(el("p", "hint", "Select an event to see its details."));
+    }
+  }
+  function selectButton(node, e) {
+    node.setAttribute("aria-pressed", state.selected === e.id ? "true" : "false");
+    node.addEventListener("click", function () {
+      state.selected = state.selected === e.id ? null : e.id; render();
+      var p = document.querySelector("#view-week .panel");
+      if (p && state.selected && narrow()) scrollToEl(p);
+    });
+  }
+  function renderWeekGrid(box, days, perDay) {
+    var t = today();
     var scroll = el("div", "scroll");
     var g = el("div", "wk");
     g.appendChild(el("div", "wk-corner"));
-    days.forEach(function (d) {
+    days.forEach(function (d, i) {
       var h = el("div", "wk-h" + (d === t ? " is-today" : ""));
       h.appendChild(el("b", null, String(asDate(d).getDate())));
       h.appendChild(el("span", null, fmt(d, { weekday: "short" })));
+      var n = perDay[i].length;
+      h.appendChild(el("span", "cnt", n ? n + (n === 1 ? " event" : " events") : "No events"));
       g.appendChild(h);
     });
-    g.appendChild(el("div", "wk-allday-label", "TBC or all day"));
-    var perDayTimed = [];
-    days.forEach(function (d) {
+    g.appendChild(el("div", "wk-label", "Evening pick"));
+    days.forEach(function (d, i) {
+      var cell = el("div", "wk-eve");
+      var be = bestEvening(perDay[i]);
+      if (be.best) {
+        var c = el("button", "chipev" + (isMust(be.best) ? " must" : ""), (isMust(be.best) ? "\u2605 " : "") + be.best.score + "/6 " + be.best.title);
+        c.type = "button"; c.style.setProperty("--c", colorOf(be.best));
+        c.title = be.best.title;
+        selectButton(c, be.best);
+        cell.appendChild(c);
+        if (be.count > 1) cell.appendChild(el("span", "free", "+" + (be.count - 1) + " other evening option" + (be.count > 2 ? "s" : "")));
+      } else cell.appendChild(el("span", "free", "Free evening"));
+      g.appendChild(cell);
+    });
+    g.appendChild(el("div", "wk-label", "TBC or all day"));
+    var timedPerDay = [];
+    days.forEach(function (d, i) {
       var cell = el("div", "wk-allday" + (d < t ? " is-past" : ""));
       var timed = [];
-      evs.filter(function (e) { return covers(e, d); }).sort(byTime).forEach(function (e) {
-        var multi = e.endDate && e.endDate !== e.date;
-        if (mins(e.start) == null || multi) {
-          var c = el("button", "chipev", e.title); c.type = "button";
-          c.style.setProperty("--c", colorOf(e));
-          c.setAttribute("aria-pressed", state.selected === e.id ? "true" : "false");
-          c.addEventListener("click", function () { state.selected = state.selected === e.id ? null : e.id; render(); });
-          cell.appendChild(c);
+      perDay[i].forEach(function (e) {
+        if (!span(e)) {
+          var c = el("button", "chipev" + (isMust(e) ? " must" : ""), e.title); c.type = "button";
+          c.style.setProperty("--c", colorOf(e)); selectButton(c, e); cell.appendChild(c);
         } else timed.push(e);
       });
-      perDayTimed.push(timed);
+      timedPerDay.push(timed);
       g.appendChild(cell);
     });
     var gut = el("div", "wk-gutter");
@@ -540,19 +853,13 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
     var START = 8 * 60, END = 22 * 60;
     days.forEach(function (d, i) {
       var col = el("div", "wk-col" + (d < t ? " is-past" : ""));
-      var items = perDayTimed[i].map(function (e) {
-        var s = Math.max(START, Math.min(mins(e.start), END - 30));
-        var en = mins(e.end); if (en == null || en <= mins(e.start)) en = mins(e.start) + 90;
-        en = Math.min(END, Math.max(en, s + 30));
+      var items = timedPerDay[i].map(function (e) {
+        var sp2 = span(e);
+        var s = Math.max(START, Math.min(sp2.s, END - 30));
+        var en = Math.min(END, Math.max(sp2.e, s + 30));
         return { e: e, s: s, en: en };
-      }).sort(function (a, b) { return a.s - b.s || b.en - a.en; });
-      var clusters = [], cur = [], curEnd = -1;
-      items.forEach(function (it) {
-        if (cur.length && it.s >= curEnd) { clusters.push(cur); cur = []; curEnd = -1; }
-        cur.push(it); curEnd = Math.max(curEnd, it.en);
       });
-      if (cur.length) clusters.push(cur);
-      clusters.forEach(function (cl) {
+      clusterize(items).forEach(function (cl) {
         var cols = [];
         cl.forEach(function (it) {
           var idx = -1;
@@ -562,17 +869,16 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
         });
         cl.forEach(function (it) {
           var n = cols.length, e = it.e;
-          var bk = el("button", "blk" + (n > 1 ? " clash" : "")); bk.type = "button";
+          var bk = el("button", "blk" + (n > 1 && !e.online ? " clash" : "") + (isMust(e) ? " must" : "")); bk.type = "button";
           bk.style.setProperty("--c", colorOf(e));
           bk.style.top = "calc(var(--hour) * " + ((it.s - START) / 60) + ")";
           bk.style.height = "calc(var(--hour) * " + ((it.en - it.s) / 60) + " - 2px)";
           bk.style.left = "calc(" + (100 * it.col / n) + "% + 2px)";
           bk.style.width = "calc(" + (100 / n) + "% - 4px)";
-          bk.setAttribute("aria-pressed", state.selected === e.id ? "true" : "false");
-          bk.setAttribute("aria-label", timeText(e) + ", " + e.title + (n > 1 ? ", overlaps another event" : ""));
-          bk.appendChild(el("b", null, timeText(e)));
+          bk.setAttribute("aria-label", timeText(e) + ", " + e.title + ", score " + e.score + " of 6" + (n > 1 ? ", overlaps another event" : ""));
+          bk.appendChild(el("b", null, timeText(e) + (isMust(e) ? " \u2605" : "")));
           bk.appendChild(document.createTextNode(e.title));
-          bk.addEventListener("click", function () { state.selected = state.selected === e.id ? null : e.id; render(); });
+          selectButton(bk, e);
           col.appendChild(bk);
         });
       });
@@ -580,10 +886,50 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
     });
     scroll.appendChild(g);
     box.appendChild(scroll);
-    if (!evs.length) box.appendChild(el("p", "empty", "Nothing this week with these filters. Try the next week, or untick \u201CMust-go only\u201D."));
-    var sel = evs.filter(function (e) { return e.id === state.selected; });
-    if (sel.length) box.appendChild(detailPanel(sel));
-    else if (evs.length) box.appendChild(el("p", "hint", "Select an event to see its details."));
+    var lg = el("div", "legend");
+    lg.appendChild(el("span", null, "\u2605 Must-go (4+)"));
+    lg.appendChild(el("span", null, "Red outline: overlapping events"));
+    lg.appendChild(el("span", null, "Shaded: evenings from 17:00"));
+    box.appendChild(lg);
+  }
+  function renderAgenda(box, days, perDay) {
+    var t = today();
+    days.forEach(function (d, i) {
+      var dayEvs = perDay[i];
+      var sec = el("section", "agenda-day");
+      var h = el("div", "agenda-h");
+      var b = el("b", d === t ? "is-today" : null, fmt(d, { weekday: "short", day: "numeric", month: "short" }));
+      h.appendChild(b);
+      h.appendChild(el("span", null, dayEvs.length ? dayEvs.length + (dayEvs.length === 1 ? " event" : " events") : "No events"));
+      var be = bestEvening(dayEvs);
+      if (be.best) h.appendChild(el("span", "pick", "Evening pick: " + (isMust(be.best) ? "\u2605 " : "") + be.best.title + " (" + be.best.score + "/6)"));
+      else if (dayEvs.length) h.appendChild(el("span", null, "Free evening"));
+      sec.appendChild(h);
+      if (dayEvs.length) {
+        var ol = el("ol", "events");
+        var cl = clashes(dayEvs);
+        var timed = dayEvs.filter(function (e) { return span(e) && !e.online; });
+        var rest = dayEvs.filter(function (e) { return !(span(e) && !e.online); });
+        clusterize(timed.map(function (e) { var s = span(e); return { e: e, s: s.s, en: s.e }; })).forEach(function (group) {
+          if (group.length > 1) {
+            var li = el("li");
+            var wrap = el("div", "overlap-group");
+            var s0 = Math.min.apply(null, group.map(function (x) { return x.s; }));
+            var e0 = Math.max.apply(null, group.map(function (x) { return x.en; }));
+            wrap.appendChild(el("p", null, group.length + " events overlap, " + pad(Math.floor(s0 / 60)) + ":" + pad(s0 % 60) + "\u2013" + pad(Math.floor(e0 / 60)) + ":" + pad(e0 % 60) + ". Pick one."));
+            var inner = el("ol", "events");
+            group.sort(function (a, b2) { return b2.e.score - a.e.score || a.s - b2.s; })
+              .forEach(function (x) { inner.appendChild(card(x.e, cl[x.e.id])); });
+            wrap.appendChild(inner);
+            li.appendChild(wrap);
+            ol.appendChild(li);
+          } else ol.appendChild(card(group[0].e, cl[group[0].e.id]));
+        });
+        rest.forEach(function (e) { ol.appendChild(card(e, cl[e.id])); });
+        sec.appendChild(ol);
+      }
+      box.appendChild(sec);
+    });
   }
 
   /* ---------- month view ---------- */
@@ -591,46 +937,107 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
     var t = today(), ms = state.monthStart;
     var first = asDate(ms), y = first.getFullYear(), m = first.getMonth();
     var last = ymd(new Date(y, m + 1, 0, 12));
-    function shift(n) { var d = new Date(y, m + n, 1, 12); state.monthStart = ymd(d); state.selectedDay = null; render(); }
+    function shift(n) { state.monthStart = ymd(new Date(y, m + n, 1, 12)); state.selectedDay = null; render(); }
     box.appendChild(navBar(fmt(ms, { month: "long", year: "numeric" }), function () { shift(-1); },
-      function () { state.monthStart = t.slice(0, 7) + "-01"; state.selectedDay = null; render(); }, function () { shift(1); }, "This month"));
+      function () { state.monthStart = monthKey(t) + "-01"; state.selectedDay = null; render(); }, function () { shift(1); }, "This month"));
     var gridStart = mondayOf(ms), gridEnd = addDays(mondayOf(last), 6);
     var evs = visible.filter(function (e) { return !isExhibition(e) && e.date <= gridEnd && endOf(e) >= gridStart; });
-    if (!state.selectedDay || state.selectedDay.slice(0, 7) !== ms.slice(0, 7)) {
+    if (!state.selectedDay || monthKey(state.selectedDay) !== monthKey(ms)) {
       var firstWith = null;
-      for (var d0 = ms; d0 <= last; d0 = addDays(d0, 1)) {
-        if (d0 >= t && evs.some(function (e) { return covers(e, d0); })) { firstWith = d0; break; }
+      for (var d0 = (monthKey(t) === monthKey(ms) ? t : ms); d0 <= last; d0 = addDays(d0, 1)) {
+        if (evs.some(function (e) { return covers(e, d0); })) { firstWith = d0; break; }
       }
-      state.selectedDay = (t.slice(0, 7) === ms.slice(0, 7)) ? (firstWith || t) : (firstWith || ms);
+      state.selectedDay = firstWith || (monthKey(t) === monthKey(ms) ? t : ms);
     }
     var scroll = el("div", "scroll");
     var g = el("div", "mo");
     ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"].forEach(function (n) { g.appendChild(el("div", "mo-dow", n)); });
     for (var d = gridStart; d <= gridEnd; d = addDays(d, 1)) {
       (function (day) {
-        var dayEvs = evs.filter(function (e) { return covers(e, day); }).sort(byTime);
-        var cls = "mo-cell" + (day.slice(0, 7) !== ms.slice(0, 7) ? " out" : "") + (day < t ? " is-past" : "") + (day === t ? " is-today" : "");
+        var dayEvs = evs.filter(function (e) { return covers(e, day); }).sort(byScoreThenTime);
+        var n = dayEvs.length, mustN = dayEvs.filter(isMust).length;
+        var cls = "mo-cell" + (monthKey(day) !== monthKey(ms) ? " out" : "") + (day < t ? " is-past" : "") + (day === t ? " is-today" : "") + (n >= 2 ? " busy" : "") + (mustN ? " has-must" : "");
         var c = el("button", cls); c.type = "button";
         c.setAttribute("aria-pressed", state.selectedDay === day ? "true" : "false");
-        c.setAttribute("aria-label", fmt(day, { weekday: "long", day: "numeric", month: "long" }) + ", " + dayEvs.length + (dayEvs.length === 1 ? " event" : " events"));
-        c.appendChild(el("span", "mo-num", String(asDate(day).getDate())));
-        dayEvs.slice(0, 3).forEach(function (e) {
-          var s = el("span", "mo-ev", (e.start ? e.start + " " : "") + e.title);
-          s.style.setProperty("--c", colorOf(e));
-          c.appendChild(s);
+        c.setAttribute("aria-label", fmt(day, { weekday: "long", day: "numeric", month: "long" }) + ", " + n + (n === 1 ? " event" : " events") + (mustN ? ", " + mustN + " must-go" : ""));
+        var top = el("span", "mo-top");
+        top.appendChild(el("span", "mo-num", String(asDate(day).getDate())));
+        if (n) top.appendChild(el("span", "mo-count", String(n)));
+        c.appendChild(top);
+        if (n) {
+          var dots = el("span", "mo-dots");
+          dayEvs.slice(0, 8).forEach(function (e) { var i = el("i", isMust(e) ? "must" : ""); i.style.setProperty("--c", colorOf(e)); dots.appendChild(i); });
+          if (n > 8) dots.appendChild(el("em", null, "+" + (n - 8)));
+          c.appendChild(dots);
+          dayEvs.slice(0, 2).forEach(function (e) {
+            var s = el("span", "mo-ev" + (isMust(e) ? " must" : ""), (isMust(e) ? "\u2605 " : "") + (e.start ? e.start + " " : "") + e.title);
+            s.style.setProperty("--c", colorOf(e));
+            c.appendChild(s);
+          });
+        }
+        c.addEventListener("click", function () {
+          state.selectedDay = day; render();
+          var p = document.querySelector("#view-month .panel");
+          if (p && narrow()) scrollToEl(p);
         });
-        if (dayEvs.length > 3) c.appendChild(el("span", "mo-more", "+" + (dayEvs.length - 3) + " more"));
-        c.addEventListener("click", function () { state.selectedDay = day; render(); });
         g.appendChild(c);
       })(d);
     }
     scroll.appendChild(g);
     box.appendChild(scroll);
+    var lg = el("div", "legend");
+    var a = el("span"); a.appendChild(el("i", "ldot")); a.appendChild(document.createTextNode("Dot colour = topic")); lg.appendChild(a);
+    var b = el("span"); b.appendChild(el("i", "ldot must")); b.appendChild(document.createTextNode("Ringed dot and top line = must-go (4+)")); lg.appendChild(b);
+    var c2 = el("span"); c2.appendChild(el("i", "lbusy")); c2.appendChild(document.createTextNode("Shaded = two or more events")); lg.appendChild(c2);
+    box.appendChild(lg);
     var sd = state.selectedDay;
     var sel = evs.filter(function (e) { return covers(e, sd); }).sort(byTime);
     var heading = fmt(sd, { weekday: "long", day: "numeric", month: "long" });
-    if (sel.length) box.appendChild(detailPanel(sel, heading));
+    if (sel.length) box.appendChild(panelOf(sel, heading));
     else { var p = el("div", "panel"); p.appendChild(el("h2", "section", heading)); p.appendChild(el("p", "empty", "Nothing on this day with these filters.")); box.appendChild(p); }
+  }
+
+  /* ---------- navigation: sticky offsets, active month, back to today ---------- */
+  var bar = document.getElementById("bar");
+  var todayBtn = document.getElementById("today-btn");
+  function syncBar() { document.documentElement.style.setProperty("--bar-h", bar.offsetHeight + "px"); }
+  if ("ResizeObserver" in window) new ResizeObserver(syncBar).observe(bar);
+  syncBar();
+  var ticking = false;
+  function onScroll() {
+    if (ticking) return; ticking = true;
+    requestAnimationFrame(function () {
+      ticking = false;
+      if (state.view !== "list") return;
+      var barBottom = bar.getBoundingClientRect().bottom + 8;
+      var active = null;
+      Array.prototype.forEach.call(document.querySelectorAll("#view-list .month"), function (s) {
+        if (s.getBoundingClientRect().top <= barBottom + 40) active = s.dataset.month;
+      });
+      if (!active) { var f = document.querySelector("#view-list .month"); active = f ? f.dataset.month : null; }
+      Array.prototype.forEach.call(monthNav.children, function (b) {
+        if (b.dataset.month === active) b.setAttribute("aria-current", "true"); else b.removeAttribute("aria-current");
+      });
+      if (todayAnchor) {
+        var r = todayAnchor.getBoundingClientRect();
+        todayBtn.hidden = !(r.bottom < barBottom || r.top > window.innerHeight);
+      } else todayBtn.hidden = true;
+    });
+  }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  window.addEventListener("resize", onScroll);
+  todayBtn.addEventListener("click", function () {
+    var t = today();
+    if (state.view === "week") { state.weekStart = mondayOf(t); state.selected = null; render(); return; }
+    if (state.view === "month") { state.monthStart = monthKey(t) + "-01"; state.selectedDay = null; render(); return; }
+    if (todayAnchor) scrollToEl(todayAnchor);
+  });
+  function syncTodayBtn() {
+    var t = today();
+    if (state.view === "week") todayBtn.hidden = state.weekStart === mondayOf(t);
+    else if (state.view === "month") todayBtn.hidden = monthKey(state.monthStart) === monthKey(t);
+    else onScroll();
+    todayBtn.textContent = state.view === "week" ? "Back to this week" : state.view === "month" ? "Back to this month" : "Back to today";
   }
 
   /* ---------- main render ---------- */
@@ -644,10 +1051,14 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
   function render() {
     var t = today();
     var visible = data.events.filter(passes);
-    var upcomingAll = data.events.filter(function (e) { return !isExhibition(e) && endOf(e) >= t; }).length;
+    var upcomingAll = data.events.filter(function (e) { return !e.restricted && !isExhibition(e) && endOf(e) >= t; }).length;
     var upcomingShown = visible.filter(function (e) { return !isExhibition(e) && endOf(e) >= t; }).length;
-    var hint = document.getElementById("hint");
-    hint.textContent = "Showing " + upcomingShown + " of " + upcomingAll + " upcoming events" + (state.mustGo ? ". Must-go means 4 or more out of 6, plus flagship events whose speakers aren\u2019t announced yet. Untick \u201CMust-go only\u201D to see the rest." : ".");
+    var lvl = SCORE_STEPS.filter(function (s) { return s.v === state.minScore; })[0];
+    var hint = "Showing " + upcomingShown + " of " + upcomingAll + " upcoming events";
+    if (state.minScore === 4) hint += " that score 4+ (must-go), plus flagship events whose speakers aren\u2019t announced yet.";
+    else if (state.minScore > 0) hint += " that score " + lvl.label + ".";
+    else hint += ".";
+    document.getElementById("hint").textContent = hint;
     document.getElementById("updated").textContent = data.updated ? "Last checked " + fmt(data.updated, { day: "numeric", month: "long", year: "numeric" }) + "." : "";
     renderOnNow(visible);
     ["list", "week", "month"].forEach(function (v) {
@@ -655,12 +1066,15 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
       box.hidden = state.view !== v;
       box.textContent = "";
     });
+    monthNav.hidden = state.view !== "list";
     var box = document.getElementById("view-" + state.view);
     if (state.view === "week") renderWeek(box, visible);
     else if (state.view === "month") renderMonth(box, visible);
     else renderList(box, visible);
+    syncBar();
+    syncTodayBtn();
   }
-  window.addEventListener("hashchange", function () { setView(); render(); });
+  window.addEventListener("hashchange", function () { setView(); render(); window.scrollTo(0, 0); });
   setView();
   render();
 
