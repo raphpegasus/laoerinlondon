@@ -23,7 +23,9 @@
    "type": "Exhibition",
    "url": "https://thewrittencorner.substack.com/p/free-museums-and-exhibitions-in-london",
    "venue": "British Library, 96 Euston Road",
-   "id": "exh_british-library-american-revolution-250"
+   "id": "exh_british-library-american-revolution-250",
+   "host": "British Library",
+   "hostType": "Museum & gallery"
   },
   {
    "access": "Timed tickets £27 off-peak, £33 peak; under-16s free. 2026 sold out; Jan–Mar 2027 on sale.",
@@ -49,7 +51,9 @@
    "type": "Exhibition",
    "url": "https://britishmuseum.org/exhibitions-events",
    "venue": "Sainsbury Exhibition Gallery, British Museum",
-   "id": "exh_british-museum-bayeux-tapestry"
+   "id": "exh_british-museum-bayeux-tapestry",
+   "host": "British Museum",
+   "hostType": "Museum & gallery"
   },
   {
    "access": "Paid; early bird from £14; 2-for-1 for students on Fridays",
@@ -75,7 +79,9 @@
    "type": "Exhibition",
    "url": "https://www.britishmuseum.org/exhibitions/korea",
    "venue": "Room 35, Joseph Hotung Great Court Gallery, British Museum",
-   "id": "exh_british-museum-korea"
+   "id": "exh_british-museum-korea",
+   "host": "British Museum",
+   "hostType": "Museum & gallery"
   },
   {
    "access": "Free",
@@ -99,7 +105,9 @@
    "type": "Exhibition",
    "url": "https://www.lse.ac.uk/library/whats-on/events/stolen-theft-in-the-archives",
    "venue": "LSE Library Gallery",
-   "id": "exh_lse-library-stolen-theft-in-the-archives"
+   "id": "exh_lse-library-stolen-theft-in-the-archives",
+   "host": "LSE",
+   "hostType": "University"
   },
   {
    "access": "Paid (price not checked)",
@@ -125,7 +133,9 @@
    "type": "Exhibition",
    "url": "https://www.londondaily.news/london-autumn-winter-2026-exhibitions-dates/",
    "venue": "Dulwich Picture Gallery, Gallery Road",
-   "id": "exh_dulwich-hokusai-mount-fuji"
+   "id": "exh_dulwich-hokusai-mount-fuji",
+   "host": "Dulwich Picture Gallery",
+   "hostType": "Museum & gallery"
   },
   {
    "access": "£25 weekdays, £27 weekends; open to 22:00 on Fridays",
@@ -152,7 +162,9 @@
    "type": "Exhibition",
    "url": "https://londontopia.net/culture/museums/londons-must-see-winter-exhibitions-2026-27-van-eyck-peggy-guggenheim-agatha-christie-and-more/",
    "venue": "V&A South Kensington",
-   "id": "exh_va-constantinople-to-istanbul"
+   "id": "exh_va-constantinople-to-istanbul",
+   "host": "V&A",
+   "hostType": "Museum & gallery"
   },
   {
    "access": "£18 incl. audio guide; under-18s free; timed entry, book ahead",
@@ -179,7 +191,9 @@
    "type": "Exhibition",
    "url": "https://londontopia.net/culture/museums/londons-must-see-winter-exhibitions-2026-27-van-eyck-peggy-guggenheim-agatha-christie-and-more/",
    "venue": "National Gallery, Trafalgar Square",
-   "id": "exh_national-gallery-van-eyck-portraits"
+   "id": "exh_national-gallery-van-eyck-portraits",
+   "host": "National Gallery",
+   "hostType": "Museum & gallery"
   },
   {
    "access": "Permanent galleries free",
@@ -204,7 +218,9 @@
    "type": "Exhibition",
    "url": "https://londontopia.net/culture/museums/londons-must-see-winter-exhibitions-2026-27-van-eyck-peggy-guggenheim-agatha-christie-and-more/",
    "venue": "London Museum, West Smithfield",
-   "id": "exh_london-museum-smithfield"
+   "id": "exh_london-museum-smithfield",
+   "host": "London Museum",
+   "hostType": "Museum & gallery"
   },
   {
    "access": "Open to the public unless stated; tell the event contact",
@@ -231,7 +247,9 @@
    "type": "Conference & workshop",
    "url": "https://sticerd.lse.ac.uk/_new/events/event/?index=10828",
    "venue": "LSE (Hong Kong Theatre or Old Theatre; listings disagree)",
-   "id": "2026-12-11_lse-emerging-technologies-day2"
+   "id": "2026-12-11_lse-emerging-technologies-day2",
+   "host": "LSE",
+   "hostType": "University"
   },
   {
    "access": "Free, registration required; seats first-come",
@@ -259,7 +277,9 @@
    "type": "Talk",
    "url": "https://interestingtalks.in/London/have-water-and-food-been-instrumentalised-in-the-middle-east-2026-12-11",
    "venue": "Khalili Lecture Theatre, SOAS Main Building",
-   "id": "2026-12-11_soas-water-food-wana"
+   "id": "2026-12-11_soas-water-food-wana",
+   "host": "SOAS",
+   "hostType": "University"
   },
   {
    "access": "Free",
@@ -285,7 +305,9 @@
    "title": "China’s Evolving Nuclear Strategy and Its Security Implications",
    "type": "Talk",
    "url": "https://londontalks.uk/events/12987",
-   "id": "2026-12-14_kcl-china-nuclear-strategy"
+   "id": "2026-12-14_kcl-china-nuclear-strategy",
+   "host": "KCL",
+   "hostType": "University"
   },
   {
    "access": "Free; register via Eventbrite",
@@ -313,7 +335,9 @@
    "type": "Talk",
    "url": "https://www.kcl.ac.uk/events/the-season-of-summits-us-china-russia-north-korea",
    "venue": "Room 1.01, Bush House South East Wing, Strand Campus",
-   "id": "2026-12-14_kcl-season-of-summits-cha"
+   "id": "2026-12-14_kcl-season-of-summits-cha",
+   "host": "KCL",
+   "hostType": "University"
   },
   {
    "access": "Register interest",
@@ -341,7 +365,9 @@
    "type": "Conference & workshop",
    "url": "https://www.canninghouse.org/events/latam-outlook-2027-launch",
    "venue": "Bloomberg, 3 Queen Victoria Street",
-   "id": "2026-12-14_canning-house-latam-outlook-2027"
+   "id": "2026-12-14_canning-house-latam-outlook-2027",
+   "host": "Canning House",
+   "hostType": "Think tank"
   },
   {
    "access": "Book via listing",
@@ -367,7 +393,9 @@
    "type": "Talk",
    "url": "https://smartthinking.org.uk/event/readiness-and-resilience-what-will-it-take-to-be-ready-for-war-within-1000-days/",
    "venue": "Central London (exact venue on booking)",
-   "id": "2026-12-15_think-labour-readiness-resilience"
+   "id": "2026-12-15_think-labour-readiness-resilience",
+   "host": "Think Labour",
+   "hostType": "Think tank"
   },
   {
    "access": "Online",
@@ -394,7 +422,9 @@
    "title": "The advance of liberty: A bill of rights for animals?",
    "type": "Talk",
    "url": "https://smartthinking.org.uk/event/the-advance-of-liberty-a-bill-of-rights-for-animals/",
-   "id": "2026-12-15_bright-blue-sunstein-animals"
+   "id": "2026-12-15_bright-blue-sunstein-animals",
+   "host": "Bright Blue",
+   "hostType": "Think tank"
   },
   {
    "access": "Free; book on the Birkbeck page",
@@ -420,7 +450,9 @@
    "type": "Book launch",
    "url": "https://londontalks.uk/events/13073",
    "venue": "Birkbeck Main Building, Malet Street",
-   "id": "2026-12-15_birkbeck-many-lives-sovereignty"
+   "id": "2026-12-15_birkbeck-many-lives-sovereignty",
+   "host": "Birkbeck",
+   "hostType": "University"
   },
   {
    "access": "Usually open to all, no booking; limited Zoom places",
@@ -448,7 +480,9 @@
    "type": "Talk",
    "url": "https://royalasiaticsociety.org/lectures-events/",
    "venue": "RAS Lecture Theatre, 14 Stephenson Way",
-   "id": "2026-12-15_ras-kooria-indians-in-the-ocean"
+   "id": "2026-12-15_ras-kooria-indians-in-the-ocean",
+   "host": "Royal Asiatic Society",
+   "hostType": "Learned society"
   },
   {
    "date": "2026-12-15",
@@ -471,7 +505,9 @@
    "title": "The Armed Conflict Survey 2026 launch",
    "type": "Talk",
    "url": "https://www.iiss.org/events/",
-   "id": "2026-12-15_iiss-armed-conflict-survey-2026"
+   "id": "2026-12-15_iiss-armed-conflict-survey-2026",
+   "host": "IISS",
+   "hostType": "Think tank"
   },
   {
    "access": "Open to the public; tell the event contact",
@@ -498,7 +534,9 @@
    "title": "Development Work-in-Progress Seminar",
    "type": "Talk",
    "venue": "IFS, 7 Ridgmount Street",
-   "id": "2026-12-17_ifs-dev-wip-sharma"
+   "id": "2026-12-17_ifs-dev-wip-sharma",
+   "host": "IFS",
+   "hostType": "Think tank"
   },
   {
    "access": "Free; in person only; register on Tickettailor",
@@ -525,7 +563,9 @@
    "type": "Talk",
    "url": "https://www.tickettailor.com/events/digitalhumanitieskcl/2539889",
    "venue": "Room KIN427, King’s Building (4th floor), Strand Campus",
-   "id": "2026-12-17_kcl-arts-humanities-ai"
+   "id": "2026-12-17_kcl-arts-humanities-ai",
+   "host": "KCL",
+   "hostType": "University"
   },
   {
    "date": "2026-12-17",
@@ -551,7 +591,9 @@
    "title": "The Gaza Tribunal: Inquiry Into War Crimes",
    "type": "Talk",
    "url": "https://www.bbk.ac.uk/events/event/68592/the-gaza-tribunal-inquiry-into-war-crimes",
-   "id": "2026-12-17_birkbeck-gaza-tribunal"
+   "id": "2026-12-17_birkbeck-gaza-tribunal",
+   "host": "Birkbeck",
+   "hostType": "University"
   },
   {
    "date": "2027-01-05",
@@ -576,7 +618,9 @@
    "type": "Talk",
    "url": "https://smartthinking.org.uk/event/prices-productivity-and-population-change/",
    "venue": "Resolution Foundation, 2 Queen Anne’s Gate, and online",
-   "id": "2027-01-05_resolution-foundation-outlook-2027"
+   "id": "2027-01-05_resolution-foundation-outlook-2027",
+   "host": "Resolution Foundation",
+   "hostType": "Think tank"
   },
   {
    "access": "Check listing (price not verified)",
@@ -603,7 +647,9 @@
    "type": "Talk",
    "url": "https://londontalks.uk/events/13069",
    "venue": "Conway Hall, 25 Red Lion Square",
-   "id": "2027-01-10_conway-hall-how-to-live-with-each-other"
+   "id": "2027-01-10_conway-hall-how-to-live-with-each-other",
+   "host": "Conway Hall",
+   "hostType": "Talks series"
   },
   {
    "date": "2027-01-11",
@@ -628,7 +674,9 @@
    "title": "Defining the soul in De Anima II.1–2",
    "type": "Talk",
    "venue": "Room 261, Senate House",
-   "id": "2027-01-11_ics-ancient-philosophy-peramatzis"
+   "id": "2027-01-11_ics-ancient-philosophy-peramatzis",
+   "host": "Institute of Classical Studies",
+   "hostType": "Learned society"
   },
   {
    "access": "In person; register (members get priority)",
@@ -655,7 +703,9 @@
    "type": "Screening",
    "url": "https://www.chathamhouse.org/events/upcoming",
    "venue": "Chatham House, 10 St James’s Square",
-   "id": "2027-01-11_chatham-house-film-eye-for-an-eye"
+   "id": "2027-01-11_chatham-house-film-eye-for-an-eye",
+   "host": "Chatham House",
+   "hostType": "Think tank"
   },
   {
    "access": "Free, ticketed",
@@ -684,7 +734,9 @@
    "type": "Talk",
    "url": "https://www.lse.ac.uk/events/ai-conscious",
    "venue": "LSE campus (venue to ticketholders)",
-   "id": "2027-01-11_lse-ai-consciousness"
+   "id": "2027-01-11_lse-ai-consciousness",
+   "host": "LSE",
+   "hostType": "University"
   },
   {
    "date": "2027-01-11",
@@ -709,7 +761,9 @@
    "title": "Subversion and Seduction: China’s Economic Statecraft",
    "type": "Book launch",
    "url": "https://londontalks.uk/events/13005",
-   "id": "2027-01-11_soas-wong-subversion-seduction"
+   "id": "2027-01-11_soas-wong-subversion-seduction",
+   "host": "SOAS",
+   "hostType": "University"
   },
   {
    "date": "2027-01-12",
@@ -735,7 +789,9 @@
    "title": "Factor use and productivity in early-20th-century Chinese agriculture",
    "type": "Talk",
    "venue": "CBG 203, LSE",
-   "id": "2027-01-12_lse-econ-history-wip-jin"
+   "id": "2027-01-12_lse-econ-history-wip-jin",
+   "host": "LSE",
+   "hostType": "University"
   },
   {
    "access": "Register; members get priority",
@@ -762,7 +818,9 @@
    "type": "Talk",
    "url": "https://www.chathamhouse.org/events/all/standard-event/directors-annual-lecture-2027",
    "venue": "Chatham House, 10 St James’s Square, and online",
-   "id": "2027-01-12_chatham-house-directors-lecture-2027"
+   "id": "2027-01-12_chatham-house-directors-lecture-2027",
+   "host": "Chatham House",
+   "hostType": "Think tank"
   },
   {
    "access": "Free, ticketed",
@@ -791,7 +849,9 @@
    "type": "Talk",
    "url": "https://www.lse.ac.uk/events/inaugural-1",
    "venue": "LSE campus (venue to ticketholders)",
-   "id": "2027-01-12_lse-pershing-lecture"
+   "id": "2027-01-12_lse-pershing-lecture",
+   "host": "LSE",
+   "hostType": "University"
   },
   {
    "access": "Public; check the programme page for booking",
@@ -821,7 +881,9 @@
    "type": "Talk",
    "url": "https://www.lse.ac.uk/government/events/events-programme",
    "venue": "LSE (room not listed)",
-   "id": "2027-01-13_lse-indonesia-critical-minerals"
+   "id": "2027-01-13_lse-indonesia-critical-minerals",
+   "host": "LSE",
+   "hostType": "University"
   },
   {
    "access": "Free (check registration)",
@@ -851,7 +913,9 @@
    "type": "Talk",
    "url": "https://www.kcl.ac.uk/geography/about/events",
    "venue": "King’s College London (venue not listed)",
-   "id": "2027-01-13_kcl-tony-allan-memorial-lecture"
+   "id": "2027-01-13_kcl-tony-allan-memorial-lecture",
+   "host": "KCL",
+   "hostType": "University"
   },
   {
    "access": "Register; members get priority",
@@ -878,7 +942,9 @@
    "type": "Talk",
    "url": "https://smartthinking.org.uk/event/how-can-the-middle-east-turn-trade-routes-into-regional-cooperation/",
    "venue": "Chatham House, 10 St James’s Square, and online",
-   "id": "2027-01-13_chatham-house-middle-east-trade-routes"
+   "id": "2027-01-13_chatham-house-middle-east-trade-routes",
+   "host": "Chatham House",
+   "hostType": "Think tank"
   },
   {
    "access": "Free",
@@ -906,7 +972,9 @@
    "type": "Talk",
    "url": "https://londontalks.uk/events/12546",
    "venue": "MAR.1.08, Marshall Building, LSE",
-   "id": "2027-01-13_lse-middle-east-archives"
+   "id": "2027-01-13_lse-middle-east-archives",
+   "host": "LSE",
+   "hostType": "University"
   },
   {
    "access": "Register; members get priority",
@@ -933,7 +1001,9 @@
    "type": "Talk",
    "url": "https://www.chathamhouse.org/events/all/standard-event/europe-elects-what-does-2027-have-store-europe",
    "venue": "Chatham House, 10 St James’s Square, and online",
-   "id": "2027-01-21_chatham-house-europe-elects-2027"
+   "id": "2027-01-21_chatham-house-europe-elects-2027",
+   "host": "Chatham House",
+   "hostType": "Think tank"
   },
   {
    "access": "Register; members get priority",
@@ -959,7 +1029,9 @@
    "type": "Talk",
    "url": "https://www.chathamhouse.org/events/all/standard-event/ten-conflicts-watch-2027",
    "venue": "Chatham House, 10 St James’s Square, and online",
-   "id": "2027-01-14_chatham-house-ten-conflicts-2027"
+   "id": "2027-01-14_chatham-house-ten-conflicts-2027",
+   "host": "Chatham House",
+   "hostType": "Think tank"
   },
   {
    "access": "Usually free, no booking; limited Zoom places",
@@ -986,7 +1058,9 @@
    "type": "Talk",
    "url": "https://royalasiaticsociety.org/lectures-events/",
    "venue": "RAS Lecture Theatre, 14 Stephenson Way",
-   "id": "2027-01-14_ras-khutba-scrolls-maritime-southeast-asia"
+   "id": "2027-01-14_ras-khutba-scrolls-maritime-southeast-asia",
+   "host": "Royal Asiatic Society",
+   "hostType": "Learned society"
   },
   {
    "access": "Free",
@@ -1012,7 +1086,9 @@
    "type": "Exhibition",
    "url": "https://londontalks.uk/events/13215",
    "venue": "SOAS Gallery",
-   "id": "exh_soas-gallery-in-visible-spectrums-ii"
+   "id": "exh_soas-gallery-in-visible-spectrums-ii",
+   "host": "SOAS",
+   "hostType": "University"
   },
   {
    "date": "2027-01-15",
@@ -1040,7 +1116,9 @@
    "type": "Talk",
    "url": "https://www.kcl.ac.uk/sspp/events.aspx",
    "venue": "King’s College London, Strand (room not listed)",
-   "id": "2027-01-15_kcl-florence-report-europe"
+   "id": "2027-01-15_kcl-florence-report-europe",
+   "host": "KCL",
+   "hostType": "University"
   },
   {
    "access": "Free",
@@ -1065,7 +1143,9 @@
    "title": "Network Analysis: A Gentle Introduction (three-day workshop)",
    "type": "Conference & workshop",
    "url": "https://londontalks.uk/events/12827",
-   "id": "2027-01-18_kcl-network-analysis-workshop"
+   "id": "2027-01-18_kcl-network-analysis-workshop",
+   "host": "KCL",
+   "hostType": "University"
   },
   {
    "date": "2027-01-18",
@@ -1090,7 +1170,9 @@
    "title": "Political Divinations: Making Citizens Sovereign in Buddhist Thailand",
    "type": "Book launch",
    "venue": "KSW.G.01, 20 Kingsway",
-   "id": "2027-01-18_lse-seac-political-divinations"
+   "id": "2027-01-18_lse-seac-political-divinations",
+   "host": "LSE",
+   "hostType": "University"
   },
   {
    "date": "2027-01-18",
@@ -1117,7 +1199,9 @@
    "type": "Talk",
    "url": "https://www.kcl.ac.uk/artshums/events/",
    "venue": "King’s College London (venue not listed)",
-   "id": "2027-01-18_kcl-ai-creative-industries-work"
+   "id": "2027-01-18_kcl-ai-creative-industries-work",
+   "host": "KCL",
+   "hostType": "University"
   },
   {
    "access": "Free; membership not required",
@@ -1144,7 +1228,9 @@
    "title": "Are Good People Perfectly Good?",
    "type": "Talk",
    "venue": "Senate House",
-   "id": "2027-01-18_aristotelian-mankowitz"
+   "id": "2027-01-18_aristotelian-mankowitz",
+   "host": "Aristotelian Society",
+   "hostType": "Learned society"
   },
   {
    "date": "2027-01-18",
@@ -1168,7 +1254,9 @@
    "type": "Talk",
    "url": "https://interestingtalks.in/London/soas-dld-high-level-dialogue-2027-green-industrialisation-in-africa-2027-01-18",
    "venue": "SOAS Gallery Lecture Theatre, 10 Thornhaugh Street",
-   "id": "2027-01-18_soas-dld-green-industrialisation-africa"
+   "id": "2027-01-18_soas-dld-green-industrialisation-africa",
+   "host": "SOAS",
+   "hostType": "University"
   },
   {
    "access": "Free, ticketed",
@@ -1195,7 +1283,9 @@
    "type": "Talk",
    "url": "https://www.lse.ac.uk/events/inequality-2",
    "venue": "LSE campus (venue to ticketholders)",
-   "id": "2027-01-18_lse-six-challenges-inequality"
+   "id": "2027-01-18_lse-six-challenges-inequality",
+   "host": "LSE",
+   "hostType": "University"
   },
   {
    "access": "Paid tickets",
@@ -1223,7 +1313,9 @@
    "type": "Talk",
    "url": "https://londontalks.uk/events/7331",
    "venue": "Barbican Hall",
-   "id": "2027-01-18_isq-frankopan-new-history-future"
+   "id": "2027-01-18_isq-frankopan-new-history-future",
+   "host": "Intelligence Squared",
+   "hostType": "Talks series"
   },
   {
    "access": "Public (check listing for registration)",
@@ -1252,7 +1344,9 @@
    "type": "Talk",
    "url": "https://www.lse.ac.uk/law/events",
    "venue": "Moot Court Room, 7th floor, Cheng Kin Ku Building, LSE",
-   "id": "2027-01-19_lse-ai-miscarriages-of-justice"
+   "id": "2027-01-19_lse-ai-miscarriages-of-justice",
+   "host": "LSE",
+   "hostType": "University"
   },
   {
    "date": "2027-01-20",
@@ -1278,7 +1372,9 @@
    "type": "Talk",
    "url": "https://interestingtalks.in/London/cleopatra-in-japanese-manga-and-animation-reimagining-ancient-egypt-and-rome-in-the-sh-wa-era-2027-01-20",
    "venue": "Khalili Lecture Theatre, SOAS College Buildings, Russell Square",
-   "id": "2027-01-20_soas-cleopatra-japanese-manga"
+   "id": "2027-01-20_soas-cleopatra-japanese-manga",
+   "host": "SOAS",
+   "hostType": "University"
   },
   {
    "access": "Free",
@@ -1305,7 +1401,9 @@
    "type": "Talk",
    "url": "https://interestingtalks.in/London/inaugural-lecture-series-professors-nimer-sultany-and-vanja-hamzi-2027-01-20",
    "venue": "SOAS Gallery Lecture Theatre, 10 Thornhaugh Street",
-   "id": "2027-01-20_soas-inaugural-sultany-hamzic"
+   "id": "2027-01-20_soas-inaugural-sultany-hamzic",
+   "host": "SOAS",
+   "hostType": "University"
   },
   {
    "access": "Online",
@@ -1332,7 +1430,9 @@
    "title": "A New Axis of Upheaval: North Korea, Russia, China, Iran",
    "type": "Book launch",
    "url": "https://rsaa.org.uk/?p=32447",
-   "id": "2027-01-20_rsaa-howell-axis-of-upheaval-online"
+   "id": "2027-01-20_rsaa-howell-axis-of-upheaval-online",
+   "host": "Royal Society for Asian Affairs",
+   "hostType": "Learned society"
   },
   {
    "access": "Free, ticketed",
@@ -1359,7 +1459,9 @@
    "type": "Talk",
    "url": "https://www.lse.ac.uk/events/international-relations-lse",
    "venue": "LSE campus (venue to ticketholders)",
-   "id": "2027-01-20_lse-ir-centenary-opener"
+   "id": "2027-01-20_lse-ir-centenary-opener",
+   "host": "LSE",
+   "hostType": "University"
   },
   {
    "access": "Free, ticketed",
@@ -1385,7 +1487,9 @@
    "type": "Talk",
    "url": "https://www.lse.ac.uk/school-of-public-policy/events/2026-27/navigating-the-changing-global-economic-order-a-refreshed-uk-strategy",
    "venue": "LSE campus (venue to ticketholders)",
-   "id": "2027-01-20_lse-bates-uk-strategy-global-economic-order"
+   "id": "2027-01-20_lse-bates-uk-strategy-global-economic-order",
+   "host": "LSE",
+   "hostType": "University"
   },
   {
    "access": "Paid tickets",
@@ -1412,7 +1516,9 @@
    "type": "Talk",
    "url": "https://londontalks.uk/events/7311",
    "venue": "Barbican Hall",
-   "id": "2027-01-21_isq-tim-marshall-geography"
+   "id": "2027-01-21_isq-tim-marshall-geography",
+   "host": "Intelligence Squared",
+   "hostType": "Talks series"
   },
   {
    "access": "Free",
@@ -1437,7 +1543,9 @@
    "type": "Talk",
    "url": "https://londontalks.uk/events/9758",
    "venue": "Room 349, Senate House",
-   "id": "2027-01-21_rip-swift-family-values"
+   "id": "2027-01-21_rip-swift-family-values",
+   "host": "Royal Institute of Philosophy",
+   "hostType": "Learned society"
   },
   {
    "date": "2027-01-22",
@@ -1460,7 +1568,9 @@
    "title": "Ninth Annual Historical Economic Demography Workshop",
    "type": "Conference & workshop",
    "venue": "LSE",
-   "id": "2027-01-22_lse-historical-economic-demography-workshop"
+   "id": "2027-01-22_lse-historical-economic-demography-workshop",
+   "host": "LSE",
+   "hostType": "University"
   },
   {
    "access": "Register; members get priority",
@@ -1488,7 +1598,9 @@
    "type": "Talk",
    "url": "https://www.chathamhouse.org/events/upcoming",
    "venue": "Chatham House, 10 St James’s Square, and online",
-   "id": "2027-01-25_chatham-house-miliband-emergency-watchlist"
+   "id": "2027-01-25_chatham-house-miliband-emergency-watchlist",
+   "host": "Chatham House",
+   "hostType": "Think tank"
   },
   {
    "date": "2027-01-25",
@@ -1515,7 +1627,9 @@
    "type": "Book launch",
    "url": "https://interestingtalks.in/London/peak-china-the-battle-for-global-economic-supremacy-2027-01-25",
    "venue": "Room RG01, SOAS Main Building",
-   "id": "2027-01-25_soas-magnus-peak-china"
+   "id": "2027-01-25_soas-magnus-peak-china",
+   "host": "SOAS",
+   "hostType": "University"
   },
   {
    "date": "2027-01-25",
@@ -1540,7 +1654,9 @@
    "title": "Theologies of Remembering",
    "type": "Book launch",
    "venue": "MAR.2.06, Marshall Building, LSE",
-   "id": "2027-01-25_lse-seac-theologies-of-remembering"
+   "id": "2027-01-25_lse-seac-theologies-of-remembering",
+   "host": "LSE",
+   "hostType": "University"
   },
   {
    "access": "Free, ticketed",
@@ -1570,7 +1686,9 @@
    "type": "Talk",
    "url": "https://www.lse.ac.uk/events/justice-1",
    "venue": "LSE campus (venue to ticketholders)",
-   "id": "2027-01-25_lse-global-justice-report"
+   "id": "2027-01-25_lse-global-justice-report",
+   "host": "LSE",
+   "hostType": "University"
   },
   {
    "date": "2027-01-26",
@@ -1594,7 +1712,9 @@
    "start": "18:30",
    "title": "Coming full circle? Sir Arthur Lewis and the future of development theory",
    "type": "Talk",
-   "id": "2027-01-26_lse-arthur-lewis-development-theory"
+   "id": "2027-01-26_lse-arthur-lewis-development-theory",
+   "host": "LSE",
+   "hostType": "University"
   },
   {
    "access": "In-person public event",
@@ -1620,7 +1740,9 @@
    "title": "Experimental Junctures (book launch)",
    "type": "Book launch",
    "venue": "PAN.G.01, Pankhurst House, LSE",
-   "id": "2027-01-26_lse-kaldor-experimental-junctures"
+   "id": "2027-01-26_lse-kaldor-experimental-junctures",
+   "host": "LSE",
+   "hostType": "University"
   },
   {
    "access": "Paid tickets (price not checked)",
@@ -1650,7 +1772,9 @@
    "type": "Book launch",
    "url": "https://www.conwayhall.org.uk/whats-on/event/rutger-bregman-on-why-we-need-a-moral-revolution/",
    "venue": "Conway Hall, 25 Red Lion Square (doors 18:30)",
-   "id": "2027-01-26_5x15-bregman-moral-revolution"
+   "id": "2027-01-26_5x15-bregman-moral-revolution",
+   "host": "5x15",
+   "hostType": "Talks series"
   },
   {
    "access": "Check the SOAS page for registration",
@@ -1679,7 +1803,9 @@
    "type": "Talk",
    "url": "https://www.soas.ac.uk/about/event/professor-tim-lang-return-food-defence",
    "venue": "SOAS Gallery, SOAS",
-   "id": "2027-01-26_soas-tim-lang-food-defence"
+   "id": "2027-01-26_soas-tim-lang-food-defence",
+   "host": "SOAS",
+   "hostType": "University"
   },
   {
    "access": "Free",
@@ -1706,7 +1832,9 @@
    "type": "Talk",
    "url": "https://londontalks.uk/events/12835",
    "venue": "Institute for Government (hybrid)",
-   "id": "2027-01-27_ifg-ai-public-services"
+   "id": "2027-01-27_ifg-ai-public-services",
+   "host": "Institute for Government",
+   "hostType": "Think tank"
   },
   {
    "access": "Register; members get priority",
@@ -1734,7 +1862,9 @@
    "type": "Talk",
    "url": "https://www.chathamhouse.org/events/upcoming/event_format/364",
    "venue": "Chatham House, 10 St James’s Square",
-   "id": "2027-01-27_chatham-house-road-to-2028"
+   "id": "2027-01-27_chatham-house-road-to-2028",
+   "host": "Chatham House",
+   "hostType": "Think tank"
   },
   {
    "access": "Free, ticketed",
@@ -1762,7 +1892,9 @@
    "type": "Talk",
    "url": "https://www.lse.ac.uk/events/search-events",
    "venue": "LSE campus (venue to ticketholders)",
-   "id": "2027-01-27_lse-predatory-ai"
+   "id": "2027-01-27_lse-predatory-ai",
+   "host": "LSE",
+   "hostType": "University"
   },
   {
    "date": "2027-01-27",
@@ -1786,7 +1918,9 @@
    "title": "Digital food failures and capital accumulation across the globe",
    "type": "Talk",
    "venue": "SOAS",
-   "id": "2027-01-27_soas-digital-food-failures"
+   "id": "2027-01-27_soas-digital-food-failures",
+   "host": "SOAS",
+   "hostType": "University"
   },
   {
    "access": "Free, ticketed",
@@ -1814,7 +1948,9 @@
    "type": "Talk",
    "url": "https://www.lse.ac.uk/events/uncertain-world",
    "venue": "LSE campus (venue to ticketholders)",
-   "id": "2027-01-28_lse-phelan-uncertain-world"
+   "id": "2027-01-28_lse-phelan-uncertain-world",
+   "host": "LSE",
+   "hostType": "University"
   },
   {
    "date": "2027-01-28",
@@ -1841,7 +1977,9 @@
    "type": "Talk",
    "url": "https://www.lse.ac.uk/economic-history/events/economic-history-event-listing",
    "venue": "Alumni Theatre, Cheng Kin Ku Building (CKK), LSE",
-   "id": "2027-01-28_lse-trade-order-discontents"
+   "id": "2027-01-28_lse-trade-order-discontents",
+   "host": "LSE",
+   "hostType": "University"
   },
   {
    "date": "2027-01-28",
@@ -1864,7 +2002,9 @@
    "title": "Digitalisation and Food Assistance in India: Marginalising the marginalised",
    "type": "Talk",
    "venue": "SOAS",
-   "id": "2027-01-28_soas-food-assistance-india"
+   "id": "2027-01-28_soas-food-assistance-india",
+   "host": "SOAS",
+   "hostType": "University"
   },
   {
    "date": "2027-01-28",
@@ -1889,7 +2029,9 @@
    "type": "Talk",
    "url": "https://www.kcl.ac.uk/sspp/schools/global-affairs/index.aspx",
    "venue": "King’s College London",
-   "id": "2027-01-28_kcl-china-male-marriage-squeeze"
+   "id": "2027-01-28_kcl-china-male-marriage-squeeze",
+   "host": "KCL",
+   "hostType": "University"
   },
   {
    "access": "Free",
@@ -1914,7 +2056,9 @@
    "type": "Talk",
    "url": "https://londontalks.uk/events/9759",
    "venue": "Room 349, Senate House",
-   "id": "2027-01-28_rip-gheaus-socialist-childhood"
+   "id": "2027-01-28_rip-gheaus-socialist-childhood",
+   "host": "Royal Institute of Philosophy",
+   "hostType": "Learned society"
   },
   {
    "access": "Free",
@@ -1939,7 +2083,9 @@
    "title": "The Philosophers’ Yard: Time",
    "type": "Talk",
    "url": "https://londontalks.uk/events/12543",
-   "id": "2027-01-28_rip-philosophers-yard-time"
+   "id": "2027-01-28_rip-philosophers-yard-time",
+   "host": "Royal Institute of Philosophy",
+   "hostType": "Learned society"
   },
   {
    "access": "Paid tickets",
@@ -1966,7 +2112,9 @@
    "type": "Talk",
    "url": "https://londontalks.uk/events/7806",
    "venue": "Swedenborg House",
-   "id": "2027-02-02_isq-mcauley-holocaust-memory"
+   "id": "2027-02-02_isq-mcauley-holocaust-memory",
+   "host": "Intelligence Squared",
+   "hostType": "Talks series"
   },
   {
    "access": "Conference; likely paid (not checked)",
@@ -1994,7 +2142,9 @@
    "type": "Conference & workshop",
    "url": "https://www.chathamhouse.org/topics/politics-and-law",
    "venue": "Chatham House, 10 St James’s Square",
-   "id": "2027-02-03_chatham-house-mena-next-decade"
+   "id": "2027-02-03_chatham-house-mena-next-decade",
+   "host": "Chatham House",
+   "hostType": "Think tank"
   },
   {
    "date": "2027-02-03",
@@ -2019,7 +2169,9 @@
    "type": "Talk",
    "url": "https://www.soas.ac.uk/study/find-course/ma-chinese-studies",
    "venue": "SOAS",
-   "id": "2027-02-03_soas-light-novels-healing-fiction"
+   "id": "2027-02-03_soas-light-novels-healing-fiction",
+   "host": "SOAS",
+   "hostType": "University"
   },
   {
    "access": "Free",
@@ -2044,7 +2196,9 @@
    "type": "Talk",
    "url": "https://londontalks.uk/events/11156",
    "venue": "Room 349, Senate House",
-   "id": "2027-02-04_rip-bennett-can-children-be-blamed"
+   "id": "2027-02-04_rip-bennett-can-children-be-blamed",
+   "host": "Royal Institute of Philosophy",
+   "hostType": "Learned society"
   },
   {
    "date": "2027-02-08",
@@ -2071,7 +2225,9 @@
    "type": "Talk",
    "url": "https://www.lse.ac.uk/government/events/events-programme",
    "venue": "LSE campus",
-   "id": "2027-02-08_lse-six-challenges-political-economy"
+   "id": "2027-02-08_lse-six-challenges-political-economy",
+   "host": "LSE",
+   "hostType": "University"
   },
   {
    "access": "Free",
@@ -2096,7 +2252,9 @@
    "type": "Talk",
    "url": "https://londontalks.uk/events/11157",
    "venue": "Room 349, Senate House",
-   "id": "2027-02-11_rip-berg-survival-of-humanity"
+   "id": "2027-02-11_rip-berg-survival-of-humanity",
+   "host": "Royal Institute of Philosophy",
+   "hostType": "Learned society"
   },
   {
    "access": "Paid tickets; likely to sell fast",
@@ -2124,7 +2282,9 @@
    "type": "Talk",
    "url": "https://londontalks.uk/events/11765",
    "venue": "Barbican Hall",
-   "id": "2027-02-17_hinton-harari-barbican"
+   "id": "2027-02-17_hinton-harari-barbican",
+   "host": "Intelligence Squared",
+   "hostType": "Talks series"
   },
   {
    "access": "Free",
@@ -2149,7 +2309,9 @@
    "type": "Talk",
    "url": "https://londontalks.uk/events/11359",
    "venue": "Room 349, Senate House",
-   "id": "2027-02-18_rip-cook-justice-schooling"
+   "id": "2027-02-18_rip-cook-justice-schooling",
+   "host": "Royal Institute of Philosophy",
+   "hostType": "Learned society"
   },
   {
    "access": "Ticketed; check price",
@@ -2179,7 +2341,9 @@
    "type": "Talk",
    "url": "https://londontalks.uk/events/12975",
    "venue": "Conway Hall",
-   "id": "2027-02-24_isq-tooze-green-energy-china"
+   "id": "2027-02-24_isq-tooze-green-energy-china",
+   "host": "Intelligence Squared",
+   "hostType": "Talks series"
   },
   {
    "date": "2027-03-02",
@@ -2204,7 +2368,9 @@
    "type": "Conference & workshop",
    "url": "https://my.rusi.org/events/uk-cyber-effects-network-conference-2027.html",
    "venue": "London",
-   "id": "2027-03-02_rusi-uk-cyber-effects-conference"
+   "id": "2027-03-02_rusi-uk-cyber-effects-conference",
+   "host": "RUSI",
+   "hostType": "Think tank"
   },
   {
    "access": "Free",
@@ -2229,7 +2395,9 @@
    "type": "Talk",
    "url": "https://londontalks.uk/events/12202",
    "venue": "Room 349, Senate House",
-   "id": "2027-03-04_rip-olsaretti-pronatalism"
+   "id": "2027-03-04_rip-olsaretti-pronatalism",
+   "host": "Royal Institute of Philosophy",
+   "hostType": "Learned society"
   },
   {
    "access": "Free",
@@ -2254,7 +2422,9 @@
    "type": "Talk",
    "url": "https://londontalks.uk/events/12678",
    "venue": "Room 349, Senate House",
-   "id": "2027-03-11_rip-schaubroeck-loved-as-child"
+   "id": "2027-03-11_rip-schaubroeck-loved-as-child",
+   "host": "Royal Institute of Philosophy",
+   "hostType": "Learned society"
   },
   {
    "date": "2027-04-29",
@@ -2278,7 +2448,9 @@
    "title": "How is the human mind embodied?",
    "type": "Talk",
    "url": "https://londontalks.uk/events/12980",
-   "id": "2027-04-29_rip-crane-annual-london-lecture"
+   "id": "2027-04-29_rip-crane-annual-london-lecture",
+   "host": "Royal Institute of Philosophy",
+   "hostType": "Learned society"
   }
  ]
 }
