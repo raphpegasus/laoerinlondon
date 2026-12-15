@@ -29,31 +29,31 @@
     },
     {
       "id": "exh_iwm-london-childhood-in-war",
-      "kind": "exhibition",
-      "online": false,
-      "provisional": false,
-      "scoreNote": "IWM’s major exhibition of the year.",
-      "title": "Childhood in War",
-      "org": "IWM London",
-      "host": "IWM",
-      "hostType": "Museum & gallery",
+      "access": "Free",
       "date": "2026-07-31",
-      "endDate": "2027-02-28",
-      "type": "Exhibition",
       "domains": [
         "History & exhibitions",
         "Geopolitics"
       ],
-      "venue": "IWM London, Lambeth Road",
+      "endDate": "2027-02-28",
       "format": "How conflict has shaped children’s lives, 1914 to today",
-      "access": "Free",
-      "url": "https://www.iwm.org.uk/corporate/press/press-releases",
+      "host": "IWM",
+      "hostType": "Museum & gallery",
+      "kind": "exhibition",
+      "online": false,
+      "org": "IWM London",
+      "provisional": false,
+      "score": 4,
+      "scoreNote": "IWM’s major exhibition of the year.",
       "scoreParts": {
         "base": 1,
-        "significance": 2,
-        "rarity": 1
+        "rarity": 1,
+        "significance": 2
       },
-      "score": 4
+      "title": "Childhood in War",
+      "type": "Exhibition",
+      "url": "https://www.iwm.org.uk/corporate/press/press-releases",
+      "venue": "IWM London, Lambeth Road"
     },
     {
       "id": "exh_british-museum-bayeux-tapestry",
@@ -167,30 +167,30 @@
     },
     {
       "id": "exh_science-museum-becoming-america",
-      "kind": "exhibition",
-      "online": false,
-      "provisional": false,
-      "scoreNote": "Major temporary show.",
-      "title": "Becoming America: How Science Shaped a Nation",
-      "org": "Science Museum",
-      "host": "Science Museum",
-      "hostType": "Museum & gallery",
+      "access": "Free, timed tickets recommended; closed 24–26 Dec",
       "date": "2026-10-23",
-      "endDate": "2027-04-25",
-      "type": "Exhibition",
       "domains": [
         "History & exhibitions"
       ],
-      "venue": "Science Museum, Exhibition Road",
+      "endDate": "2027-04-25",
       "format": "Science and the founding of the US, 1760s–1790s; includes a 1776 printing of the Declaration of Independence",
-      "access": "Free, timed tickets recommended; closed 24–26 Dec",
-      "url": "https://www.sciencemuseum.org.uk/node/16597",
+      "host": "Science Museum",
+      "hostType": "Museum & gallery",
+      "kind": "exhibition",
+      "online": false,
+      "org": "Science Museum",
+      "provisional": false,
+      "score": 4,
+      "scoreNote": "Major temporary show.",
       "scoreParts": {
         "base": 1,
-        "significance": 2,
-        "rarity": 1
+        "rarity": 1,
+        "significance": 2
       },
-      "score": 4
+      "title": "Becoming America: How Science Shaped a Nation",
+      "type": "Exhibition",
+      "url": "https://www.sciencemuseum.org.uk/node/16597",
+      "venue": "Science Museum, Exhibition Road"
     },
     {
       "id": "exh_va-constantinople-to-istanbul",
@@ -566,33 +566,33 @@
     },
     {
       "id": "2026-12-17_odi-ukt20-virtual-launch",
-      "kind": "event",
-      "online": true,
-      "provisional": false,
-      "scoreNote": "Online only, so no in-person point. Rarity: one-off launch of the 2027 UK T20.",
-      "title": "UK Think20 (T20) Virtual Launch",
-      "org": "ODI Global with UCL IGP, UCL Policy Lab, IPPR and LSE CETEx",
-      "host": "ODI Global",
-      "hostType": "Think tank",
+      "access": "Free; register online",
       "date": "2026-12-17",
-      "start": "13:30",
-      "end": "14:45",
-      "type": "Talk",
       "domains": [
         "Dev Econ & Econ History",
         "Geopolitics"
       ],
-      "speakers": "Sara Pantuliano (ODI Global) and others",
+      "end": "14:45",
       "format": "Online launch of the UK’s G20 think-tank track (T20) for 2027",
-      "access": "Free; register online",
-      "url": "https://www.ucl.ac.uk/engage/events/2026/dec/uk-think20-ukt20-virtual-launch",
+      "host": "ODI Global",
+      "hostType": "Think tank",
+      "kind": "event",
+      "online": true,
+      "org": "ODI Global with UCL IGP, UCL Policy Lab, IPPR and LSE CETEx",
+      "provisional": false,
+      "score": 2,
+      "scoreNote": "Online only, so no in-person point. Rarity: one-off launch of the 2027 UK T20.",
       "scoreParts": {
         "base": 0,
-        "stature": 1,
+        "intimacy": 0,
         "rarity": 1,
-        "intimacy": 0
+        "stature": 1
       },
-      "score": 2
+      "speakers": "Sara Pantuliano (ODI Global) and others",
+      "start": "13:30",
+      "title": "UK Think20 (T20) Virtual Launch",
+      "type": "Talk",
+      "url": "https://www.ucl.ac.uk/engage/events/2026/dec/uk-think20-ukt20-virtual-launch"
     },
     {
       "id": "2026-12-17_kcl-arts-humanities-ai",
@@ -653,31 +653,31 @@
     },
     {
       "id": "2026-12-21_japan-society-edo-food-deliciousness",
-      "kind": "event",
-      "online": false,
-      "provisional": false,
-      "scoreNote": "",
-      "title": "Rethinking Japanese Food through the Lens of “Deliciousness” in the Edo Period",
-      "org": "The Japan Society",
-      "host": "Japan Society",
-      "hostType": "Learned society",
       "date": "2026-12-21",
-      "type": "Talk",
       "domains": [
         "Asia-Pacific",
         "History & exhibitions"
       ],
-      "speakers": "Kaoru Kamatani",
       "format": "Lecture",
-      "url": "https://www.japansociety.org.uk/event?event=1240&eventcat=1",
+      "host": "Japan Society",
+      "hostType": "Learned society",
+      "kind": "event",
       "notes": "Time, venue and access not shown on the listing; check whether booking or membership applies.",
+      "online": false,
+      "org": "The Japan Society",
+      "provisional": false,
+      "score": 1,
+      "scoreNote": "",
       "scoreParts": {
         "base": 1,
-        "stature": 0,
+        "intimacy": 0,
         "rarity": 0,
-        "intimacy": 0
+        "stature": 0
       },
-      "score": 1
+      "speakers": "Kaoru Kamatani",
+      "title": "Rethinking Japanese Food through the Lens of “Deliciousness” in the Edo Period",
+      "type": "Talk",
+      "url": "https://www.japansociety.org.uk/event?event=1240&eventcat=1"
     },
     {
       "id": "2027-01-05_resolution-foundation-outlook-2027",
@@ -884,31 +884,31 @@
     },
     {
       "id": "2027-01-12_japan-society-macro-salon-niinami",
-      "kind": "event",
-      "online": true,
-      "provisional": false,
-      "scoreNote": "Online only. Stature: Takeshi Niinami.",
-      "title": "Japan Macro Salon with Takeshi Niinami",
-      "org": "The Japan Society",
-      "host": "Japan Society",
-      "hostType": "Learned society",
       "date": "2027-01-12",
-      "type": "Talk",
       "domains": [
         "Asia-Pacific",
         "Geopolitics"
       ],
-      "speakers": "Hosts Jesper and Bill (surnames not shown); guest Takeshi Niinami, former chair of Keizai Doyukai",
       "format": "Online discussion on Japan’s year ahead, growth agenda and Japan–US relations",
-      "url": "https://www.japansociety.org.uk/event?event=1251&eventcat=2",
+      "host": "Japan Society",
+      "hostType": "Learned society",
+      "kind": "event",
       "notes": "Time and whether non-members can join not shown.",
+      "online": true,
+      "org": "The Japan Society",
+      "provisional": false,
+      "score": 2,
+      "scoreNote": "Online only. Stature: Takeshi Niinami.",
       "scoreParts": {
         "base": 0,
-        "stature": 2,
+        "intimacy": 0,
         "rarity": 0,
-        "intimacy": 0
+        "stature": 2
       },
-      "score": 2
+      "speakers": "Hosts Jesper and Bill (surnames not shown); guest Takeshi Niinami, former chair of Keizai Doyukai",
+      "title": "Japan Macro Salon with Takeshi Niinami",
+      "type": "Talk",
+      "url": "https://www.japansociety.org.uk/event?event=1251&eventcat=2"
     },
     {
       "id": "2027-01-13_lse-indonesia-critical-minerals",
@@ -1075,20 +1075,21 @@
       "hostType": "Think tank",
       "kind": "event",
       "org": "Chatham House",
-      "provisional": true,
-      "score": 2,
-      "scoreNote": "Rarity: flagship annual event.",
+      "provisional": false,
+      "score": 4,
+      "scoreNote": "Rescored: Comfort Ero announced. Rarity: flagship annual event.",
       "scoreParts": {
         "base": 1,
-        "intimacy": 0,
+        "stature": 2,
         "rarity": 1,
-        "stature": 0
+        "intimacy": 0
       },
       "start": "18:00",
       "title": "Ten conflicts to watch in 2027",
       "type": "Talk",
       "url": "https://www.chathamhouse.org/events/all/standard-event/ten-conflicts-watch-2027",
-      "venue": "Chatham House, 10 St James’s Square, and online"
+      "venue": "Chatham House, 10 St James’s Square, and online",
+      "speakers": "Dr Comfort Ero (President and CEO, International Crisis Group)"
     },
     {
       "id": "2027-01-14_ras-khutba-scrolls-maritime-southeast-asia",
@@ -1148,6 +1149,35 @@
       "venue": "SOAS Gallery"
     },
     {
+      "id": "2027-01-15_lse-behavioural-political-economy-workshop",
+      "kind": "event",
+      "online": false,
+      "provisional": true,
+      "scoreNote": "Up close: seminar room.",
+      "title": "7th Behavioural Political Economy Workshop",
+      "org": "LSE STICERD and Department of Government",
+      "host": "LSE",
+      "hostType": "University",
+      "date": "2027-01-15",
+      "endDate": "2027-01-16",
+      "start": "09:30",
+      "type": "Conference & workshop",
+      "domains": [
+        "Behavioural economics"
+      ],
+      "venue": "CBG 4.17, Centre Building, LSE",
+      "access": "Listed as a STICERD public event; tell the event contact",
+      "url": "https://sticerd.lse.ac.uk/_new/events/event/?index=11088",
+      "notes": "Speakers not checked. If it is a working-paper workshop with no stature-2 speaker, it should be excluded.",
+      "scoreParts": {
+        "base": 1,
+        "stature": 0,
+        "rarity": 0,
+        "intimacy": 1
+      },
+      "score": 2
+    },
+    {
       "id": "2027-01-15_kcl-florence-report-europe",
       "date": "2027-01-15",
       "domains": [
@@ -1176,6 +1206,38 @@
       "type": "Talk",
       "url": "https://www.kcl.ac.uk/sspp/events.aspx",
       "venue": "King’s College London, Strand (room not listed)"
+    },
+    {
+      "id": "2027-01-15_bm-do-ho-suh-artist-conversation",
+      "kind": "event",
+      "online": false,
+      "provisional": false,
+      "scoreNote": "Stature: internationally known Korean artist.",
+      "title": "Do Ho Suh: artist conversation",
+      "org": "British Museum (Korea exhibition programme)",
+      "host": "British Museum",
+      "hostType": "Museum & gallery",
+      "date": "2027-01-15",
+      "start": "18:30",
+      "end": "19:30",
+      "type": "Talk",
+      "domains": [
+        "Asia-Pacific",
+        "History & exhibitions"
+      ],
+      "speakers": "Do Ho Suh; Sang-ah Kim (British Museum curator of Korean collections)",
+      "venue": "BP Lecture Theatre, British Museum",
+      "format": "Artist conversation in the Korea exhibition’s public programme",
+      "access": "£15, £13 concessions; 16+; book ahead",
+      "paid": true,
+      "url": "https://www.britishmuseum.org/events/do-ho-suh-artist-conversation",
+      "scoreParts": {
+        "base": 1,
+        "stature": 2,
+        "rarity": 0,
+        "intimacy": 0
+      },
+      "score": 3
     },
     {
       "id": "2027-01-18_kcl-network-analysis-workshop",
@@ -1346,7 +1408,7 @@
     },
     {
       "id": "2027-01-18_isq-frankopan-new-history-future",
-      "access": "Paid tickets",
+      "access": "Paid, from about £30",
       "date": "2027-01-18",
       "domains": [
         "Geopolitics",
@@ -1371,38 +1433,39 @@
       "start": "19:00",
       "title": "A New History of Our Future",
       "type": "Talk",
-      "url": "https://londontalks.uk/events/7331",
-      "venue": "Barbican Hall"
+      "url": "https://www.intelligencesquared.com/?p=67146",
+      "venue": "Barbican Hall",
+      "end": "20:30"
     },
     {
       "id": "2027-01-19_daiwa-artist-talk-imamura",
-      "kind": "event",
-      "online": false,
-      "provisional": false,
-      "scoreNote": "Up close: small talk at the foundation (inferred).",
-      "title": "Artist Talk by Yoko Imamura",
-      "org": "Daiwa Anglo-Japanese Foundation",
-      "host": "Daiwa Foundation",
-      "hostType": "Other venue",
+      "access": "Book online (price not shown)",
       "date": "2027-01-19",
-      "start": "18:00",
-      "end": "19:00",
-      "type": "Talk",
       "domains": [
         "Asia-Pacific"
       ],
-      "speakers": "Yoko Imamura",
-      "venue": "Daiwa Foundation Japan House, 13/14 Cornwall Terrace, Outer Circle (Regent’s Park)",
+      "end": "19:00",
       "format": "Artist talk on vintage kimono silk, part of the exhibition ‘Inherit, Imagine’",
-      "access": "Book online (price not shown)",
-      "url": "https://dajf.org.uk/event/artist-talk-yoko-imamura",
+      "host": "Daiwa Foundation",
+      "hostType": "Other venue",
+      "kind": "event",
+      "online": false,
+      "org": "Daiwa Anglo-Japanese Foundation",
+      "provisional": false,
+      "score": 2,
+      "scoreNote": "Up close: small talk at the foundation (inferred).",
       "scoreParts": {
         "base": 1,
-        "stature": 0,
+        "intimacy": 1,
         "rarity": 0,
-        "intimacy": 1
+        "stature": 0
       },
-      "score": 2
+      "speakers": "Yoko Imamura",
+      "start": "18:00",
+      "title": "Artist Talk by Yoko Imamura",
+      "type": "Talk",
+      "url": "https://dajf.org.uk/event/artist-talk-yoko-imamura",
+      "venue": "Daiwa Foundation Japan House, 13/14 Cornwall Terrace, Outer Circle (Regent’s Park)"
     },
     {
       "id": "2027-01-20_soas-cleopatra-japanese-manga",
@@ -1440,10 +1503,12 @@
         "Law & human rights",
         "Geopolitics"
       ],
+      "end": "20:00",
       "format": "Inaugural lectures",
       "host": "SOAS",
       "hostType": "University",
       "kind": "event",
+      "notes": "Sultany’s lecture covers the responsibility of intellectuals and the question of Palestine.",
       "online": false,
       "org": "SOAS",
       "provisional": false,
@@ -1460,9 +1525,7 @@
       "title": "Inaugural Lectures: Professors Nimer Sultany and Vanja Hamzić",
       "type": "Talk",
       "url": "https://www.soas.ac.uk/about/event/inaugural-lecture-series-professors-nimer-sultany-and-vanja-hamzic",
-      "venue": "SOAS Gallery Lecture Theatre, SOAS Gallery",
-      "end": "20:00",
-      "notes": "Sultany’s lecture covers the responsibility of intellectuals and the question of Palestine."
+      "venue": "SOAS Gallery Lecture Theatre, SOAS Gallery"
     },
     {
       "id": "2027-01-20_lse-bates-uk-strategy-global-economic-order",
@@ -1551,8 +1614,39 @@
       "url": "https://rsaa.org.uk/?p=32447"
     },
     {
+      "id": "2027-01-21_lse-money-inside-story",
+      "kind": "event",
+      "online": false,
+      "provisional": false,
+      "scoreNote": "",
+      "title": "Money: the inside story",
+      "org": "LSE Centre for Macroeconomics",
+      "host": "LSE",
+      "hostType": "University",
+      "date": "2027-01-21",
+      "start": "18:00",
+      "end": "19:15",
+      "type": "Talk",
+      "domains": [
+        "Dev Econ & Econ History"
+      ],
+      "speakers": "Rupal Patel, Jack Leslie (Bank of England); chair Prof Ricardo Reis",
+      "venue": "LSE campus (venue to ticketholders)",
+      "format": "In-person public event",
+      "access": "Free, ticketed",
+      "url": "https://www.lse.ac.uk/events/money-1",
+      "notes": "theme borderline (money and central banking).",
+      "scoreParts": {
+        "base": 1,
+        "stature": 1,
+        "rarity": 0,
+        "intimacy": 0
+      },
+      "score": 2
+    },
+    {
       "id": "2027-01-21_isq-tim-marshall-geography",
-      "access": "Paid tickets",
+      "access": "Paid, from about £50",
       "date": "2027-01-21",
       "domains": [
         "Geopolitics"
@@ -1633,7 +1727,7 @@
       "start": "12:00",
       "title": "Centenary Lecture Series: David Miliband on the human cost of forever wars",
       "type": "Talk",
-      "url": "https://www.chathamhouse.org/events/upcoming",
+      "url": "https://www.chathamhouse.org/events/all/standard-event/centenary-lecture-series-david-miliband-human-cost-forever-wars",
       "venue": "Chatham House, 10 St James’s Square, and online"
     },
     {
@@ -1725,7 +1819,35 @@
       "venue": "LSE campus (venue to ticketholders)"
     },
     {
+      "id": "exh_barbican-uprising-in-the-wake",
+      "kind": "exhibition",
+      "online": false,
+      "provisional": false,
+      "scoreNote": "New temporary show in a free space.",
+      "title": "Uprising In The Wake",
+      "org": "Barbican",
+      "host": "Barbican",
+      "hostType": "Museum & gallery",
+      "date": "2027-01-25",
+      "endDate": "2027-05-03",
+      "type": "Exhibition",
+      "domains": [
+        "History & exhibitions"
+      ],
+      "venue": "Hub Space, Level G, Barbican Centre",
+      "format": "Three centuries of Black activism in London, from the 1900 Pan-African Conference to Black Lives Matter",
+      "access": "Free, no tickets; open daily until 23:00",
+      "url": "https://www.barbican.org.uk/our-story/press-room/barbican-launches-free-exhibition-uprising-in-the-wake-inspired-by-three",
+      "scoreParts": {
+        "base": 1,
+        "significance": 1,
+        "rarity": 1
+      },
+      "score": 3
+    },
+    {
       "id": "2027-01-26_lse-arthur-lewis-development-theory",
+      "access": "Free, ticketed",
       "date": "2027-01-26",
       "domains": [
         "Dev Econ & Econ History"
@@ -1742,17 +1864,16 @@
       "scoreNote": "Rescored: stature for a senior Saint Lucian politician (foreign minister when last checked); rarity as he is based abroad and rarely speaks in London.",
       "scoreParts": {
         "base": 1,
-        "stature": 2,
+        "intimacy": 0,
         "rarity": 1,
-        "intimacy": 0
+        "stature": 2
       },
+      "speakers": "Alva Romanus Baptiste",
       "start": "18:30",
       "title": "Coming full circle? Sir Arthur Lewis and the future of development theory",
       "type": "Talk",
-      "speakers": "Alva Romanus Baptiste",
-      "venue": "LSE campus (venue to ticketholders)",
-      "access": "Free, ticketed",
-      "url": "https://www.lse.ac.uk/international-development/events"
+      "url": "https://www.lse.ac.uk/international-development/events",
+      "venue": "LSE campus (venue to ticketholders)"
     },
     {
       "id": "2027-01-26_lse-kaldor-experimental-junctures",
@@ -1780,7 +1901,8 @@
       "start": "18:30",
       "title": "Experimental Junctures (book launch)",
       "type": "Book launch",
-      "venue": "PAN.G.01, Pankhurst House, LSE"
+      "venue": "PAN.G.01, Pankhurst House, LSE",
+      "url": "https://www.lse.ac.uk/ideas/projects/conflict-and-civicness-research-group/events/book-launch-experimental-junctures-the-social-shaping-of-world-order"
     },
     {
       "id": "2027-01-26_5x15-bregman-moral-revolution",
@@ -1961,6 +2083,36 @@
       "venue": "SOAS"
     },
     {
+      "id": "2027-01-28_chatham-house-middle-powers-europe",
+      "kind": "event",
+      "online": false,
+      "provisional": true,
+      "scoreNote": "",
+      "title": "Why Europe Must Have a Middle Powers Strategy",
+      "org": "Chatham House",
+      "host": "Chatham House",
+      "hostType": "Think tank",
+      "date": "2027-01-28",
+      "start": "18:00",
+      "end": "19:00",
+      "type": "Talk",
+      "domains": [
+        "Geopolitics"
+      ],
+      "venue": "Chatham House, 10 St James’s Square, and online",
+      "format": "Panel",
+      "access": "Register; members get priority",
+      "url": "https://www.chathamhouse.org/events/all/standard-event/why-europe-must-have-middle-powers-strategy",
+      "notes": "Speakers not yet announced.",
+      "scoreParts": {
+        "base": 1,
+        "stature": 0,
+        "rarity": 0,
+        "intimacy": 0
+      },
+      "score": 1
+    },
+    {
       "id": "2027-01-28_lse-phelan-uncertain-world",
       "access": "Free, ticketed",
       "date": "2027-01-28",
@@ -2100,123 +2252,123 @@
     },
     {
       "id": "2027-01-28_soas-yarshater-lectures-persian-art",
-      "kind": "event",
-      "online": false,
-      "provisional": true,
-      "scoreNote": "Rarity: named annual lecture series.",
-      "title": "2027 Yarshater Lectures in Persian Art",
-      "org": "SOAS",
-      "host": "SOAS",
-      "hostType": "University",
       "date": "2027-01-28",
-      "endDate": "2027-02-02",
-      "type": "Talk",
       "domains": [
         "History & exhibitions"
       ],
+      "endDate": "2027-02-02",
       "format": "Annual lecture series on Persian art and culture",
-      "url": "https://www.soas.ac.uk/about/event/2027-yarshater-lectures-persian-art",
+      "host": "SOAS",
+      "hostType": "University",
+      "kind": "event",
       "notes": "Speakers, times and rooms not checked. theme borderline.",
+      "online": false,
+      "org": "SOAS",
+      "provisional": true,
+      "score": 2,
+      "scoreNote": "Rarity: named annual lecture series.",
       "scoreParts": {
         "base": 1,
-        "stature": 0,
+        "intimacy": 0,
         "rarity": 1,
-        "intimacy": 0
+        "stature": 0
       },
-      "score": 2
+      "title": "2027 Yarshater Lectures in Persian Art",
+      "type": "Talk",
+      "url": "https://www.soas.ac.uk/about/event/2027-yarshater-lectures-persian-art"
     },
     {
       "id": "2027-02-01_lse-beyond-beauty-art-of-science",
-      "kind": "event",
-      "online": false,
-      "provisional": false,
-      "scoreNote": "",
-      "title": "Beyond beauty: the art of science",
-      "org": "LSE Department of Philosophy, Logic and Scientific Method",
-      "host": "LSE",
-      "hostType": "University",
+      "access": "Free, ticketed",
       "date": "2027-02-01",
-      "start": "18:30",
-      "end": "20:00",
-      "type": "Talk",
       "domains": [
         "Philosophy"
       ],
-      "speakers": "Prof Bryan W Roberts",
-      "venue": "LSE campus (venue to ticketholders)",
+      "end": "20:00",
       "format": "Public lecture, in person and online",
-      "access": "Free, ticketed",
-      "url": "https://www.lse.ac.uk/philosophy/events/upcoming-events",
+      "host": "LSE",
+      "hostType": "University",
+      "kind": "event",
+      "online": false,
+      "org": "LSE Department of Philosophy, Logic and Scientific Method",
+      "provisional": false,
+      "score": 2,
+      "scoreNote": "",
       "scoreParts": {
         "base": 1,
-        "stature": 1,
+        "intimacy": 0,
         "rarity": 0,
-        "intimacy": 0
+        "stature": 1
       },
-      "score": 2
+      "speakers": "Prof Bryan W Roberts",
+      "start": "18:30",
+      "title": "Beyond beauty: the art of science",
+      "type": "Talk",
+      "url": "https://www.lse.ac.uk/philosophy/events/upcoming-events",
+      "venue": "LSE campus (venue to ticketholders)"
     },
     {
       "id": "2027-02-01_daiwa-five-years-ukraine-war-webinar",
-      "kind": "event",
-      "online": true,
-      "provisional": false,
-      "scoreNote": "Online only.",
-      "title": "Five years of the Ukraine war: from Japan, Britain and on the ground (webinar in Japanese)",
-      "org": "Daiwa Anglo-Japanese Foundation",
-      "host": "Daiwa Foundation",
-      "hostType": "Other venue",
       "date": "2027-02-01",
-      "type": "Talk",
       "domains": [
         "Geopolitics",
         "Asia-Pacific"
       ],
-      "speakers": "Journalist 立田成美 (Tatsuta)",
       "format": "Webinar in Japanese",
-      "url": "https://dajf.org.uk/event/five-years-ukrainian-war",
+      "host": "Daiwa Foundation",
+      "hostType": "Other venue",
+      "kind": "event",
       "notes": "In Japanese. Time not shown.",
+      "online": true,
+      "org": "Daiwa Anglo-Japanese Foundation",
+      "provisional": false,
+      "score": 0,
+      "scoreNote": "Online only.",
       "scoreParts": {
         "base": 0,
-        "stature": 0,
+        "intimacy": 0,
         "rarity": 0,
-        "intimacy": 0
+        "stature": 0
       },
-      "score": 0
+      "speakers": "Journalist 立田成美 (Tatsuta)",
+      "title": "Five years of the Ukraine war: from Japan, Britain and on the ground (webinar in Japanese)",
+      "type": "Talk",
+      "url": "https://dajf.org.uk/event/five-years-ukrainian-war"
     },
     {
       "id": "2027-02-02_lse-how-to-help-animals",
-      "kind": "event",
-      "online": false,
-      "provisional": false,
-      "scoreNote": "",
-      "title": "How to help animals",
-      "org": "LSE",
-      "host": "LSE",
-      "hostType": "University",
+      "access": "Free, ticketed",
       "date": "2027-02-02",
-      "start": "18:30",
-      "end": "20:00",
-      "type": "Talk",
       "domains": [
         "Philosophy"
       ],
-      "speakers": "Rebecca Dreier, Huw Golledge, Tashi Thomas, Dana Wilson",
-      "venue": "LSE campus (venue to ticketholders)",
+      "end": "20:00",
       "format": "Public panel, in person and online",
-      "access": "Free, ticketed",
-      "url": "https://www.lse.ac.uk/events/search-events",
+      "host": "LSE",
+      "hostType": "University",
+      "kind": "event",
       "notes": "theme borderline (animal welfare ethics).",
+      "online": false,
+      "org": "LSE",
+      "provisional": false,
+      "score": 1,
+      "scoreNote": "",
       "scoreParts": {
         "base": 1,
-        "stature": 0,
+        "intimacy": 0,
         "rarity": 0,
-        "intimacy": 0
+        "stature": 0
       },
-      "score": 1
+      "speakers": "Rebecca Dreier, Huw Golledge, Tashi Thomas, Dana Wilson",
+      "start": "18:30",
+      "title": "How to help animals",
+      "type": "Talk",
+      "url": "https://www.lse.ac.uk/events/search-events",
+      "venue": "LSE campus (venue to ticketholders)"
     },
     {
       "id": "2027-02-02_isq-mcauley-holocaust-memory",
-      "access": "Paid tickets",
+      "access": "Paid, from about £20",
       "date": "2027-02-02",
       "domains": [
         "History & exhibitions"
@@ -2275,33 +2427,33 @@
     },
     {
       "id": "2027-02-03_lse-madarasz-politics-of-desire",
-      "kind": "event",
-      "online": false,
-      "provisional": false,
-      "scoreNote": "",
-      "title": "On the politics of desire and the economics of the other",
-      "org": "LSE",
-      "host": "LSE",
-      "hostType": "University",
+      "access": "Free, ticketed",
       "date": "2027-02-03",
-      "start": "18:30",
-      "end": "20:00",
-      "type": "Talk",
       "domains": [
         "Behavioural economics"
       ],
-      "speakers": "Prof Kristóf Madarász",
-      "venue": "LSE campus (venue to ticketholders)",
+      "end": "20:00",
       "format": "Public lecture, in person and online",
-      "access": "Free, ticketed",
-      "url": "https://www.lse.ac.uk/events/search-events?topic=f6127c09-b3d3-55d3-a3e0-f887a97c6921",
+      "host": "LSE",
+      "hostType": "University",
+      "kind": "event",
+      "online": false,
+      "org": "LSE",
+      "provisional": false,
+      "score": 2,
+      "scoreNote": "",
       "scoreParts": {
         "base": 1,
-        "stature": 1,
+        "intimacy": 0,
         "rarity": 0,
-        "intimacy": 0
+        "stature": 1
       },
-      "score": 2
+      "speakers": "Prof Kristóf Madarász",
+      "start": "18:30",
+      "title": "On the politics of desire and the economics of the other",
+      "type": "Talk",
+      "url": "https://www.lse.ac.uk/events/search-events?topic=f6127c09-b3d3-55d3-a3e0-f887a97c6921",
+      "venue": "LSE campus (venue to ticketholders)"
     },
     {
       "id": "2027-02-03_soas-light-novels-healing-fiction",
@@ -2359,6 +2511,7 @@
     },
     {
       "id": "2027-02-08_lse-six-challenges-political-economy",
+      "access": "Free, ticketed",
       "date": "2027-02-08",
       "domains": [
         "Dev Econ & Econ History"
@@ -2375,48 +2528,47 @@
       "scoreNote": "Rescored: speakers announced (Besley, Ypi).",
       "scoreParts": {
         "base": 1,
-        "stature": 2,
+        "intimacy": 0,
         "rarity": 0,
-        "intimacy": 0
+        "stature": 2
       },
       "speakers": "Sir Tim Besley, Prof Sara B Hobolt, Prof Lea Ypi",
       "start": "18:30",
       "title": "Six challenges for the social sciences: political economy",
       "type": "Talk",
       "url": "https://www.lse.ac.uk/law/events",
-      "venue": "LSE campus (venue to ticketholders)",
-      "access": "Free, ticketed"
+      "venue": "LSE campus (venue to ticketholders)"
     },
     {
       "id": "2027-02-10_lse-children-rights-ai-lifecycle",
-      "kind": "event",
-      "online": false,
-      "provisional": false,
-      "scoreNote": "Stature: Nick Couldry.",
-      "title": "From mining minerals to mining data: children’s rights across AI’s lifecycle",
-      "org": "LSE",
-      "host": "LSE",
-      "hostType": "University",
+      "access": "Free, ticketed",
       "date": "2027-02-10",
-      "start": "18:30",
-      "end": "20:00",
-      "type": "Talk",
       "domains": [
         "Tech & AI policy",
         "Law & human rights"
       ],
-      "speakers": "Prof Nick Couldry, Dr Jean Elphick, Dr Ana Valdivia",
-      "venue": "LSE campus (venue to ticketholders)",
+      "end": "20:00",
       "format": "Public event, in person and online",
-      "access": "Free, ticketed",
-      "url": "https://www.lse.ac.uk/events/search-events",
+      "host": "LSE",
+      "hostType": "University",
+      "kind": "event",
+      "online": false,
+      "org": "LSE",
+      "provisional": false,
+      "score": 3,
+      "scoreNote": "Stature: Nick Couldry.",
       "scoreParts": {
         "base": 1,
-        "stature": 2,
+        "intimacy": 0,
         "rarity": 0,
-        "intimacy": 0
+        "stature": 2
       },
-      "score": 3
+      "speakers": "Prof Nick Couldry, Dr Jean Elphick, Dr Ana Valdivia",
+      "start": "18:30",
+      "title": "From mining minerals to mining data: children’s rights across AI’s lifecycle",
+      "type": "Talk",
+      "url": "https://www.lse.ac.uk/events/search-events",
+      "venue": "LSE campus (venue to ticketholders)"
     },
     {
       "id": "2027-02-11_rip-berg-survival-of-humanity",
@@ -2447,65 +2599,65 @@
     },
     {
       "id": "exh_iwm-london-india-second-world-war",
-      "kind": "exhibition",
-      "online": false,
-      "provisional": false,
-      "scoreNote": "Major temporary show.",
-      "title": "Hidden History: India’s Second World War",
-      "org": "IWM London",
-      "host": "IWM",
-      "hostType": "Museum & gallery",
+      "access": "Free; booking required (public booking opened 3 Dec 2026)",
       "date": "2027-02-12",
-      "endDate": "2027-09-27",
-      "type": "Exhibition",
       "domains": [
         "History & exhibitions"
       ],
-      "venue": "IWM London, Lambeth Road",
+      "endDate": "2027-09-27",
       "format": "The 2.5 million Indians who served Britain in WWII",
-      "access": "Free; booking required (public booking opened 3 Dec 2026)",
-      "url": "https://www.easterneye.biz/2-5-million-indians-britain-win-wwii-london-exhibition/",
+      "host": "IWM",
+      "hostType": "Museum & gallery",
+      "kind": "exhibition",
+      "online": false,
+      "org": "IWM London",
+      "provisional": false,
+      "score": 4,
+      "scoreNote": "Major temporary show.",
       "scoreParts": {
         "base": 1,
-        "significance": 2,
-        "rarity": 1
+        "rarity": 1,
+        "significance": 2
       },
-      "score": 4
+      "title": "Hidden History: India’s Second World War",
+      "type": "Exhibition",
+      "url": "https://www.easterneye.biz/2-5-million-indians-britain-win-wwii-london-exhibition/",
+      "venue": "IWM London, Lambeth Road"
     },
     {
       "id": "2027-02-15_lse-ai-death-of-behavioural-science",
-      "kind": "event",
-      "online": false,
-      "provisional": false,
-      "scoreNote": "Stature: Sander van der Linden.",
-      "title": "Is AI the death of behavioural science?",
-      "org": "LSE",
-      "host": "LSE",
-      "hostType": "University",
+      "access": "Free, ticketed",
       "date": "2027-02-15",
-      "start": "18:30",
-      "end": "20:00",
-      "type": "Talk",
       "domains": [
         "Behavioural economics",
         "Tech & AI policy"
       ],
-      "speakers": "Elisabeth Costa, Dr Atoosa Kasirzadeh, Dr Dario Krpan, Prof Sander van der Linden",
-      "venue": "LSE campus (venue to ticketholders)",
+      "end": "20:00",
       "format": "Public panel, in person and online",
-      "access": "Free, ticketed",
-      "url": "https://www.lse.ac.uk/events/search-events",
+      "host": "LSE",
+      "hostType": "University",
+      "kind": "event",
+      "online": false,
+      "org": "LSE",
+      "provisional": false,
+      "score": 3,
+      "scoreNote": "Stature: Sander van der Linden.",
       "scoreParts": {
         "base": 1,
-        "stature": 2,
+        "intimacy": 0,
         "rarity": 0,
-        "intimacy": 0
+        "stature": 2
       },
-      "score": 3
+      "speakers": "Elisabeth Costa, Dr Atoosa Kasirzadeh, Dr Dario Krpan, Prof Sander van der Linden",
+      "start": "18:30",
+      "title": "Is AI the death of behavioural science?",
+      "type": "Talk",
+      "url": "https://www.lse.ac.uk/events/search-events",
+      "venue": "LSE campus (venue to ticketholders)"
     },
     {
       "id": "2027-02-17_hinton-harari-barbican",
-      "access": "Paid tickets; likely to sell fast",
+      "access": "Paid, £45–£110; tickets on sale Thu 17 Dec 2026, 19:00",
       "date": "2027-02-17",
       "domains": [
         "Philosophy",
@@ -2530,8 +2682,9 @@
       "start": "19:00",
       "title": "Geoffrey Hinton & Yuval Noah Harari: AI and Humanity’s Future",
       "type": "Talk",
-      "url": "https://londontalks.uk/events/11765",
-      "venue": "Barbican Hall"
+      "url": "https://www.eventbrite.co.uk/e/geoffrey-hinton-yuval-noah-harari-ai-and-humanitys-future-tickets-2004900633766",
+      "venue": "Barbican Hall",
+      "end": "20:30"
     },
     {
       "id": "2027-02-18_rip-cook-justice-schooling",
@@ -2562,37 +2715,101 @@
     },
     {
       "id": "2027-02-22_lse-six-challenges-frontier-technologies",
+      "access": "Free, ticketed",
+      "date": "2027-02-22",
+      "domains": [
+        "Tech & AI policy"
+      ],
+      "end": "20:00",
+      "format": "Public event, in person and online",
+      "host": "LSE",
+      "hostType": "University",
+      "kind": "event",
+      "online": false,
+      "org": "LSE",
+      "provisional": false,
+      "score": 3,
+      "scoreNote": "",
+      "scoreParts": {
+        "base": 1,
+        "intimacy": 0,
+        "rarity": 0,
+        "stature": 2
+      },
+      "speakers": "Prof Luis Garicano, Prof Helen Margetts, Prof Patrick Sturgis",
+      "start": "18:30",
+      "title": "Six challenges for the social sciences: frontier technologies",
+      "type": "Talk",
+      "url": "https://www.lse.ac.uk/events/search-events",
+      "venue": "LSE campus (venue to ticketholders)"
+    },
+    {
+      "id": "2027-02-23_isq-instant-classics-beard-higgins",
       "kind": "event",
       "online": false,
       "provisional": false,
       "scoreNote": "",
-      "title": "Six challenges for the social sciences: frontier technologies",
-      "org": "LSE",
-      "host": "LSE",
-      "hostType": "University",
-      "date": "2027-02-22",
-      "start": "18:30",
-      "end": "20:00",
+      "title": "Instant Classics: LIVE! With Mary Beard and Charlotte Higgins",
+      "org": "Intelligence Squared",
+      "host": "Intelligence Squared",
+      "hostType": "Talks series",
+      "date": "2027-02-23",
+      "start": "19:00",
+      "end": "20:30",
       "type": "Talk",
       "domains": [
-        "Tech & AI policy"
+        "History & exhibitions"
       ],
-      "speakers": "Prof Luis Garicano, Prof Helen Margetts, Prof Patrick Sturgis",
-      "venue": "LSE campus (venue to ticketholders)",
-      "format": "Public event, in person and online",
-      "access": "Free, ticketed",
-      "url": "https://www.lse.ac.uk/events/search-events",
+      "speakers": "Mary Beard, Charlotte Higgins",
+      "venue": "Union Chapel, Compton Terrace",
+      "format": "Live podcast recording on the classics",
+      "access": "Paid, about £32–£51",
+      "paid": true,
+      "url": "https://www.eventbrite.co.uk/e/instant-classics-live-with-mary-beard-and-charlotte-higgins-tickets-2003452357934",
       "scoreParts": {
         "base": 1,
-        "stature": 2,
+        "stature": 3,
         "rarity": 0,
         "intimacy": 0
       },
-      "score": 3
+      "score": 4
+    },
+    {
+      "id": "2027-02-23_isq-christine-lagarde",
+      "kind": "event",
+      "online": false,
+      "provisional": false,
+      "scoreNote": "Stature: head of the ECB. Rarity: based abroad, rarely speaks in London.",
+      "title": "An Evening with Christine Lagarde",
+      "org": "Intelligence Squared",
+      "host": "Intelligence Squared",
+      "hostType": "Talks series",
+      "date": "2027-02-23",
+      "start": "19:30",
+      "end": "20:45",
+      "type": "Talk",
+      "domains": [
+        "Geopolitics",
+        "Dev Econ & Econ History"
+      ],
+      "speakers": "Christine Lagarde (outgoing President of the European Central Bank)",
+      "venue": "Royal Geographical Society, 1 Kensington Gore",
+      "format": "Conversation on Europe’s future and the global economic order",
+      "access": "Paid, about £46–£85; second night added on 24 Feb (about £35–£75)",
+      "paid": true,
+      "url": "https://www.eventbrite.co.uk/e/an-evening-with-christine-lagarde-tickets-2004946777784",
+      "notes": "Second performance 24 Feb, same venue and time.",
+      "scoreParts": {
+        "base": 1,
+        "stature": 3,
+        "rarity": 1,
+        "intimacy": 0
+      },
+      "score": 5
     },
     {
       "id": "2027-02-24_isq-tooze-green-energy-china",
-      "access": "Ticketed; check price",
+      "access": "Paid, from about £20",
       "date": "2027-02-24",
       "domains": [
         "Geopolitics",
@@ -2624,31 +2841,61 @@
     },
     {
       "id": "2027-02-24_odi-soas-cgf-conference-2027",
-      "kind": "event",
-      "online": false,
-      "provisional": true,
-      "scoreNote": "Rarity: annual flagship conference.",
-      "title": "CGF–ODI Global Conference 2027: Global finance during supply shocks – AI, energy and critical minerals",
-      "org": "ODI Global and SOAS Centre for Global Finance",
-      "host": "ODI Global",
-      "hostType": "Think tank",
       "date": "2027-02-24",
-      "endDate": "2027-02-25",
-      "type": "Conference & workshop",
       "domains": [
         "Dev Econ & Econ History",
         "Geopolitics"
       ],
-      "venue": "Alumni Lecture Theatre, SOAS, and online",
-      "url": "https://odi.org/en/events/global-finance-during-supply-shocks-ai-energy-and-critical-minerals/",
+      "endDate": "2027-02-25",
+      "host": "ODI Global",
+      "hostType": "Think tank",
+      "kind": "event",
       "notes": "Speakers and registration details not checked.",
+      "online": false,
+      "org": "ODI Global and SOAS Centre for Global Finance",
+      "provisional": true,
+      "score": 2,
+      "scoreNote": "Rarity: annual flagship conference.",
       "scoreParts": {
         "base": 1,
-        "stature": 0,
+        "intimacy": 0,
+        "rarity": 1,
+        "stature": 0
+      },
+      "title": "CGF–ODI Global Conference 2027: Global finance during supply shocks – AI, energy and critical minerals",
+      "type": "Conference & workshop",
+      "url": "https://odi.org/en/events/global-finance-during-supply-shocks-ai-energy-and-critical-minerals/",
+      "venue": "Alumni Lecture Theatre, SOAS, and online"
+    },
+    {
+      "id": "2027-02-25_lse-bpp-annual-lecture-halpern",
+      "kind": "event",
+      "online": false,
+      "provisional": false,
+      "scoreNote": "Stature: set up and led the ‘Nudge Unit’. Rarity: annual named lecture.",
+      "title": "2027 Annual LSE Behavioural Public Policy Lecture",
+      "org": "LSE Department of Social Policy",
+      "host": "LSE",
+      "hostType": "University",
+      "date": "2027-02-25",
+      "start": "18:30",
+      "end": "20:00",
+      "type": "Talk",
+      "domains": [
+        "Behavioural economics"
+      ],
+      "speakers": "David Halpern (founder of the Behavioural Insights Team); Prof Adam Oliver",
+      "venue": "LSE (venue not checked)",
+      "format": "Annual lecture",
+      "access": "Free (check booking)",
+      "url": "https://www.lse.ac.uk/social-policy/events/lse-bpp-annual-lecture",
+      "scoreParts": {
+        "base": 1,
+        "stature": 2,
         "rarity": 1,
         "intimacy": 0
       },
-      "score": 2
+      "score": 4
     },
     {
       "id": "2027-03-02_rusi-uk-cyber-effects-conference",
@@ -2705,6 +2952,36 @@
       "venue": "Room 349, Senate House"
     },
     {
+      "id": "2027-03-10_ies-stevenson-lecture-pettegree",
+      "kind": "event",
+      "online": false,
+      "provisional": false,
+      "scoreNote": "Rarity: annual named lecture. Up close: Room 349 seminar room.",
+      "title": "Stevenson Lecture 2027: When is a book not a book? How to make money in the first age of print",
+      "org": "Institute of English Studies (School of Advanced Study) and UCL Centre for Publishing",
+      "host": "School of Advanced Study",
+      "hostType": "University",
+      "date": "2027-03-10",
+      "start": "17:30",
+      "end": "19:30",
+      "type": "Talk",
+      "domains": [
+        "History & exhibitions",
+        "Dev Econ & Econ History"
+      ],
+      "speakers": "Prof Andrew Pettegree (St Andrews)",
+      "venue": "Room 349, Senate House",
+      "format": "Annual lecture",
+      "url": "https://www.sas.ac.uk/news-events/events/bloomsbury-chapter-stevenson-lecture-2027-when-book-not-book-how-make-money-first-age-print",
+      "scoreParts": {
+        "base": 1,
+        "stature": 2,
+        "rarity": 1,
+        "intimacy": 1
+      },
+      "score": 5
+    },
+    {
       "id": "2027-03-11_rip-schaubroeck-loved-as-child",
       "access": "Free",
       "date": "2027-03-11",
@@ -2759,31 +3036,31 @@
     },
     {
       "id": "2027-06-17_rsaa-wills-china-british-imagination",
-      "kind": "event",
-      "online": false,
-      "provisional": false,
-      "scoreNote": "",
-      "title": "China in the British Imagination: Anglo-Chinese Relations in Print, 1792–1997",
-      "org": "Royal Society for Asian Affairs with the Royal Asiatic Society",
-      "host": "RSAA",
-      "hostType": "Learned society",
       "date": "2027-06-17",
-      "start": "18:30",
-      "type": "Talk",
       "domains": [
         "Asia-Pacific",
         "History & exhibitions"
       ],
-      "speakers": "Dr Matt Wills",
-      "venue": "Peter Harrington, Mayfair",
-      "url": "https://rsaa.org.uk/rsaa-events/",
+      "host": "RSAA",
+      "hostType": "Learned society",
+      "kind": "event",
+      "online": false,
+      "org": "Royal Society for Asian Affairs with the Royal Asiatic Society",
+      "provisional": false,
+      "score": 2,
+      "scoreNote": "",
       "scoreParts": {
         "base": 1,
-        "stature": 1,
+        "intimacy": 0,
         "rarity": 0,
-        "intimacy": 0
+        "stature": 1
       },
-      "score": 2
+      "speakers": "Dr Matt Wills",
+      "start": "18:30",
+      "title": "China in the British Imagination: Anglo-Chinese Relations in Print, 1792–1997",
+      "type": "Talk",
+      "url": "https://rsaa.org.uk/rsaa-events/",
+      "venue": "Peter Harrington, Mayfair"
     }
   ]
 }
