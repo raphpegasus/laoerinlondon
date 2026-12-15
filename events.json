@@ -1,1431 +1,2272 @@
 {
- "updated": "2026-12-11",
- "events": [
-  {
-   "access": "Timed booking",
-   "date": "2026-09-10",
-   "domains": [
-    "History & exhibitions"
-   ],
-   "endDate": "2027-07-11",
-   "format": "Exhibition",
-   "kind": "exhibition",
-   "notes": "Ticket availability not verified.",
-   "org": "British Museum",
-   "score": 6,
-   "title": "The Bayeux Tapestry (historic loan from France)",
-   "type": "Exhibition",
-   "url": "https://britishmuseum.org/exhibitions-events",
-   "venue": "British Museum",
-   "id": "exh_british-museum-bayeux-tapestry",
-   "scoreParts": {
-    "base": 1,
-    "significance": 3,
-    "rarity": 2
-   },
-   "provisional": false,
-   "scoreNote": "Rarity: historic loan from France."
-  },
-  {
-   "access": "Paid; early bird from £14; 2-for-1 for students on Fridays",
-   "date": "2026-10-01",
-   "domains": [
-    "Asia-Pacific",
-    "History & exhibitions"
-   ],
-   "endDate": "2027-01-31",
-   "format": "Exhibition: 2,000 years of Korean art, 23 National Treasures and Treasures",
-   "kind": "exhibition",
-   "org": "British Museum",
-   "score": 5,
-   "title": "Korea",
-   "type": "Exhibition",
-   "url": "https://www.britishmuseum.org/exhibitions/korea",
-   "venue": "Room 35, Joseph Hotung Great Court Gallery, British Museum",
-   "id": "exh_british-museum-korea",
-   "scoreParts": {
-    "base": 1,
-    "significance": 2,
-    "rarity": 2
-   },
-   "provisional": false,
-   "scoreNote": "Rarity: first major Korea exhibition at the British Museum in over 40 years."
-  },
-  {
-   "access": "Open to the public unless stated; tell the event contact",
-   "date": "2026-12-11",
-   "domains": [
-    "Dev Econ & Econ History"
-   ],
-   "format": "Research conference",
-   "kind": "event",
-   "notes": "Venue and finish time differ between STICERD listings (14:00 or 17:00).",
-   "org": "LSE Hayek Programme / STICERD",
-   "score": 3,
-   "speakers": "Xavier Jaravel, Laura Veldkamp, Chad Jones (keynote), Chen Lian, Alex Imas and others",
-   "start": "09:30",
-   "title": "Emerging Technologies conference (day 2)",
-   "type": "Conference & workshop",
-   "url": "https://sticerd.lse.ac.uk/_new/events/event/?index=10828",
-   "venue": "LSE (Hong Kong Theatre or Old Theatre; listings disagree)",
-   "id": "2026-12-11_lse-emerging-technologies-day2",
-   "scoreParts": {
-    "base": 1,
-    "stature": 2,
-    "rarity": 0,
-    "intimacy": 0
-   },
-   "provisional": false,
-   "scoreNote": ""
-  },
-  {
-   "access": "Free, registration required; seats first-come",
-   "date": "2026-12-11",
-   "domains": [
-    "Geopolitics",
-    "Dev Econ & Econ History"
-   ],
-   "end": "19:30",
-   "format": "Public panel with Q&A",
-   "kind": "event",
-   "org": "SOAS (Tony Allan Society and SOAS Middle East Institute)",
-   "score": 1,
-   "speakers": "Panel from water law, political economy, international politics and development studies",
-   "start": "17:30",
-   "title": "How have water and food been instrumentalised in the WANA region?",
-   "type": "Talk",
-   "url": "https://interestingtalks.in/London/have-water-and-food-been-instrumentalised-in-the-middle-east-2026-12-11",
-   "venue": "Khalili Lecture Theatre, SOAS Main Building",
-   "id": "2026-12-11_soas-water-food-wana",
-   "scoreParts": {
-    "base": 1,
-    "stature": 0,
-    "rarity": 0,
-    "intimacy": 0
-   },
-   "provisional": true,
-   "scoreNote": ""
-  },
-  {
-   "access": "Free",
-   "date": "2026-12-14",
-   "domains": [
-    "Geopolitics",
-    "Asia-Pacific"
-   ],
-   "format": "Talk on China’s nuclear capabilities, posture and diplomacy",
-   "kind": "event",
-   "notes": "Venue and speakers not shown on the listing.",
-   "org": "King’s College London",
-   "score": 1,
-   "start": "10:00",
-   "title": "China’s Evolving Nuclear Strategy and Its Security Implications",
-   "type": "Talk",
-   "url": "https://londontalks.uk/events/12987",
-   "id": "2026-12-14_kcl-china-nuclear-strategy",
-   "scoreParts": {
-    "base": 1,
-    "stature": 0,
-    "rarity": 0,
-    "intimacy": 0
-   },
-   "provisional": true,
-   "scoreNote": ""
-  },
-  {
-   "access": "Free; register via Eventbrite",
-   "date": "2026-12-14",
-   "domains": [
-    "Geopolitics",
-    "Asia-Pacific"
-   ],
-   "end": "15:00",
-   "format": "Guest lecture",
-   "kind": "event",
-   "org": "King’s College London, Department of European & International Studies",
-   "score": 5,
-   "speakers": "Prof Victor Cha (Georgetown; CSIS Korea Chair; US NSC 2004–07)",
-   "start": "14:00",
-   "title": "The Season of Summits: US-China-Russia-North Korea",
-   "type": "Talk",
-   "url": "https://www.kcl.ac.uk/events/the-season-of-summits-us-china-russia-north-korea",
-   "venue": "Room 1.01, Bush House South East Wing, Strand Campus",
-   "id": "2026-12-14_kcl-season-of-summits-cha",
-   "scoreParts": {
-    "base": 1,
-    "stature": 2,
-    "rarity": 1,
-    "intimacy": 1
-   },
-   "provisional": false,
-   "scoreNote": "Rarity: US-based, rarely speaks in London. Up close: seminar room (inferred)."
-  },
-  {
-   "access": "Register interest",
-   "date": "2026-12-14",
-   "domains": [
-    "Geopolitics",
-    "Dev Econ & Econ History"
-   ],
-   "end": "19:30",
-   "format": "Half-day briefing",
-   "kind": "event",
-   "org": "Canning House",
-   "score": 3,
-   "speakers": "Includes Michael Stott (FT) and Irene Mia (IISS) on the security outlook",
-   "start": "15:30",
-   "title": "LatAm Outlook 2027 launch",
-   "type": "Conference & workshop",
-   "url": "https://www.canninghouse.org/events/latam-outlook-2027-launch",
-   "venue": "Bloomberg, 3 Queen Victoria Street",
-   "id": "2026-12-14_canning-house-latam-outlook-2027",
-   "scoreParts": {
-    "base": 1,
-    "stature": 1,
-    "rarity": 1,
-    "intimacy": 0
-   },
-   "provisional": false,
-   "scoreNote": "Rarity: annual outlook launch."
-  },
-  {
-   "access": "Book via listing",
-   "date": "2026-12-15",
-   "domains": [
-    "Geopolitics"
-   ],
-   "end": "11:30",
-   "format": "Panel",
-   "kind": "event",
-   "org": "Think Labour",
-   "score": 1,
-   "start": "10:00",
-   "title": "Readiness and resilience: What will it take to be ready for war within 1,000 days?",
-   "type": "Talk",
-   "url": "https://smartthinking.org.uk/event/readiness-and-resilience-what-will-it-take-to-be-ready-for-war-within-1000-days/",
-   "venue": "Central London (exact venue on booking)",
-   "id": "2026-12-15_think-labour-readiness-resilience",
-   "scoreParts": {
-    "base": 1,
-    "stature": 0,
-    "rarity": 0,
-    "intimacy": 0
-   },
-   "provisional": true,
-   "scoreNote": ""
-  },
-  {
-   "access": "Online",
-   "date": "2026-12-15",
-   "domains": [
-    "Philosophy"
-   ],
-   "end": "17:00",
-   "format": "Lecture",
-   "kind": "event",
-   "online": true,
-   "org": "Bright Blue (Ludgate Lecture)",
-   "score": 3,
-   "speakers": "Prof Cass Sunstein on ‘Animals Matter’",
-   "start": "16:00",
-   "title": "The advance of liberty: A bill of rights for animals?",
-   "type": "Talk",
-   "url": "https://smartthinking.org.uk/event/the-advance-of-liberty-a-bill-of-rights-for-animals/",
-   "id": "2026-12-15_bright-blue-sunstein-animals",
-   "scoreParts": {
-    "base": 0,
-    "stature": 3,
-    "rarity": 0,
-    "intimacy": 0
-   },
-   "provisional": false,
-   "scoreNote": "Online only, so no in-person point."
-  },
-  {
-   "access": "Free; book on the Birkbeck page",
-   "date": "2026-12-15",
-   "domains": [
-    "Geopolitics",
-    "Philosophy"
-   ],
-   "format": "Colloquium and launch of the Research Handbook on the Law and Politics of Sovereignty",
-   "kind": "event",
-   "org": "Birkbeck",
-   "score": 3,
-   "start": "18:00",
-   "title": "The Many Lives of Sovereignty",
-   "type": "Book launch",
-   "url": "https://londontalks.uk/events/13073",
-   "venue": "Birkbeck Main Building, Malet Street",
-   "id": "2026-12-15_birkbeck-many-lives-sovereignty",
-   "scoreParts": {
-    "base": 1,
-    "stature": 1,
-    "rarity": 0,
-    "intimacy": 1
-   },
-   "provisional": false,
-   "scoreNote": "Up close: colloquium format (inferred)."
-  },
-  {
-   "access": "Usually open to all, no booking; limited Zoom places",
-   "date": "2026-12-15",
-   "domains": [
-    "Dev Econ & Econ History",
-    "History & exhibitions"
-   ],
-   "end": "20:30",
-   "format": "Lecture with reception",
-   "kind": "event",
-   "org": "Royal Asiatic Society (Maritime Asia series)",
-   "score": 3,
-   "speakers": "Dr Mahmood Kooria (Edinburgh)",
-   "start": "18:30",
-   "title": "Indians in the Ocean: Promises of Slaves and Pirates, 1000–1500 CE",
-   "type": "Talk",
-   "venue": "RAS Lecture Theatre, 14 Stephenson Way",
-   "id": "2026-12-15_ras-kooria-indians-in-the-ocean",
-   "scoreParts": {
-    "base": 1,
-    "stature": 1,
-    "rarity": 0,
-    "intimacy": 1
-   },
-   "provisional": false,
-   "scoreNote": "Up close: small lecture room with reception."
-  },
-  {
-   "date": "2026-12-15",
-   "domains": [
-    "Geopolitics"
-   ],
-   "format": "Report launch (survey covers conflicts July 2025 – June 2026)",
-   "kind": "event",
-   "notes": "Time, venue and access not published yet; IISS is based at Arundel House.",
-   "org": "IISS",
-   "score": 2,
-   "title": "The Armed Conflict Survey 2026 launch",
-   "type": "Talk",
-   "url": "https://www.iiss.org/events/",
-   "id": "2026-12-15_iiss-armed-conflict-survey-2026",
-   "scoreParts": {
-    "base": 1,
-    "stature": 0,
-    "rarity": 1,
-    "intimacy": 0
-   },
-   "provisional": true,
-   "scoreNote": "Rarity: annual flagship report launch."
-  },
-  {
-   "access": "Open to the public; tell the event contact",
-   "date": "2026-12-17",
-   "domains": [
-    "Dev Econ & Econ History"
-   ],
-   "end": "15:00",
-   "format": "Working-paper seminar",
-   "kind": "event",
-   "notes": "Title TBC.",
-   "org": "IFS / STICERD / UCL",
-   "score": 2,
-   "speakers": "Karmini Sharma (Imperial)",
-   "start": "14:00",
-   "title": "Development Work-in-Progress Seminar",
-   "type": "Talk",
-   "venue": "IFS, 7 Ridgmount Street",
-   "id": "2026-12-17_ifs-dev-wip-sharma",
-   "scoreParts": {
-    "base": 1,
-    "stature": 0,
-    "rarity": 0,
-    "intimacy": 1
-   },
-   "provisional": false,
-   "scoreNote": "Up close: working-paper seminar."
-  },
-  {
-   "access": "In person only",
-   "date": "2026-12-17",
-   "domains": [
-    "Philosophy"
-   ],
-   "end": "18:30",
-   "format": "Panel with Q&A",
-   "kind": "event",
-   "org": "King’s College London, Arts & Humanities",
-   "score": 4,
-   "speakers": "Wendy Hui Kyong Chun, Nick Couldry, Michael Dieter, Anna Watkins Fisher, Joanna Zylinska; chair Mercedes Bunz",
-   "start": "17:00",
-   "title": "Arts, Humanities, Knowledge and AI: Between Recalibration and Resistance",
-   "type": "Talk",
-   "url": "https://www.kcl.ac.uk/events/arts-humanities-knowledge-and-ai-between-recalibration-and-resistance",
-   "venue": "Macadam Building, Strand Campus",
-   "id": "2026-12-17_kcl-arts-humanities-ai",
-   "scoreParts": {
-    "base": 1,
-    "stature": 2,
-    "rarity": 0,
-    "intimacy": 1
-   },
-   "provisional": false,
-   "scoreNote": "Up close: panel with reception (inferred)."
-  },
-  {
-   "date": "2026-12-17",
-   "domains": [
-    "Geopolitics"
-   ],
-   "end": "20:30",
-   "format": "Talk on the 2025 people’s tribunal into Britain’s role",
-   "kind": "event",
-   "notes": "Venue TBC.",
-   "org": "Birkbeck",
-   "score": 2,
-   "speakers": "Prof Oscar Guardiola-Rivera",
-   "start": "18:30",
-   "title": "The Gaza Tribunal: Inquiry Into War Crimes",
-   "type": "Talk",
-   "url": "https://www.bbk.ac.uk/events/event/68592/the-gaza-tribunal-inquiry-into-war-crimes",
-   "id": "2026-12-17_birkbeck-gaza-tribunal",
-   "scoreParts": {
-    "base": 1,
-    "stature": 1,
-    "rarity": 0,
-    "intimacy": 0
-   },
-   "provisional": false,
-   "scoreNote": ""
-  },
-  {
-   "date": "2027-01-05",
-   "domains": [
-    "Dev Econ & Econ History"
-   ],
-   "end": "10:45",
-   "format": "Economic outlook for 2027",
-   "kind": "event",
-   "org": "Resolution Foundation",
-   "score": 3,
-   "start": "09:30",
-   "title": "Prices, productivity and population change",
-   "type": "Talk",
-   "url": "https://smartthinking.org.uk/event/prices-productivity-and-population-change/",
-   "venue": "Resolution Foundation, 2 Queen Anne’s Gate, and online",
-   "id": "2027-01-05_resolution-foundation-outlook-2027",
-   "scoreParts": {
-    "base": 1,
-    "stature": 1,
-    "rarity": 1,
-    "intimacy": 0
-   },
-   "provisional": false,
-   "scoreNote": "Rarity: annual outlook."
-  },
-  {
-   "date": "2027-01-11",
-   "domains": [
-    "Philosophy"
-   ],
-   "end": "16:00",
-   "format": "Research seminar",
-   "kind": "event",
-   "org": "Institute of Classical Studies, Ancient Philosophy Seminar",
-   "score": 3,
-   "speakers": "Michail Peramatzis (Oxford)",
-   "start": "14:00",
-   "title": "Defining the soul in De Anima II.1–2",
-   "type": "Talk",
-   "venue": "Room 261, Senate House",
-   "id": "2027-01-11_ics-ancient-philosophy-peramatzis",
-   "scoreParts": {
-    "base": 1,
-    "stature": 1,
-    "rarity": 0,
-    "intimacy": 1
-   },
-   "provisional": false,
-   "scoreNote": "Up close: research seminar."
-  },
-  {
-   "access": "In person; register (members get priority)",
-   "date": "2027-01-11",
-   "domains": [
-    "Geopolitics"
-   ],
-   "end": "19:00",
-   "format": "Documentary screening and discussion on justice and capital punishment in Iran",
-   "kind": "event",
-   "org": "Chatham House",
-   "score": 1,
-   "start": "17:30",
-   "title": "Film screening: An Eye for An Eye",
-   "type": "Screening",
-   "url": "https://www.chathamhouse.org/events/upcoming",
-   "venue": "Chatham House, 10 St James’s Square",
-   "id": "2027-01-11_chatham-house-film-eye-for-an-eye",
-   "scoreParts": {
-    "base": 1,
-    "stature": 0,
-    "rarity": 0,
-    "intimacy": 0
-   },
-   "provisional": true,
-   "scoreNote": ""
-  },
-  {
-   "access": "Free, ticketed",
-   "date": "2027-01-11",
-   "domains": [
-    "Philosophy",
-    "Tech & AI policy"
-   ],
-   "end": "20:00",
-   "format": "Public panel, in person and online",
-   "kind": "event",
-   "org": "LSE",
-   "score": 4,
-   "speakers": "Jonathan Birch, Patrick Butlin, Megan Peters, Anil Seth",
-   "start": "18:30",
-   "title": "Should we worry about the possibility that AI could be conscious?",
-   "type": "Talk",
-   "url": "https://londontalks.uk/events/12466",
-   "venue": "LSE campus (venue to ticketholders)",
-   "id": "2027-01-11_lse-ai-consciousness",
-   "scoreParts": {
-    "base": 1,
-    "stature": 3,
-    "rarity": 0,
-    "intimacy": 0
-   },
-   "provisional": false,
-   "scoreNote": "Stature: Anil Seth."
-  },
-  {
-   "date": "2027-01-11",
-   "domains": [
-    "Asia-Pacific",
-    "Geopolitics"
-   ],
-   "format": "Book talk",
-   "kind": "event",
-   "notes": "Time and whether it is online or in person not confirmed.",
-   "org": "SOAS China Institute",
-   "score": 2,
-   "speakers": "Audrye Wong",
-   "title": "Subversion and Seduction: China’s Economic Statecraft",
-   "type": "Book launch",
-   "url": "https://londontalks.uk/events/13005",
-   "id": "2027-01-11_soas-wong-subversion-seduction",
-   "scoreParts": {
-    "base": 1,
-    "stature": 1,
-    "rarity": 0,
-    "intimacy": 0
-   },
-   "provisional": false,
-   "scoreNote": ""
-  },
-  {
-   "date": "2027-01-12",
-   "domains": [
-    "Dev Econ & Econ History",
-    "Asia-Pacific"
-   ],
-   "end": "13:00",
-   "format": "Small seminar",
-   "kind": "event",
-   "org": "LSE Economic History, Work-in-Progress Seminar",
-   "score": 2,
-   "speakers": "Yuankai Jin",
-   "start": "12:00",
-   "title": "Factor use and productivity in early-20th-century Chinese agriculture",
-   "type": "Talk",
-   "venue": "CBG 203, LSE",
-   "id": "2027-01-12_lse-econ-history-wip-jin",
-   "scoreParts": {
-    "base": 1,
-    "stature": 0,
-    "rarity": 0,
-    "intimacy": 1
-   },
-   "provisional": false,
-   "scoreNote": "Up close: small seminar."
-  },
-  {
-   "access": "Register; members get priority",
-   "date": "2027-01-12",
-   "domains": [
-    "Geopolitics"
-   ],
-   "end": "19:00",
-   "format": "Flagship lecture",
-   "kind": "event",
-   "org": "Chatham House",
-   "score": 4,
-   "speakers": "Bronwen Maddox",
-   "start": "18:00",
-   "title": "The Director’s Annual Lecture 2027",
-   "type": "Talk",
-   "url": "https://www.chathamhouse.org/events/upcoming",
-   "venue": "Chatham House, 10 St James’s Square, and online",
-   "id": "2027-01-12_chatham-house-directors-lecture-2027",
-   "scoreParts": {
-    "base": 1,
-    "stature": 2,
-    "rarity": 1,
-    "intimacy": 0
-   },
-   "provisional": false,
-   "scoreNote": "Rarity: flagship annual lecture."
-  },
-  {
-   "access": "Register; members get priority",
-   "date": "2027-01-13",
-   "domains": [
-    "Geopolitics",
-    "Dev Econ & Econ History"
-   ],
-   "end": "19:00",
-   "format": "Panel",
-   "kind": "event",
-   "org": "Chatham House",
-   "score": 1,
-   "start": "18:00",
-   "title": "How can the Middle East turn trade routes into regional cooperation?",
-   "type": "Talk",
-   "url": "https://smartthinking.org.uk/event/how-can-the-middle-east-turn-trade-routes-into-regional-cooperation/",
-   "venue": "Chatham House, 10 St James’s Square, and online",
-   "id": "2027-01-13_chatham-house-middle-east-trade-routes",
-   "scoreParts": {
-    "base": 1,
-    "stature": 0,
-    "rarity": 0,
-    "intimacy": 0
-   },
-   "provisional": true,
-   "scoreNote": ""
-  },
-  {
-   "access": "Free",
-   "date": "2027-01-13",
-   "domains": [
-    "Geopolitics",
-    "History & exhibitions"
-   ],
-   "end": "19:30",
-   "format": "Public event, in person and online",
-   "kind": "event",
-   "org": "LSE",
-   "score": 3,
-   "speakers": "Ali Acikgoz, Dr Orçun Can Okan, Dr Hande Yalnızoğlu Altınay",
-   "start": "18:00",
-   "title": "Researching the Middle East in the British and Ottoman archives: approaches and challenges",
-   "type": "Talk",
-   "url": "https://londontalks.uk/events/12546",
-   "venue": "MAR.1.08, Marshall Building, LSE",
-   "id": "2027-01-13_lse-middle-east-archives",
-   "scoreParts": {
-    "base": 1,
-    "stature": 1,
-    "rarity": 0,
-    "intimacy": 1
-   },
-   "provisional": false,
-   "scoreNote": "Up close: seminar-size room (inferred)."
-  },
-  {
-   "access": "Register; members get priority",
-   "date": "2027-01-14",
-   "domains": [
-    "Geopolitics"
-   ],
-   "end": "19:00",
-   "format": "Panel on International Crisis Group’s annual list",
-   "kind": "event",
-   "org": "Chatham House",
-   "score": 2,
-   "start": "18:00",
-   "title": "Ten conflicts to watch in 2027",
-   "type": "Talk",
-   "url": "https://www.chathamhouse.org/events/upcoming",
-   "venue": "Chatham House, 10 St James’s Square, and online",
-   "id": "2027-01-14_chatham-house-ten-conflicts-2027",
-   "scoreParts": {
-    "base": 1,
-    "stature": 0,
-    "rarity": 1,
-    "intimacy": 0
-   },
-   "provisional": true,
-   "scoreNote": "Rarity: flagship annual event."
-  },
-  {
-   "access": "Free",
-   "date": "2027-01-18",
-   "domains": [
-    "Dev Econ & Econ History"
-   ],
-   "endDate": "2027-01-20",
-   "format": "Workshop, including how trade and investment ties link economies",
-   "kind": "event",
-   "org": "King’s College London",
-   "score": 2,
-   "start": "10:30",
-   "title": "Network Analysis: A Gentle Introduction (three-day workshop)",
-   "type": "Conference & workshop",
-   "url": "https://londontalks.uk/events/12827",
-   "id": "2027-01-18_kcl-network-analysis-workshop",
-   "scoreParts": {
-    "base": 1,
-    "stature": 0,
-    "rarity": 0,
-    "intimacy": 1
-   },
-   "provisional": false,
-   "scoreNote": "Up close: workshop."
-  },
-  {
-   "date": "2027-01-18",
-   "domains": [
-    "Asia-Pacific"
-   ],
-   "end": "13:15",
-   "format": "Lunchtime book launch",
-   "kind": "event",
-   "org": "LSE Saw Swee Hock Southeast Asia Centre",
-   "score": 3,
-   "speakers": "Edoardo Siani",
-   "start": "12:00",
-   "title": "Political Divinations: Making Citizens Sovereign in Buddhist Thailand",
-   "type": "Book launch",
-   "venue": "KSW.G.01, 20 Kingsway",
-   "id": "2027-01-18_lse-seac-political-divinations",
-   "scoreParts": {
-    "base": 1,
-    "stature": 1,
-    "rarity": 0,
-    "intimacy": 1
-   },
-   "provisional": false,
-   "scoreNote": "Up close: lunchtime book launch in a seminar room."
-  },
-  {
-   "access": "Free; membership not required",
-   "date": "2027-01-18",
-   "domains": [
-    "Philosophy"
-   ],
-   "end": "19:45",
-   "format": "Paper and discussion",
-   "kind": "event",
-   "notes": "One version of the programme page lists a different speaker for this date.",
-   "org": "Aristotelian Society",
-   "score": 3,
-   "speakers": "Poppy Mankowitz (Bristol)",
-   "start": "18:15",
-   "title": "Are Good People Perfectly Good?",
-   "type": "Talk",
-   "venue": "Senate House",
-   "id": "2027-01-18_aristotelian-mankowitz",
-   "scoreParts": {
-    "base": 1,
-    "stature": 1,
-    "rarity": 0,
-    "intimacy": 1
-   },
-   "provisional": false,
-   "scoreNote": "Up close: paper and discussion."
-  },
-  {
-   "date": "2027-01-18",
-   "domains": [
-    "Dev Econ & Econ History"
-   ],
-   "format": "High-level dialogue",
-   "kind": "event",
-   "org": "SOAS",
-   "score": 2,
-   "start": "18:30",
-   "title": "SOAS DLD High-Level Dialogue 2027: Green Industrialisation in Africa",
-   "type": "Talk",
-   "url": "https://interestingtalks.in/London/soas-dld-high-level-dialogue-2027-green-industrialisation-in-africa-2027-01-18",
-   "venue": "SOAS Gallery Lecture Theatre, 10 Thornhaugh Street",
-   "id": "2027-01-18_soas-dld-green-industrialisation-africa",
-   "scoreParts": {
-    "base": 1,
-    "stature": 0,
-    "rarity": 1,
-    "intimacy": 0
-   },
-   "provisional": true,
-   "scoreNote": "Rarity: annual high-level dialogue."
-  },
-  {
-   "access": "Free, ticketed",
-   "date": "2027-01-18",
-   "domains": [
-    "Dev Econ & Econ History",
-    "Philosophy"
-   ],
-   "end": "20:00",
-   "kind": "event",
-   "org": "LSE",
-   "score": 3,
-   "speakers": "Francisco Ferreira, Naila Kabeer, Ingrid Robeyns",
-   "start": "18:30",
-   "title": "Six challenges for the social sciences: inequality",
-   "type": "Talk",
-   "url": "https://londontalks.uk/events/12821",
-   "venue": "LSE campus (venue to ticketholders)",
-   "id": "2027-01-18_lse-six-challenges-inequality",
-   "scoreParts": {
-    "base": 1,
-    "stature": 2,
-    "rarity": 0,
-    "intimacy": 0
-   },
-   "provisional": false,
-   "scoreNote": ""
-  },
-  {
-   "access": "Paid tickets",
-   "date": "2027-01-18",
-   "domains": [
-    "Geopolitics",
-    "History & exhibitions"
-   ],
-   "format": "Talk",
-   "kind": "event",
-   "org": "Intelligence Squared",
-   "score": 4,
-   "speakers": "Peter Frankopan",
-   "start": "19:00",
-   "title": "A New History of Our Future",
-   "type": "Talk",
-   "url": "https://londontalks.uk/events/7331",
-   "venue": "Barbican Hall",
-   "id": "2027-01-18_isq-frankopan-new-history-future",
-   "scoreParts": {
-    "base": 1,
-    "stature": 3,
-    "rarity": 0,
-    "intimacy": 0
-   },
-   "provisional": false,
-   "scoreNote": ""
-  },
-  {
-   "access": "Online",
-   "date": "2027-01-20",
-   "domains": [
-    "Geopolitics",
-    "Asia-Pacific"
-   ],
-   "format": "Book talk",
-   "kind": "event",
-   "online": true,
-   "org": "Royal Society for Asian Affairs",
-   "score": 1,
-   "speakers": "Dr Edward Howell",
-   "start": "18:30",
-   "title": "A New Axis of Upheaval: North Korea, Russia, China, Iran",
-   "type": "Book launch",
-   "url": "https://rsaa.org.uk/?p=32447",
-   "id": "2027-01-20_rsaa-howell-axis-of-upheaval-online",
-   "scoreParts": {
-    "base": 0,
-    "stature": 1,
-    "rarity": 0,
-    "intimacy": 0
-   },
-   "provisional": false,
-   "scoreNote": "Online only, so no in-person point."
-  },
-  {
-   "access": "Free, ticketed",
-   "date": "2027-01-20",
-   "domains": [
-    "Geopolitics"
-   ],
-   "end": "20:00",
-   "format": "Public event, in person and online",
-   "kind": "event",
-   "org": "LSE Department of International Relations (centenary)",
-   "score": 4,
-   "speakers": "Prof Michael Cox, Prof Kimberly Hutchings, Dr Peter Wilson",
-   "start": "18:30",
-   "title": "International relations in a changing world: past, present and future",
-   "type": "Talk",
-   "url": "https://londontalks.uk/events/12900",
-   "venue": "LSE campus (venue to ticketholders)",
-   "id": "2027-01-20_lse-ir-centenary-opener",
-   "scoreParts": {
-    "base": 1,
-    "stature": 2,
-    "rarity": 1,
-    "intimacy": 0
-   },
-   "provisional": false,
-   "scoreNote": "Rarity: department centenary opener."
-  },
-  {
-   "access": "Free, ticketed",
-   "date": "2027-01-20",
-   "domains": [
-    "Geopolitics",
-    "Dev Econ & Econ History"
-   ],
-   "kind": "event",
-   "org": "LSE",
-   "score": 2,
-   "speakers": "Jenny Bates",
-   "start": "18:30",
-   "title": "Navigating the changing global economic order: a refreshed UK strategy",
-   "type": "Talk",
-   "url": "https://londontalks.uk/events/12981",
-   "venue": "LSE campus (venue to ticketholders)",
-   "id": "2027-01-20_lse-bates-uk-strategy-global-economic-order",
-   "scoreParts": {
-    "base": 1,
-    "stature": 1,
-    "rarity": 0,
-    "intimacy": 0
-   },
-   "provisional": false,
-   "scoreNote": ""
-  },
-  {
-   "access": "Register; members get priority",
-   "date": "2027-01-21",
-   "domains": [
-    "Geopolitics"
-   ],
-   "end": "19:00",
-   "format": "Panel",
-   "kind": "event",
-   "notes": "Chatham House listed 21 Jan 18:00; Smart Thinking now lists 14 Jan 15:00. Confirm the date.",
-   "org": "Chatham House",
-   "score": 1,
-   "start": "18:00",
-   "title": "Europe Elects: What does 2027 have in store for Europe?",
-   "type": "Talk",
-   "url": "https://smartthinking.org.uk/event/europe-elects-what-does-2027-have-in-store-for-europe/",
-   "venue": "Chatham House, 10 St James’s Square, and online",
-   "id": "2027-01-21_chatham-house-europe-elects-2027",
-   "scoreParts": {
-    "base": 1,
-    "stature": 0,
-    "rarity": 0,
-    "intimacy": 0
-   },
-   "provisional": true,
-   "scoreNote": ""
-  },
-  {
-   "access": "Paid tickets",
-   "date": "2027-01-21",
-   "domains": [
-    "Geopolitics"
-   ],
-   "format": "Talk",
-   "kind": "event",
-   "org": "Intelligence Squared",
-   "score": 4,
-   "speakers": "Tim Marshall",
-   "start": "19:00",
-   "title": "How Geography Explains Our World",
-   "type": "Talk",
-   "url": "https://londontalks.uk/events/7311",
-   "venue": "Barbican Hall",
-   "id": "2027-01-21_isq-tim-marshall-geography",
-   "scoreParts": {
-    "base": 1,
-    "stature": 3,
-    "rarity": 0,
-    "intimacy": 0
-   },
-   "provisional": false,
-   "scoreNote": "No rarity point: part of a UK tour."
-  },
-  {
-   "access": "Free",
-   "date": "2027-01-21",
-   "domains": [
-    "Philosophy"
-   ],
-   "kind": "event",
-   "notes": "Time not listed.",
-   "org": "Royal Institute of Philosophy (London Lectures: Children in Philosophy)",
-   "score": 3,
-   "speakers": "Adam Swift",
-   "title": "Family Values in the Real World",
-   "type": "Talk",
-   "url": "https://londontalks.uk/events/9758",
-   "venue": "Room 349, Senate House",
-   "id": "2027-01-21_rip-swift-family-values",
-   "scoreParts": {
-    "base": 1,
-    "stature": 1,
-    "rarity": 0,
-    "intimacy": 1
-   },
-   "provisional": false,
-   "scoreNote": "Up close: seminar room."
-  },
-  {
-   "date": "2027-01-22",
-   "domains": [
-    "Dev Econ & Econ History"
-   ],
-   "format": "Workshop",
-   "kind": "event",
-   "notes": "Time and access not listed.",
-   "org": "LSE Economic History",
-   "score": 2,
-   "title": "Ninth Annual Historical Economic Demography Workshop",
-   "type": "Conference & workshop",
-   "venue": "LSE",
-   "id": "2027-01-22_lse-historical-economic-demography-workshop",
-   "scoreParts": {
-    "base": 1,
-    "stature": 0,
-    "rarity": 0,
-    "intimacy": 1
-   },
-   "provisional": true,
-   "scoreNote": "Up close: workshop."
-  },
-  {
-   "date": "2027-01-25",
-   "domains": [
-    "Asia-Pacific"
-   ],
-   "end": "18:15",
-   "format": "Book launch (Islamic Indonesia)",
-   "kind": "event",
-   "org": "LSE Saw Swee Hock Southeast Asia Centre",
-   "score": 3,
-   "speakers": "Dr Verena Meyer",
-   "start": "17:00",
-   "title": "Theologies of Remembering",
-   "type": "Book launch",
-   "venue": "MAR.2.06, Marshall Building, LSE",
-   "id": "2027-01-25_lse-seac-theologies-of-remembering",
-   "scoreParts": {
-    "base": 1,
-    "stature": 1,
-    "rarity": 0,
-    "intimacy": 1
-   },
-   "provisional": false,
-   "scoreNote": "Up close: seminar room."
-  },
-  {
-   "date": "2027-01-25",
-   "domains": [
-    "Asia-Pacific",
-    "Dev Econ & Econ History"
-   ],
-   "format": "Book talk",
-   "kind": "event",
-   "notes": "Time not confirmed.",
-   "org": "SOAS China Institute",
-   "score": 3,
-   "speakers": "George Magnus",
-   "title": "Peak China? The battle for global economic supremacy",
-   "type": "Book launch",
-   "venue": "SOAS",
-   "id": "2027-01-25_soas-magnus-peak-china",
-   "scoreParts": {
-    "base": 1,
-    "stature": 2,
-    "rarity": 0,
-    "intimacy": 0
-   },
-   "provisional": false,
-   "scoreNote": ""
-  },
-  {
-   "date": "2027-01-26",
-   "domains": [
-    "Dev Econ & Econ History"
-   ],
-   "end": "20:00",
-   "format": "Public event",
-   "kind": "event",
-   "notes": "Venue not confirmed.",
-   "org": "LSE International Development",
-   "score": 1,
-   "start": "18:30",
-   "title": "Coming full circle? Sir Arthur Lewis and the future of development theory",
-   "type": "Talk",
-   "id": "2027-01-26_lse-arthur-lewis-development-theory",
-   "scoreParts": {
-    "base": 1,
-    "stature": 0,
-    "rarity": 0,
-    "intimacy": 0
-   },
-   "provisional": true,
-   "scoreNote": ""
-  },
-  {
-   "access": "In-person public event",
-   "date": "2027-01-26",
-   "domains": [
-    "Geopolitics"
-   ],
-   "end": "20:00",
-   "format": "Book launch with drinks reception and signing",
-   "kind": "event",
-   "org": "LSE",
-   "score": 5,
-   "speakers": "Mary Kaldor, Anne-Marie Slaughter",
-   "start": "18:30",
-   "title": "Experimental Junctures (book launch)",
-   "type": "Book launch",
-   "venue": "PAN.G.01, Pankhurst House, LSE",
-   "id": "2027-01-26_lse-kaldor-experimental-junctures",
-   "scoreParts": {
-    "base": 1,
-    "stature": 3,
-    "rarity": 1,
-    "intimacy": 0
-   },
-   "provisional": false,
-   "scoreNote": "Rarity: Slaughter is US-based and rarely speaks in London."
-  },
-  {
-   "date": "2027-01-28",
-   "domains": [
-    "Geopolitics"
-   ],
-   "end": "20:00",
-   "format": "Public event, in person and online",
-   "kind": "event",
-   "notes": "Speaker not confirmed.",
-   "org": "LSE Phelan US Centre",
-   "score": 1,
-   "start": "18:30",
-   "title": "Preparing for an uncertain world: what America needs to do",
-   "type": "Talk",
-   "venue": "LSE",
-   "id": "2027-01-28_lse-phelan-uncertain-world",
-   "scoreParts": {
-    "base": 1,
-    "stature": 0,
-    "rarity": 0,
-    "intimacy": 0
-   },
-   "provisional": true,
-   "scoreNote": ""
-  },
-  {
-   "date": "2027-01-28",
-   "domains": [
-    "Dev Econ & Econ History",
-    "Geopolitics"
-   ],
-   "end": "20:00",
-   "format": "Public event",
-   "kind": "event",
-   "org": "LSE Economic History",
-   "score": 3,
-   "speakers": "Alan Beattie, Miriam Manchin, Kevin O’Rourke",
-   "start": "18:30",
-   "title": "The international trade order and its discontents",
-   "type": "Talk",
-   "venue": "LSE",
-   "id": "2027-01-28_lse-trade-order-discontents",
-   "scoreParts": {
-    "base": 1,
-    "stature": 2,
-    "rarity": 0,
-    "intimacy": 0
-   },
-   "provisional": false,
-   "scoreNote": "Stature: Kevin O’Rourke."
-  },
-  {
-   "access": "Free",
-   "date": "2027-01-28",
-   "domains": [
-    "Philosophy"
-   ],
-   "kind": "event",
-   "notes": "Time not listed.",
-   "org": "Royal Institute of Philosophy (London Lectures: Children in Philosophy)",
-   "score": 3,
-   "speakers": "Anca Gheaus",
-   "title": "Socialist childhood?",
-   "type": "Talk",
-   "url": "https://londontalks.uk/events/9759",
-   "venue": "Room 349, Senate House",
-   "id": "2027-01-28_rip-gheaus-socialist-childhood",
-   "scoreParts": {
-    "base": 1,
-    "stature": 1,
-    "rarity": 0,
-    "intimacy": 1
-   },
-   "provisional": false,
-   "scoreNote": "Up close: seminar room."
-  },
-  {
-   "access": "Paid tickets",
-   "date": "2027-02-02",
-   "domains": [
-    "History & exhibitions"
-   ],
-   "format": "Talk",
-   "kind": "event",
-   "org": "Intelligence Squared",
-   "score": 2,
-   "speakers": "James McAuley",
-   "start": "19:00",
-   "title": "The Making of Holocaust Memory",
-   "type": "Talk",
-   "url": "https://londontalks.uk/events/7806",
-   "venue": "Swedenborg House",
-   "id": "2027-02-02_isq-mcauley-holocaust-memory",
-   "scoreParts": {
-    "base": 1,
-    "stature": 1,
-    "rarity": 0,
-    "intimacy": 0
-   },
-   "provisional": false,
-   "scoreNote": ""
-  },
-  {
-   "access": "Free",
-   "date": "2027-02-04",
-   "domains": [
-    "Philosophy"
-   ],
-   "kind": "event",
-   "notes": "Time not listed.",
-   "org": "Royal Institute of Philosophy (London Lectures: Children in Philosophy)",
-   "score": 3,
-   "speakers": "Prof Christopher Bennett",
-   "title": "Can children be blamed?",
-   "type": "Talk",
-   "url": "https://londontalks.uk/events/11156",
-   "venue": "Room 349, Senate House",
-   "id": "2027-02-04_rip-bennett-can-children-be-blamed",
-   "scoreParts": {
-    "base": 1,
-    "stature": 1,
-    "rarity": 0,
-    "intimacy": 1
-   },
-   "provisional": false,
-   "scoreNote": "Up close: seminar room."
-  },
-  {
-   "access": "Free",
-   "date": "2027-02-11",
-   "domains": [
-    "Philosophy"
-   ],
-   "kind": "event",
-   "notes": "Time not listed.",
-   "org": "Royal Institute of Philosophy (London Lectures: Children in Philosophy)",
-   "score": 3,
-   "speakers": "Anastasia Berg",
-   "title": "Coming to an End: Why Care About the Survival of Humanity?",
-   "type": "Talk",
-   "url": "https://londontalks.uk/events/11157",
-   "venue": "Room 349, Senate House",
-   "id": "2027-02-11_rip-berg-survival-of-humanity",
-   "scoreParts": {
-    "base": 1,
-    "stature": 1,
-    "rarity": 0,
-    "intimacy": 1
-   },
-   "provisional": false,
-   "scoreNote": "Up close: seminar room."
-  },
-  {
-   "access": "Paid tickets; likely to sell fast",
-   "date": "2027-02-17",
-   "domains": [
-    "Philosophy",
-    "Tech & AI policy"
-   ],
-   "format": "Conversation on AI and humanity’s future",
-   "kind": "event",
-   "org": "Intelligence Squared",
-   "score": 5,
-   "speakers": "Geoffrey Hinton, Yuval Noah Harari",
-   "start": "19:00",
-   "title": "Geoffrey Hinton & Yuval Noah Harari: AI and Humanity’s Future",
-   "type": "Talk",
-   "url": "https://londontalks.uk/events/11765",
-   "venue": "Barbican Hall",
-   "id": "2027-02-17_hinton-harari-barbican",
-   "scoreParts": {
-    "base": 1,
-    "stature": 3,
-    "rarity": 1,
-    "intimacy": 0
-   },
-   "provisional": false,
-   "scoreNote": "Rarity: rare joint appearance."
-  },
-  {
-   "access": "Free",
-   "date": "2027-02-18",
-   "domains": [
-    "Philosophy"
-   ],
-   "kind": "event",
-   "notes": "Time not listed.",
-   "org": "Royal Institute of Philosophy (London Lectures: Children in Philosophy)",
-   "score": 3,
-   "speakers": "Dr Phillip Cook",
-   "title": "Is There Any Difference Between Justice in Schooling and Justice in Education?",
-   "type": "Talk",
-   "url": "https://londontalks.uk/events/11359",
-   "venue": "Room 349, Senate House",
-   "id": "2027-02-18_rip-cook-justice-schooling",
-   "scoreParts": {
-    "base": 1,
-    "stature": 1,
-    "rarity": 0,
-    "intimacy": 1
-   },
-   "provisional": false,
-   "scoreNote": "Up close: seminar room."
-  },
-  {
-   "access": "Ticketed; check price",
-   "date": "2027-02-24",
-   "domains": [
-    "Geopolitics",
-    "Dev Econ & Econ History",
-    "Asia-Pacific",
-    "Climate & environment"
-   ],
-   "format": "Talk",
-   "kind": "event",
-   "org": "Intelligence Squared",
-   "score": 4,
-   "speakers": "Adam Tooze",
-   "start": "19:30",
-   "title": "Has the West Lost the Green-Energy Race to China?",
-   "type": "Talk",
-   "url": "https://londontalks.uk/events/12975",
-   "venue": "Conway Hall",
-   "id": "2027-02-24_isq-tooze-green-energy-china",
-   "scoreParts": {
-    "base": 1,
-    "stature": 3,
-    "rarity": 0,
-    "intimacy": 0
-   },
-   "provisional": false,
-   "scoreNote": ""
-  },
-  {
-   "date": "2027-03-02",
-   "domains": [
-    "Geopolitics"
-   ],
-   "format": "Conference on offensive cyber effects operations",
-   "kind": "event",
-   "notes": "Time and access not listed.",
-   "org": "RUSI",
-   "score": 1,
-   "title": "UK Cyber Effects Network Conference 2027",
-   "type": "Conference & workshop",
-   "url": "https://londontalks.uk/events/8677",
-   "venue": "London",
-   "id": "2027-03-02_rusi-uk-cyber-effects-conference",
-   "scoreParts": {
-    "base": 1,
-    "stature": 0,
-    "rarity": 0,
-    "intimacy": 0
-   },
-   "provisional": true,
-   "scoreNote": ""
-  },
-  {
-   "access": "Free",
-   "date": "2027-03-04",
-   "domains": [
-    "Philosophy"
-   ],
-   "kind": "event",
-   "notes": "Time not listed.",
-   "org": "Royal Institute of Philosophy (London Lectures: Children in Philosophy)",
-   "score": 3,
-   "speakers": "Prof Serena Olsaretti",
-   "title": "The Ethics of Pronatalism",
-   "type": "Talk",
-   "url": "https://londontalks.uk/events/12202",
-   "venue": "Room 349, Senate House",
-   "id": "2027-03-04_rip-olsaretti-pronatalism",
-   "scoreParts": {
-    "base": 1,
-    "stature": 1,
-    "rarity": 0,
-    "intimacy": 1
-   },
-   "provisional": false,
-   "scoreNote": "Up close: seminar room."
-  },
-  {
-   "access": "Free",
-   "date": "2027-03-11",
-   "domains": [
-    "Philosophy"
-   ],
-   "kind": "event",
-   "notes": "Time not listed.",
-   "org": "Royal Institute of Philosophy (London Lectures: Children in Philosophy)",
-   "score": 3,
-   "speakers": "Prof Katrien Schaubroeck",
-   "title": "Can being loved as a child make you a better person?",
-   "type": "Talk",
-   "url": "https://londontalks.uk/events/12678",
-   "venue": "Room 349, Senate House",
-   "id": "2027-03-11_rip-schaubroeck-loved-as-child",
-   "scoreParts": {
-    "base": 1,
-    "stature": 1,
-    "rarity": 0,
-    "intimacy": 1
-   },
-   "provisional": false,
-   "scoreNote": "Up close: seminar room."
-  },
-  {
-   "date": "2027-04-29",
-   "domains": [
-    "Philosophy"
-   ],
-   "format": "Annual London Lecture",
-   "kind": "event",
-   "notes": "Venue and time TBC.",
-   "org": "Royal Institute of Philosophy",
-   "score": 4,
-   "speakers": "Prof Tim Crane",
-   "title": "How is the human mind embodied?",
-   "type": "Talk",
-   "url": "https://londontalks.uk/events/12980",
-   "id": "2027-04-29_rip-crane-annual-london-lecture",
-   "scoreParts": {
-    "base": 1,
-    "stature": 2,
-    "rarity": 1,
-    "intimacy": 0
-   },
-   "provisional": false,
-   "scoreNote": "Rarity: Annual London Lecture."
-  }
- ]
+  "updated": "2026-12-15",
+  "events": [
+    {
+      "id": "exh_british-library-american-revolution-250",
+      "kind": "exhibition",
+      "online": false,
+      "provisional": false,
+      "scoreNote": "",
+      "title": "American Revolution: 250 Years from the Declaration of Independence",
+      "org": "British Library",
+      "date": "2026-06-29",
+      "endDate": "2027-01-17",
+      "type": "Exhibition",
+      "domains": [
+        "History & exhibitions"
+      ],
+      "venue": "British Library, 96 Euston Road",
+      "access": "Free display",
+      "url": "https://thewrittencorner.substack.com/p/free-museums-and-exhibitions-in-london",
+      "scoreParts": {
+        "base": 1,
+        "significance": 1,
+        "rarity": 0
+      },
+      "score": 2
+    },
+    {
+      "id": "exh_british-museum-bayeux-tapestry",
+      "access": "Timed tickets £27 off-peak, £33 peak; under-16s free. 2026 sold out; Jan–Mar 2027 on sale.",
+      "date": "2026-09-10",
+      "domains": [
+        "History & exhibitions"
+      ],
+      "endDate": "2027-07-11",
+      "format": "Exhibition",
+      "kind": "exhibition",
+      "notes": "Prices and availability from a press roundup; check the British Museum site.",
+      "org": "British Museum",
+      "provisional": false,
+      "score": 6,
+      "scoreNote": "Rarity: historic loan from France.",
+      "scoreParts": {
+        "base": 1,
+        "rarity": 2,
+        "significance": 3
+      },
+      "title": "The Bayeux Tapestry (historic loan from France)",
+      "type": "Exhibition",
+      "url": "https://britishmuseum.org/exhibitions-events",
+      "venue": "Sainsbury Exhibition Gallery, British Museum"
+    },
+    {
+      "id": "exh_british-museum-korea",
+      "access": "Paid; early bird from £14; 2-for-1 for students on Fridays",
+      "date": "2026-10-01",
+      "domains": [
+        "Asia-Pacific",
+        "History & exhibitions"
+      ],
+      "endDate": "2027-01-31",
+      "format": "Exhibition: 2,000 years of Korean art, 23 National Treasures and Treasures",
+      "kind": "exhibition",
+      "org": "British Museum",
+      "provisional": false,
+      "score": 5,
+      "scoreNote": "Rarity: first major Korea exhibition at the British Museum in over 40 years.",
+      "scoreParts": {
+        "base": 1,
+        "rarity": 2,
+        "significance": 2
+      },
+      "title": "Korea",
+      "type": "Exhibition",
+      "url": "https://www.britishmuseum.org/exhibitions/korea",
+      "venue": "Room 35, Joseph Hotung Great Court Gallery, British Museum"
+    },
+    {
+      "id": "exh_lse-library-stolen-theft-in-the-archives",
+      "kind": "exhibition",
+      "online": false,
+      "provisional": false,
+      "scoreNote": "",
+      "title": "Stolen! Theft in the archives",
+      "org": "LSE Library",
+      "date": "2026-10-12",
+      "endDate": "2027-03-18",
+      "type": "Exhibition",
+      "domains": [
+        "History & exhibitions"
+      ],
+      "venue": "LSE Library Gallery",
+      "access": "Free",
+      "url": "https://www.lse.ac.uk/library/whats-on/events/stolen-theft-in-the-archives",
+      "scoreParts": {
+        "base": 1,
+        "significance": 1,
+        "rarity": 0
+      },
+      "score": 2
+    },
+    {
+      "id": "exh_dulwich-hokusai-mount-fuji",
+      "kind": "exhibition",
+      "online": false,
+      "provisional": false,
+      "scoreNote": "Major temporary show; closes 17 Jan.",
+      "title": "Hokusai: Thirty-Six Views of Mount Fuji from the Iuchi Collection",
+      "org": "Dulwich Picture Gallery",
+      "date": "2026-10-20",
+      "endDate": "2027-01-17",
+      "type": "Exhibition",
+      "domains": [
+        "Asia-Pacific",
+        "History & exhibitions"
+      ],
+      "venue": "Dulwich Picture Gallery, Gallery Road",
+      "access": "Paid (price not checked)",
+      "url": "https://www.londondaily.news/london-autumn-winter-2026-exhibitions-dates/",
+      "scoreParts": {
+        "base": 1,
+        "significance": 2,
+        "rarity": 1
+      },
+      "score": 4
+    },
+    {
+      "id": "exh_va-constantinople-to-istanbul",
+      "kind": "exhibition",
+      "online": false,
+      "provisional": false,
+      "scoreNote": "Rarity: first UK exhibition on the city’s full history.",
+      "title": "Constantinople to Istanbul: One City, Two Empires",
+      "org": "V&A",
+      "date": "2026-11-07",
+      "endDate": "2027-05-09",
+      "type": "Exhibition",
+      "domains": [
+        "History & exhibitions"
+      ],
+      "venue": "V&A South Kensington",
+      "format": "1,600 years of the city (AD 330–1922); 200+ objects, many new to the UK",
+      "access": "£25 weekdays, £27 weekends; open to 22:00 on Fridays",
+      "url": "https://londontopia.net/culture/museums/londons-must-see-winter-exhibitions-2026-27-van-eyck-peggy-guggenheim-agatha-christie-and-more/",
+      "notes": "Price from a press roundup; check for student rates.",
+      "scoreParts": {
+        "base": 1,
+        "significance": 2,
+        "rarity": 2
+      },
+      "score": 5
+    },
+    {
+      "id": "exh_national-gallery-van-eyck-portraits",
+      "kind": "exhibition",
+      "online": false,
+      "provisional": false,
+      "scoreNote": "Rarity: first time all ten portraits are shown together.",
+      "title": "Van Eyck: The Portraits",
+      "org": "National Gallery",
+      "date": "2026-11-21",
+      "endDate": "2027-04-11",
+      "type": "Exhibition",
+      "domains": [
+        "History & exhibitions"
+      ],
+      "venue": "National Gallery, Trafalgar Square",
+      "format": "All ten surviving Van Eyck portraits together for the first time",
+      "access": "£18 incl. audio guide; under-18s free; timed entry, book ahead",
+      "url": "https://londontopia.net/culture/museums/londons-must-see-winter-exhibitions-2026-27-van-eyck-peggy-guggenheim-agatha-christie-and-more/",
+      "notes": "Price from a press roundup; confirm on the National Gallery site.",
+      "scoreParts": {
+        "base": 1,
+        "significance": 3,
+        "rarity": 2
+      },
+      "score": 6
+    },
+    {
+      "id": "exh_london-museum-smithfield",
+      "kind": "exhibition",
+      "online": false,
+      "provisional": false,
+      "scoreNote": "Permanent galleries, so no rarity points; newly opened.",
+      "title": "London Museum, Smithfield (new museum)",
+      "org": "London Museum",
+      "date": "2026-11-28",
+      "type": "Exhibition",
+      "domains": [
+        "History & exhibitions"
+      ],
+      "venue": "London Museum, West Smithfield",
+      "format": "London’s story from prehistory to today, in the former Smithfield and Poultry markets",
+      "access": "Permanent galleries free",
+      "url": "https://londontopia.net/culture/museums/londons-must-see-winter-exhibitions-2026-27-van-eyck-peggy-guggenheim-agatha-christie-and-more/",
+      "notes": "Expect queues in the opening weeks.",
+      "scoreParts": {
+        "base": 1,
+        "significance": 3,
+        "rarity": 0
+      },
+      "score": 4
+    },
+    {
+      "id": "2026-12-11_lse-emerging-technologies-day2",
+      "access": "Open to the public unless stated; tell the event contact",
+      "date": "2026-12-11",
+      "domains": [
+        "Dev Econ & Econ History"
+      ],
+      "format": "Research conference",
+      "kind": "event",
+      "notes": "Venue and finish time differ between STICERD listings (14:00 or 17:00).",
+      "org": "LSE Hayek Programme / STICERD",
+      "provisional": false,
+      "score": 3,
+      "scoreNote": "",
+      "scoreParts": {
+        "base": 1,
+        "intimacy": 0,
+        "rarity": 0,
+        "stature": 2
+      },
+      "speakers": "Xavier Jaravel, Laura Veldkamp, Chad Jones (keynote), Chen Lian, Alex Imas and others",
+      "start": "09:30",
+      "title": "Emerging Technologies conference (day 2)",
+      "type": "Conference & workshop",
+      "url": "https://sticerd.lse.ac.uk/_new/events/event/?index=10828",
+      "venue": "LSE (Hong Kong Theatre or Old Theatre; listings disagree)"
+    },
+    {
+      "id": "2026-12-11_soas-water-food-wana",
+      "access": "Free, registration required; seats first-come",
+      "date": "2026-12-11",
+      "domains": [
+        "Geopolitics",
+        "Dev Econ & Econ History"
+      ],
+      "end": "19:30",
+      "format": "Public panel with Q&A",
+      "kind": "event",
+      "org": "SOAS (Tony Allan Society and SOAS Middle East Institute)",
+      "provisional": true,
+      "score": 1,
+      "scoreNote": "",
+      "scoreParts": {
+        "base": 1,
+        "intimacy": 0,
+        "rarity": 0,
+        "stature": 0
+      },
+      "speakers": "Panel from water law, political economy, international politics and development studies",
+      "start": "17:30",
+      "title": "How have water and food been instrumentalised in the WANA region?",
+      "type": "Talk",
+      "url": "https://interestingtalks.in/London/have-water-and-food-been-instrumentalised-in-the-middle-east-2026-12-11",
+      "venue": "Khalili Lecture Theatre, SOAS Main Building"
+    },
+    {
+      "id": "2026-12-14_kcl-china-nuclear-strategy",
+      "access": "Free",
+      "date": "2026-12-14",
+      "domains": [
+        "Geopolitics",
+        "Asia-Pacific"
+      ],
+      "format": "Talk on China’s nuclear capabilities, posture and diplomacy",
+      "kind": "event",
+      "notes": "Venue and speakers not shown on the listing.",
+      "org": "King’s College London",
+      "provisional": true,
+      "score": 1,
+      "scoreNote": "",
+      "scoreParts": {
+        "base": 1,
+        "intimacy": 0,
+        "rarity": 0,
+        "stature": 0
+      },
+      "start": "10:00",
+      "title": "China’s Evolving Nuclear Strategy and Its Security Implications",
+      "type": "Talk",
+      "url": "https://londontalks.uk/events/12987"
+    },
+    {
+      "id": "2026-12-14_kcl-season-of-summits-cha",
+      "access": "Free; register via Eventbrite",
+      "date": "2026-12-14",
+      "domains": [
+        "Geopolitics",
+        "Asia-Pacific"
+      ],
+      "end": "15:00",
+      "format": "Guest lecture",
+      "kind": "event",
+      "org": "King’s College London, Department of European & International Studies",
+      "provisional": false,
+      "score": 5,
+      "scoreNote": "Rarity: US-based, rarely speaks in London. Up close: seminar room (inferred).",
+      "scoreParts": {
+        "base": 1,
+        "intimacy": 1,
+        "rarity": 1,
+        "stature": 2
+      },
+      "speakers": "Prof Victor Cha (Georgetown; CSIS Korea Chair; US NSC 2004–07)",
+      "start": "14:00",
+      "title": "The Season of Summits: US-China-Russia-North Korea",
+      "type": "Talk",
+      "url": "https://www.kcl.ac.uk/events/the-season-of-summits-us-china-russia-north-korea",
+      "venue": "Room 1.01, Bush House South East Wing, Strand Campus"
+    },
+    {
+      "id": "2026-12-14_canning-house-latam-outlook-2027",
+      "access": "Register interest",
+      "date": "2026-12-14",
+      "domains": [
+        "Geopolitics",
+        "Dev Econ & Econ History"
+      ],
+      "end": "19:30",
+      "format": "Half-day briefing",
+      "kind": "event",
+      "org": "Canning House",
+      "provisional": false,
+      "score": 3,
+      "scoreNote": "Rarity: annual outlook launch.",
+      "scoreParts": {
+        "base": 1,
+        "intimacy": 0,
+        "rarity": 1,
+        "stature": 1
+      },
+      "speakers": "Includes Michael Stott (FT) and Irene Mia (IISS) on the security outlook",
+      "start": "15:30",
+      "title": "LatAm Outlook 2027 launch",
+      "type": "Conference & workshop",
+      "url": "https://www.canninghouse.org/events/latam-outlook-2027-launch",
+      "venue": "Bloomberg, 3 Queen Victoria Street"
+    },
+    {
+      "id": "2026-12-15_think-labour-readiness-resilience",
+      "access": "Book via listing",
+      "date": "2026-12-15",
+      "domains": [
+        "Geopolitics"
+      ],
+      "end": "11:30",
+      "format": "Panel",
+      "kind": "event",
+      "org": "Think Labour",
+      "provisional": true,
+      "score": 1,
+      "scoreNote": "",
+      "scoreParts": {
+        "base": 1,
+        "intimacy": 0,
+        "rarity": 0,
+        "stature": 0
+      },
+      "start": "10:00",
+      "title": "Readiness and resilience: What will it take to be ready for war within 1,000 days?",
+      "type": "Talk",
+      "url": "https://smartthinking.org.uk/event/readiness-and-resilience-what-will-it-take-to-be-ready-for-war-within-1000-days/",
+      "venue": "Central London (exact venue on booking)"
+    },
+    {
+      "id": "2026-12-15_bright-blue-sunstein-animals",
+      "access": "Online",
+      "date": "2026-12-15",
+      "domains": [
+        "Philosophy"
+      ],
+      "end": "17:00",
+      "format": "Lecture",
+      "kind": "event",
+      "online": true,
+      "org": "Bright Blue (Ludgate Lecture)",
+      "provisional": false,
+      "score": 3,
+      "scoreNote": "Online only, so no in-person point.",
+      "scoreParts": {
+        "base": 0,
+        "intimacy": 0,
+        "rarity": 0,
+        "stature": 3
+      },
+      "speakers": "Prof Cass Sunstein on ‘Animals Matter’",
+      "start": "16:00",
+      "title": "The advance of liberty: A bill of rights for animals?",
+      "type": "Talk",
+      "url": "https://smartthinking.org.uk/event/the-advance-of-liberty-a-bill-of-rights-for-animals/"
+    },
+    {
+      "id": "2026-12-15_birkbeck-many-lives-sovereignty",
+      "access": "Free; book on the Birkbeck page",
+      "date": "2026-12-15",
+      "domains": [
+        "Geopolitics",
+        "Philosophy"
+      ],
+      "format": "Colloquium and launch of the Research Handbook on the Law and Politics of Sovereignty",
+      "kind": "event",
+      "org": "Birkbeck",
+      "provisional": false,
+      "score": 3,
+      "scoreNote": "Up close: colloquium format (inferred).",
+      "scoreParts": {
+        "base": 1,
+        "intimacy": 1,
+        "rarity": 0,
+        "stature": 1
+      },
+      "start": "18:00",
+      "title": "The Many Lives of Sovereignty",
+      "type": "Book launch",
+      "url": "https://londontalks.uk/events/13073",
+      "venue": "Birkbeck Main Building, Malet Street"
+    },
+    {
+      "id": "2026-12-15_ras-kooria-indians-in-the-ocean",
+      "access": "Usually open to all, no booking; limited Zoom places",
+      "date": "2026-12-15",
+      "domains": [
+        "Dev Econ & Econ History",
+        "History & exhibitions"
+      ],
+      "end": "20:30",
+      "format": "Lecture with reception",
+      "kind": "event",
+      "org": "Royal Asiatic Society (Maritime Asia series)",
+      "provisional": false,
+      "score": 3,
+      "scoreNote": "Up close: small lecture room with reception.",
+      "scoreParts": {
+        "base": 1,
+        "intimacy": 1,
+        "rarity": 0,
+        "stature": 1
+      },
+      "speakers": "Dr Mahmood Kooria (Edinburgh)",
+      "start": "18:30",
+      "title": "Indians in the Ocean: Promises of Slaves and Pirates, 1000–1500 CE",
+      "type": "Talk",
+      "venue": "RAS Lecture Theatre, 14 Stephenson Way",
+      "url": "https://royalasiaticsociety.org/lectures-events/"
+    },
+    {
+      "id": "2026-12-15_iiss-armed-conflict-survey-2026",
+      "date": "2026-12-15",
+      "domains": [
+        "Geopolitics"
+      ],
+      "format": "Report launch (survey covers conflicts July 2025 – June 2026)",
+      "kind": "event",
+      "notes": "Time, venue and access not published yet; IISS is based at Arundel House.",
+      "org": "IISS",
+      "provisional": true,
+      "score": 2,
+      "scoreNote": "Rarity: annual flagship report launch.",
+      "scoreParts": {
+        "base": 1,
+        "intimacy": 0,
+        "rarity": 1,
+        "stature": 0
+      },
+      "title": "The Armed Conflict Survey 2026 launch",
+      "type": "Talk",
+      "url": "https://www.iiss.org/events/"
+    },
+    {
+      "id": "2026-12-17_ifs-dev-wip-sharma",
+      "access": "Open to the public; tell the event contact",
+      "date": "2026-12-17",
+      "domains": [
+        "Dev Econ & Econ History"
+      ],
+      "end": "15:00",
+      "format": "Working-paper seminar",
+      "kind": "event",
+      "notes": "Title TBC.",
+      "org": "IFS / STICERD / UCL",
+      "provisional": false,
+      "score": 2,
+      "scoreNote": "Up close: working-paper seminar.",
+      "scoreParts": {
+        "base": 1,
+        "intimacy": 1,
+        "rarity": 0,
+        "stature": 0
+      },
+      "speakers": "Karmini Sharma (Imperial)",
+      "start": "14:00",
+      "title": "Development Work-in-Progress Seminar",
+      "type": "Talk",
+      "venue": "IFS, 7 Ridgmount Street"
+    },
+    {
+      "id": "2026-12-17_kcl-arts-humanities-ai",
+      "access": "Free; in person only; register on Tickettailor",
+      "date": "2026-12-17",
+      "domains": [
+        "Philosophy"
+      ],
+      "end": "18:30",
+      "format": "Panel with Q&A",
+      "kind": "event",
+      "org": "King’s College London, Arts & Humanities",
+      "provisional": false,
+      "score": 4,
+      "scoreNote": "Up close: 4th-floor seminar room with reception.",
+      "scoreParts": {
+        "base": 1,
+        "intimacy": 1,
+        "rarity": 0,
+        "stature": 2
+      },
+      "speakers": "Wendy Hui Kyong Chun, Nick Couldry, Michael Dieter, Anna Watkins Fisher, Joanna Zylinska; chair Mercedes Bunz",
+      "start": "17:00",
+      "title": "Arts, Humanities, Knowledge and AI: Between Recalibration and Resistance",
+      "type": "Talk",
+      "url": "https://www.tickettailor.com/events/digitalhumanitieskcl/2539889",
+      "venue": "Room KIN427, King’s Building (4th floor), Strand Campus"
+    },
+    {
+      "id": "2026-12-17_birkbeck-gaza-tribunal",
+      "date": "2026-12-17",
+      "domains": [
+        "Geopolitics"
+      ],
+      "end": "20:30",
+      "format": "Talk on the 2025 people’s tribunal into Britain’s role",
+      "kind": "event",
+      "notes": "Venue TBC.",
+      "org": "Birkbeck",
+      "provisional": false,
+      "score": 2,
+      "scoreNote": "",
+      "scoreParts": {
+        "base": 1,
+        "intimacy": 0,
+        "rarity": 0,
+        "stature": 1
+      },
+      "speakers": "Prof Oscar Guardiola-Rivera",
+      "start": "18:30",
+      "title": "The Gaza Tribunal: Inquiry Into War Crimes",
+      "type": "Talk",
+      "url": "https://www.bbk.ac.uk/events/event/68592/the-gaza-tribunal-inquiry-into-war-crimes"
+    },
+    {
+      "id": "2027-01-05_resolution-foundation-outlook-2027",
+      "date": "2027-01-05",
+      "domains": [
+        "Dev Econ & Econ History"
+      ],
+      "end": "10:45",
+      "format": "Economic outlook for 2027",
+      "kind": "event",
+      "org": "Resolution Foundation",
+      "provisional": false,
+      "score": 3,
+      "scoreNote": "Rarity: annual outlook.",
+      "scoreParts": {
+        "base": 1,
+        "intimacy": 0,
+        "rarity": 1,
+        "stature": 1
+      },
+      "start": "09:30",
+      "title": "Prices, productivity and population change",
+      "type": "Talk",
+      "url": "https://smartthinking.org.uk/event/prices-productivity-and-population-change/",
+      "venue": "Resolution Foundation, 2 Queen Anne’s Gate, and online"
+    },
+    {
+      "id": "2027-01-10_conway-hall-how-to-live-with-each-other",
+      "kind": "event",
+      "online": false,
+      "provisional": true,
+      "scoreNote": "",
+      "title": "Ethical Matters: How to Live With Each Other",
+      "org": "Conway Hall Ethical Society",
+      "date": "2027-01-10",
+      "start": "15:00",
+      "type": "Talk",
+      "domains": [
+        "Philosophy"
+      ],
+      "venue": "Conway Hall, 25 Red Lion Square",
+      "format": "Sunday ethics talk on living well with difference",
+      "access": "Check listing (price not verified)",
+      "url": "https://londontalks.uk/events/13069",
+      "notes": "Speaker not shown on the listing.",
+      "scoreParts": {
+        "base": 1,
+        "stature": 0,
+        "rarity": 0,
+        "intimacy": 0
+      },
+      "score": 1
+    },
+    {
+      "id": "2027-01-11_ics-ancient-philosophy-peramatzis",
+      "date": "2027-01-11",
+      "domains": [
+        "Philosophy"
+      ],
+      "end": "16:00",
+      "format": "Research seminar",
+      "kind": "event",
+      "org": "Institute of Classical Studies, Ancient Philosophy Seminar",
+      "provisional": false,
+      "score": 3,
+      "scoreNote": "Up close: research seminar.",
+      "scoreParts": {
+        "base": 1,
+        "intimacy": 1,
+        "rarity": 0,
+        "stature": 1
+      },
+      "speakers": "Michail Peramatzis (Oxford)",
+      "start": "14:00",
+      "title": "Defining the soul in De Anima II.1–2",
+      "type": "Talk",
+      "venue": "Room 261, Senate House"
+    },
+    {
+      "id": "2027-01-11_chatham-house-film-eye-for-an-eye",
+      "access": "In person; register (members get priority)",
+      "date": "2027-01-11",
+      "domains": [
+        "Geopolitics"
+      ],
+      "end": "19:00",
+      "format": "Documentary screening and discussion on justice and capital punishment in Iran",
+      "kind": "event",
+      "org": "Chatham House",
+      "provisional": true,
+      "score": 1,
+      "scoreNote": "",
+      "scoreParts": {
+        "base": 1,
+        "intimacy": 0,
+        "rarity": 0,
+        "stature": 0
+      },
+      "start": "17:30",
+      "title": "Film screening: An Eye for An Eye",
+      "type": "Screening",
+      "url": "https://www.chathamhouse.org/events/upcoming",
+      "venue": "Chatham House, 10 St James’s Square",
+      "notes": "Chatham House listing appears to show it as fully booked; check for a waitlist."
+    },
+    {
+      "id": "2027-01-11_lse-ai-consciousness",
+      "access": "Free, ticketed",
+      "date": "2027-01-11",
+      "domains": [
+        "Philosophy",
+        "Tech & AI policy"
+      ],
+      "end": "20:00",
+      "format": "Public panel, in person and online",
+      "kind": "event",
+      "org": "LSE",
+      "provisional": false,
+      "score": 3,
+      "scoreNote": "Rescored: Anil Seth no longer on LSE’s speaker list; stature now Jonathan Birch.",
+      "scoreParts": {
+        "base": 1,
+        "stature": 2,
+        "rarity": 0,
+        "intimacy": 0
+      },
+      "speakers": "Jonathan Birch, Patrick Butlin, Megan Peters, Mazviita Chirimuuta",
+      "start": "18:30",
+      "title": "Should we worry about the possibility that AI could be conscious?",
+      "type": "Talk",
+      "url": "https://www.lse.ac.uk/events/ai-conscious",
+      "venue": "LSE campus (venue to ticketholders)",
+      "notes": "LSE now lists Mazviita Chirimuuta instead of Anil Seth; London Talks still shows Seth."
+    },
+    {
+      "id": "2027-01-11_soas-wong-subversion-seduction",
+      "date": "2027-01-11",
+      "domains": [
+        "Asia-Pacific",
+        "Geopolitics"
+      ],
+      "format": "Book talk",
+      "kind": "event",
+      "notes": "Time and whether it is online or in person not confirmed.",
+      "org": "SOAS China Institute",
+      "provisional": false,
+      "score": 2,
+      "scoreNote": "",
+      "scoreParts": {
+        "base": 1,
+        "intimacy": 0,
+        "rarity": 0,
+        "stature": 1
+      },
+      "speakers": "Audrye Wong",
+      "title": "Subversion and Seduction: China’s Economic Statecraft",
+      "type": "Book launch",
+      "url": "https://londontalks.uk/events/13005"
+    },
+    {
+      "id": "2027-01-12_lse-econ-history-wip-jin",
+      "date": "2027-01-12",
+      "domains": [
+        "Dev Econ & Econ History",
+        "Asia-Pacific"
+      ],
+      "end": "13:00",
+      "format": "Small seminar",
+      "kind": "event",
+      "org": "LSE Economic History, Work-in-Progress Seminar",
+      "provisional": false,
+      "score": 2,
+      "scoreNote": "Up close: small seminar.",
+      "scoreParts": {
+        "base": 1,
+        "intimacy": 1,
+        "rarity": 0,
+        "stature": 0
+      },
+      "speakers": "Yuankai Jin",
+      "start": "12:00",
+      "title": "Factor use and productivity in early-20th-century Chinese agriculture",
+      "type": "Talk",
+      "venue": "CBG 203, LSE"
+    },
+    {
+      "id": "2027-01-12_chatham-house-directors-lecture-2027",
+      "access": "Register; members get priority",
+      "date": "2027-01-12",
+      "domains": [
+        "Geopolitics"
+      ],
+      "end": "19:00",
+      "format": "Flagship lecture",
+      "kind": "event",
+      "org": "Chatham House",
+      "provisional": false,
+      "score": 4,
+      "scoreNote": "Rarity: flagship annual lecture.",
+      "scoreParts": {
+        "base": 1,
+        "intimacy": 0,
+        "rarity": 1,
+        "stature": 2
+      },
+      "speakers": "Bronwen Maddox",
+      "start": "18:00",
+      "title": "The Director’s Annual Lecture 2027: The space between peace and war",
+      "type": "Talk",
+      "url": "https://www.chathamhouse.org/events/all/standard-event/directors-annual-lecture-2027",
+      "venue": "Chatham House, 10 St James’s Square, and online"
+    },
+    {
+      "id": "2027-01-12_lse-pershing-lecture",
+      "kind": "event",
+      "online": false,
+      "provisional": false,
+      "scoreNote": "",
+      "title": "A lecture by Jonathan Pershing",
+      "org": "LSE",
+      "date": "2027-01-12",
+      "start": "18:30",
+      "end": "20:00",
+      "type": "Talk",
+      "domains": [
+        "Climate & environment"
+      ],
+      "speakers": "Prof Jonathan Pershing",
+      "venue": "LSE campus (venue to ticketholders)",
+      "format": "Public lecture, in person and online",
+      "access": "Free, ticketed",
+      "url": "https://www.lse.ac.uk/events/inaugural-1",
+      "notes": "Page address suggests an inaugural lecture; not stated on the listing. Stature based on his past US climate-envoy role.",
+      "scoreParts": {
+        "base": 1,
+        "stature": 2,
+        "rarity": 0,
+        "intimacy": 0
+      },
+      "score": 3
+    },
+    {
+      "id": "2027-01-13_lse-indonesia-critical-minerals",
+      "kind": "event",
+      "online": false,
+      "provisional": false,
+      "scoreNote": "Rarity: US-based, rarely speaks in London. Up close: afternoon departmental seminar (inferred).",
+      "title": "Who Wins from Industrial Policy? Evidence from Indonesia’s Critical Minerals Strategy",
+      "org": "LSE Department of Government",
+      "date": "2027-01-13",
+      "start": "14:30",
+      "end": "16:00",
+      "type": "Talk",
+      "domains": [
+        "Asia-Pacific",
+        "Dev Econ & Econ History"
+      ],
+      "speakers": "Prof Teri Caraway (Minnesota); chair Prof Stephanie Rickard",
+      "venue": "LSE (room not listed)",
+      "format": "Department of Government public seminar",
+      "access": "Public; check the programme page for booking",
+      "url": "https://www.lse.ac.uk/government/events/events-programme",
+      "notes": "Room and booking details not shown.",
+      "scoreParts": {
+        "base": 1,
+        "stature": 1,
+        "rarity": 1,
+        "intimacy": 1
+      },
+      "score": 4
+    },
+    {
+      "id": "2027-01-13_kcl-tony-allan-memorial-lecture",
+      "kind": "event",
+      "online": false,
+      "provisional": false,
+      "scoreNote": "Rarity: annual named lecture.",
+      "title": "Tony Allan Memorial Lecture: One Sea, Separate Sectors – Rethinking Water Security from the Northern Gulf",
+      "org": "King’s College London, King’s Water Centre",
+      "date": "2027-01-13",
+      "start": "16:00",
+      "end": "17:30",
+      "type": "Talk",
+      "domains": [
+        "Geopolitics",
+        "Climate & environment"
+      ],
+      "speakers": "Prof Mohammad M. Alsahli",
+      "venue": "King’s College London (venue not listed)",
+      "format": "Annual memorial lecture",
+      "access": "Free (check registration)",
+      "url": "https://www.kcl.ac.uk/geography/about/events",
+      "notes": "KCL pages disagree on the date: Geography and SSPP say 13 Jan, Global Affairs says 27 Jan (both 16:00–17:30).",
+      "scoreParts": {
+        "base": 1,
+        "stature": 1,
+        "rarity": 1,
+        "intimacy": 0
+      },
+      "score": 3
+    },
+    {
+      "id": "2027-01-13_chatham-house-middle-east-trade-routes",
+      "access": "Register; members get priority",
+      "date": "2027-01-13",
+      "domains": [
+        "Geopolitics",
+        "Dev Econ & Econ History"
+      ],
+      "end": "19:00",
+      "format": "Panel",
+      "kind": "event",
+      "org": "Chatham House",
+      "provisional": true,
+      "score": 1,
+      "scoreNote": "",
+      "scoreParts": {
+        "base": 1,
+        "intimacy": 0,
+        "rarity": 0,
+        "stature": 0
+      },
+      "start": "18:00",
+      "title": "How can the Middle East turn trade routes into regional cooperation?",
+      "type": "Talk",
+      "url": "https://smartthinking.org.uk/event/how-can-the-middle-east-turn-trade-routes-into-regional-cooperation/",
+      "venue": "Chatham House, 10 St James’s Square, and online"
+    },
+    {
+      "id": "2027-01-13_lse-middle-east-archives",
+      "access": "Free",
+      "date": "2027-01-13",
+      "domains": [
+        "Geopolitics",
+        "History & exhibitions"
+      ],
+      "end": "19:30",
+      "format": "Public event, in person and online",
+      "kind": "event",
+      "org": "LSE",
+      "provisional": false,
+      "score": 3,
+      "scoreNote": "Up close: seminar-size room (inferred).",
+      "scoreParts": {
+        "base": 1,
+        "intimacy": 1,
+        "rarity": 0,
+        "stature": 1
+      },
+      "speakers": "Ali Acikgoz, Dr Orçun Can Okan, Dr Hande Yalnızoğlu Altınay",
+      "start": "18:00",
+      "title": "Researching the Middle East in the British and Ottoman archives: approaches and challenges",
+      "type": "Talk",
+      "url": "https://londontalks.uk/events/12546",
+      "venue": "MAR.1.08, Marshall Building, LSE"
+    },
+    {
+      "id": "2027-01-21_chatham-house-europe-elects-2027",
+      "access": "Register; members get priority",
+      "date": "2027-01-14",
+      "domains": [
+        "Geopolitics"
+      ],
+      "end": "16:00",
+      "format": "Panel",
+      "kind": "event",
+      "notes": "Moved from 21 Jan; Chatham House confirms 14 Jan 15:00 (record ID keeps the old date).",
+      "org": "Chatham House",
+      "provisional": true,
+      "score": 1,
+      "scoreNote": "",
+      "scoreParts": {
+        "base": 1,
+        "intimacy": 0,
+        "rarity": 0,
+        "stature": 0
+      },
+      "start": "15:00",
+      "title": "Europe Elects: What does 2027 have in store for Europe?",
+      "type": "Talk",
+      "url": "https://www.chathamhouse.org/events/all/standard-event/europe-elects-what-does-2027-have-store-europe",
+      "venue": "Chatham House, 10 St James’s Square, and online"
+    },
+    {
+      "id": "2027-01-14_chatham-house-ten-conflicts-2027",
+      "access": "Register; members get priority",
+      "date": "2027-01-14",
+      "domains": [
+        "Geopolitics"
+      ],
+      "end": "19:00",
+      "format": "Panel on International Crisis Group’s annual list",
+      "kind": "event",
+      "org": "Chatham House",
+      "provisional": true,
+      "score": 2,
+      "scoreNote": "Rarity: flagship annual event.",
+      "scoreParts": {
+        "base": 1,
+        "intimacy": 0,
+        "rarity": 1,
+        "stature": 0
+      },
+      "start": "18:00",
+      "title": "Ten conflicts to watch in 2027",
+      "type": "Talk",
+      "url": "https://www.chathamhouse.org/events/all/standard-event/ten-conflicts-watch-2027",
+      "venue": "Chatham House, 10 St James’s Square, and online"
+    },
+    {
+      "id": "2027-01-14_ras-khutba-scrolls-maritime-southeast-asia",
+      "kind": "event",
+      "online": false,
+      "provisional": true,
+      "scoreNote": "Up close: small lecture room with reception.",
+      "title": "Beyond the codex: The materiality of sermon (khutba) scrolls in maritime Southeast Asia",
+      "org": "Royal Asiatic Society (Maritime Asia series)",
+      "date": "2027-01-14",
+      "type": "Talk",
+      "domains": [
+        "Asia-Pacific",
+        "History & exhibitions"
+      ],
+      "venue": "RAS Lecture Theatre, 14 Stephenson Way",
+      "format": "Lecture with reception",
+      "access": "Usually free, no booking; limited Zoom places",
+      "url": "https://royalasiaticsociety.org/lectures-events/",
+      "notes": "Speaker and time not yet listed (RAS lectures usually start 18:30).",
+      "scoreParts": {
+        "base": 1,
+        "stature": 0,
+        "rarity": 0,
+        "intimacy": 1
+      },
+      "score": 2
+    },
+    {
+      "id": "exh_soas-gallery-in-visible-spectrums-ii",
+      "kind": "exhibition",
+      "online": false,
+      "provisional": false,
+      "scoreNote": "",
+      "title": "In-/Visible Spectrums II: Unfinished Modernity",
+      "org": "SOAS Gallery",
+      "date": "2027-01-14",
+      "type": "Exhibition",
+      "domains": [
+        "Asia-Pacific",
+        "History & exhibitions"
+      ],
+      "venue": "SOAS Gallery",
+      "format": "Young overseas Chinese artists and Chinese internet celebrities; moving image, installation, photography",
+      "access": "Free",
+      "url": "https://londontalks.uk/events/13215",
+      "notes": "Closing date not listed (still open on 22 Feb per a related event).",
+      "scoreParts": {
+        "base": 1,
+        "significance": 1,
+        "rarity": 0
+      },
+      "score": 2
+    },
+    {
+      "id": "2027-01-15_kcl-florence-report-europe",
+      "kind": "event",
+      "online": false,
+      "provisional": true,
+      "scoreNote": "",
+      "title": "The Florence Report: Reconfiguring Europe in a Fractured Global Economy",
+      "org": "King’s College London, Jean Monnet Centre of Excellence",
+      "date": "2027-01-15",
+      "start": "17:00",
+      "end": "18:30",
+      "type": "Talk",
+      "domains": [
+        "Geopolitics",
+        "Dev Econ & Econ History"
+      ],
+      "venue": "King’s College London, Strand (room not listed)",
+      "format": "Report presentation and panel",
+      "url": "https://www.kcl.ac.uk/sspp/events.aspx",
+      "notes": "Speakers not listed; the report’s editors are Marco Buti, Giancarlo Corsetti and Anna Peychev (EUI).",
+      "scoreParts": {
+        "base": 1,
+        "stature": 0,
+        "rarity": 0,
+        "intimacy": 0
+      },
+      "score": 1
+    },
+    {
+      "id": "2027-01-18_kcl-network-analysis-workshop",
+      "access": "Free",
+      "date": "2027-01-18",
+      "domains": [
+        "Dev Econ & Econ History"
+      ],
+      "endDate": "2027-01-20",
+      "format": "Workshop, including how trade and investment ties link economies",
+      "kind": "event",
+      "org": "King’s College London",
+      "provisional": false,
+      "score": 2,
+      "scoreNote": "Up close: workshop.",
+      "scoreParts": {
+        "base": 1,
+        "intimacy": 1,
+        "rarity": 0,
+        "stature": 0
+      },
+      "start": "10:30",
+      "title": "Network Analysis: A Gentle Introduction (three-day workshop)",
+      "type": "Conference & workshop",
+      "url": "https://londontalks.uk/events/12827"
+    },
+    {
+      "id": "2027-01-18_lse-seac-political-divinations",
+      "date": "2027-01-18",
+      "domains": [
+        "Asia-Pacific"
+      ],
+      "end": "13:15",
+      "format": "Lunchtime book launch",
+      "kind": "event",
+      "org": "LSE Saw Swee Hock Southeast Asia Centre",
+      "provisional": false,
+      "score": 3,
+      "scoreNote": "Up close: lunchtime book launch in a seminar room.",
+      "scoreParts": {
+        "base": 1,
+        "intimacy": 1,
+        "rarity": 0,
+        "stature": 1
+      },
+      "speakers": "Edoardo Siani",
+      "start": "12:00",
+      "title": "Political Divinations: Making Citizens Sovereign in Buddhist Thailand",
+      "type": "Book launch",
+      "venue": "KSW.G.01, 20 Kingsway"
+    },
+    {
+      "id": "2027-01-18_kcl-ai-creative-industries-work",
+      "kind": "event",
+      "online": false,
+      "provisional": true,
+      "scoreNote": "",
+      "title": "AI Adoption and the Future of Work in the Creative Industries",
+      "org": "King’s College London, Arts & Humanities",
+      "date": "2027-01-18",
+      "start": "17:45",
+      "end": "18:45",
+      "type": "Talk",
+      "domains": [
+        "Tech & AI policy"
+      ],
+      "speakers": "Academic and industry panel (names not listed)",
+      "venue": "King’s College London (venue not listed)",
+      "format": "Panel",
+      "url": "https://www.kcl.ac.uk/artshums/events/",
+      "scoreParts": {
+        "base": 1,
+        "stature": 0,
+        "rarity": 0,
+        "intimacy": 0
+      },
+      "score": 1
+    },
+    {
+      "id": "2027-01-18_aristotelian-mankowitz",
+      "access": "Free; membership not required",
+      "date": "2027-01-18",
+      "domains": [
+        "Philosophy"
+      ],
+      "end": "19:45",
+      "format": "Paper and discussion",
+      "kind": "event",
+      "notes": "One version of the programme page lists a different speaker for this date.",
+      "org": "Aristotelian Society",
+      "provisional": false,
+      "score": 3,
+      "scoreNote": "Up close: paper and discussion.",
+      "scoreParts": {
+        "base": 1,
+        "intimacy": 1,
+        "rarity": 0,
+        "stature": 1
+      },
+      "speakers": "Poppy Mankowitz (Bristol)",
+      "start": "18:15",
+      "title": "Are Good People Perfectly Good?",
+      "type": "Talk",
+      "venue": "Senate House"
+    },
+    {
+      "id": "2027-01-18_lse-six-challenges-inequality",
+      "access": "Free, ticketed",
+      "date": "2027-01-18",
+      "domains": [
+        "Dev Econ & Econ History",
+        "Philosophy"
+      ],
+      "end": "20:00",
+      "kind": "event",
+      "org": "LSE",
+      "provisional": false,
+      "score": 3,
+      "scoreNote": "",
+      "scoreParts": {
+        "base": 1,
+        "intimacy": 0,
+        "rarity": 0,
+        "stature": 2
+      },
+      "speakers": "Francisco Ferreira, Naila Kabeer, Ingrid Robeyns",
+      "start": "18:30",
+      "title": "Six challenges for the social sciences: inequality",
+      "type": "Talk",
+      "url": "https://www.lse.ac.uk/events/inequality-2",
+      "venue": "LSE campus (venue to ticketholders)"
+    },
+    {
+      "id": "2027-01-18_soas-dld-green-industrialisation-africa",
+      "date": "2027-01-18",
+      "domains": [
+        "Dev Econ & Econ History"
+      ],
+      "format": "High-level dialogue",
+      "kind": "event",
+      "org": "SOAS",
+      "provisional": true,
+      "score": 2,
+      "scoreNote": "Rarity: annual high-level dialogue.",
+      "scoreParts": {
+        "base": 1,
+        "intimacy": 0,
+        "rarity": 1,
+        "stature": 0
+      },
+      "start": "18:30",
+      "title": "SOAS DLD High-Level Dialogue 2027: Green Industrialisation in Africa",
+      "type": "Talk",
+      "url": "https://interestingtalks.in/London/soas-dld-high-level-dialogue-2027-green-industrialisation-in-africa-2027-01-18",
+      "venue": "SOAS Gallery Lecture Theatre, 10 Thornhaugh Street"
+    },
+    {
+      "id": "2027-01-18_isq-frankopan-new-history-future",
+      "access": "Paid tickets",
+      "date": "2027-01-18",
+      "domains": [
+        "Geopolitics",
+        "History & exhibitions"
+      ],
+      "format": "Talk",
+      "kind": "event",
+      "org": "Intelligence Squared",
+      "provisional": false,
+      "score": 4,
+      "scoreNote": "",
+      "scoreParts": {
+        "base": 1,
+        "intimacy": 0,
+        "rarity": 0,
+        "stature": 3
+      },
+      "speakers": "Peter Frankopan",
+      "start": "19:00",
+      "title": "A New History of Our Future",
+      "type": "Talk",
+      "url": "https://londontalks.uk/events/7331",
+      "venue": "Barbican Hall"
+    },
+    {
+      "id": "2027-01-19_lse-ai-miscarriages-of-justice",
+      "kind": "event",
+      "online": false,
+      "provisional": false,
+      "scoreNote": "Up close: seminar series in the moot court room (inferred).",
+      "title": "The Impact of AI on Miscarriages of Justice: A Risk or a Mitigating Factor?",
+      "org": "LSE Law School, Criminal Justice Forum",
+      "date": "2027-01-19",
+      "start": "18:00",
+      "end": "20:00",
+      "type": "Talk",
+      "domains": [
+        "Law & human rights",
+        "Tech & AI policy"
+      ],
+      "speakers": "Giulia Lasagni",
+      "venue": "Moot Court Room, 7th floor, Cheng Kin Ku Building, LSE",
+      "format": "Seminar series",
+      "access": "Public (check listing for registration)",
+      "url": "https://www.lse.ac.uk/law/events",
+      "scoreParts": {
+        "base": 1,
+        "stature": 1,
+        "rarity": 0,
+        "intimacy": 1
+      },
+      "score": 3
+    },
+    {
+      "id": "2027-01-20_soas-cleopatra-japanese-manga",
+      "kind": "event",
+      "online": false,
+      "provisional": true,
+      "scoreNote": "",
+      "title": "Cleopatra in Japanese Manga and Animation: Reimagining Ancient Egypt and Rome in the Shōwa Era",
+      "org": "SOAS",
+      "date": "2027-01-20",
+      "start": "17:00",
+      "type": "Talk",
+      "domains": [
+        "Asia-Pacific",
+        "History & exhibitions"
+      ],
+      "venue": "Khalili Lecture Theatre, SOAS College Buildings, Russell Square",
+      "url": "https://interestingtalks.in/London/cleopatra-in-japanese-manga-and-animation-reimagining-ancient-egypt-and-rome-in-the-sh-wa-era-2027-01-20",
+      "notes": "Speaker not shown on the listing.",
+      "scoreParts": {
+        "base": 1,
+        "stature": 0,
+        "rarity": 0,
+        "intimacy": 0
+      },
+      "score": 1
+    },
+    {
+      "id": "2027-01-20_soas-inaugural-sultany-hamzic",
+      "kind": "event",
+      "online": false,
+      "provisional": false,
+      "scoreNote": "",
+      "title": "Inaugural Lectures: Professors Nimer Sultany and Vanja Hamzić",
+      "org": "SOAS",
+      "date": "2027-01-20",
+      "start": "18:00",
+      "type": "Talk",
+      "domains": [
+        "Law & human rights"
+      ],
+      "speakers": "Prof Nimer Sultany, Prof Vanja Hamzić",
+      "venue": "SOAS Gallery Lecture Theatre, 10 Thornhaugh Street",
+      "format": "Inaugural lectures",
+      "access": "Free",
+      "url": "https://interestingtalks.in/London/inaugural-lecture-series-professors-nimer-sultany-and-vanja-hamzi-2027-01-20",
+      "scoreParts": {
+        "base": 1,
+        "stature": 1,
+        "rarity": 0,
+        "intimacy": 0
+      },
+      "score": 2
+    },
+    {
+      "id": "2027-01-20_lse-bates-uk-strategy-global-economic-order",
+      "access": "Free, ticketed",
+      "date": "2027-01-20",
+      "domains": [
+        "Geopolitics",
+        "Dev Econ & Econ History"
+      ],
+      "kind": "event",
+      "org": "LSE",
+      "provisional": false,
+      "score": 2,
+      "scoreNote": "",
+      "scoreParts": {
+        "base": 1,
+        "intimacy": 0,
+        "rarity": 0,
+        "stature": 1
+      },
+      "speakers": "Jenny Bates",
+      "start": "18:30",
+      "title": "Navigating the changing global economic order: a refreshed UK strategy",
+      "type": "Talk",
+      "url": "https://www.lse.ac.uk/school-of-public-policy/events/2026-27/navigating-the-changing-global-economic-order-a-refreshed-uk-strategy",
+      "venue": "LSE campus (venue to ticketholders)"
+    },
+    {
+      "id": "2027-01-20_lse-ir-centenary-opener",
+      "access": "Free, ticketed",
+      "date": "2027-01-20",
+      "domains": [
+        "Geopolitics"
+      ],
+      "end": "20:00",
+      "format": "Public event, in person and online",
+      "kind": "event",
+      "org": "LSE Department of International Relations (centenary)",
+      "provisional": false,
+      "score": 4,
+      "scoreNote": "Rarity: department centenary opener.",
+      "scoreParts": {
+        "base": 1,
+        "intimacy": 0,
+        "rarity": 1,
+        "stature": 2
+      },
+      "speakers": "Prof Michael Cox, Prof Kimberly Hutchings, Dr Peter Wilson",
+      "start": "18:30",
+      "title": "International relations in a changing world: past, present and future",
+      "type": "Talk",
+      "url": "https://www.lse.ac.uk/events/international-relations-lse",
+      "venue": "LSE campus (venue to ticketholders)"
+    },
+    {
+      "id": "2027-01-20_rsaa-howell-axis-of-upheaval-online",
+      "access": "Online",
+      "date": "2027-01-20",
+      "domains": [
+        "Geopolitics",
+        "Asia-Pacific"
+      ],
+      "format": "Book talk",
+      "kind": "event",
+      "online": true,
+      "org": "Royal Society for Asian Affairs",
+      "provisional": false,
+      "score": 1,
+      "scoreNote": "Online only, so no in-person point.",
+      "scoreParts": {
+        "base": 0,
+        "intimacy": 0,
+        "rarity": 0,
+        "stature": 1
+      },
+      "speakers": "Dr Edward Howell",
+      "start": "18:30",
+      "title": "A New Axis of Upheaval: North Korea, Russia, China, Iran",
+      "type": "Book launch",
+      "url": "https://rsaa.org.uk/?p=32447"
+    },
+    {
+      "id": "2027-01-21_isq-tim-marshall-geography",
+      "access": "Paid tickets",
+      "date": "2027-01-21",
+      "domains": [
+        "Geopolitics"
+      ],
+      "format": "Talk",
+      "kind": "event",
+      "org": "Intelligence Squared",
+      "provisional": false,
+      "score": 4,
+      "scoreNote": "No rarity point: part of a UK tour.",
+      "scoreParts": {
+        "base": 1,
+        "intimacy": 0,
+        "rarity": 0,
+        "stature": 3
+      },
+      "speakers": "Tim Marshall",
+      "start": "19:00",
+      "title": "How Geography Explains Our World",
+      "type": "Talk",
+      "url": "https://londontalks.uk/events/7311",
+      "venue": "Barbican Hall"
+    },
+    {
+      "id": "2027-01-21_rip-swift-family-values",
+      "access": "Free",
+      "date": "2027-01-21",
+      "domains": [
+        "Philosophy"
+      ],
+      "kind": "event",
+      "notes": "Time not listed.",
+      "org": "Royal Institute of Philosophy (London Lectures: Children in Philosophy)",
+      "provisional": false,
+      "score": 3,
+      "scoreNote": "Up close: seminar room.",
+      "scoreParts": {
+        "base": 1,
+        "intimacy": 1,
+        "rarity": 0,
+        "stature": 1
+      },
+      "speakers": "Adam Swift",
+      "title": "Family Values in the Real World",
+      "type": "Talk",
+      "url": "https://londontalks.uk/events/9758",
+      "venue": "Room 349, Senate House"
+    },
+    {
+      "id": "2027-01-22_lse-historical-economic-demography-workshop",
+      "date": "2027-01-22",
+      "domains": [
+        "Dev Econ & Econ History"
+      ],
+      "format": "Workshop",
+      "kind": "event",
+      "notes": "Time and access not listed.",
+      "org": "LSE Economic History",
+      "provisional": true,
+      "score": 2,
+      "scoreNote": "Up close: workshop.",
+      "scoreParts": {
+        "base": 1,
+        "intimacy": 1,
+        "rarity": 0,
+        "stature": 0
+      },
+      "title": "Ninth Annual Historical Economic Demography Workshop",
+      "type": "Conference & workshop",
+      "venue": "LSE"
+    },
+    {
+      "id": "2027-01-25_chatham-house-miliband-emergency-watchlist",
+      "kind": "event",
+      "online": false,
+      "provisional": false,
+      "scoreNote": "Stature: former Foreign Secretary. Rarity: centenary lecture and annual Watchlist launch; US-based.",
+      "title": "Centenary Lecture Series: David Miliband on the human cost of forever wars",
+      "org": "Chatham House",
+      "date": "2027-01-25",
+      "start": "12:00",
+      "end": "13:00",
+      "type": "Talk",
+      "domains": [
+        "Geopolitics"
+      ],
+      "speakers": "David Miliband (International Rescue Committee; former UK Foreign Secretary)",
+      "venue": "Chatham House, 10 St James’s Square, and online",
+      "format": "Lecture launching the IRC’s 2027 Emergency Watchlist",
+      "access": "Register; members get priority",
+      "url": "https://www.chathamhouse.org/events/upcoming",
+      "scoreParts": {
+        "base": 1,
+        "stature": 3,
+        "rarity": 1,
+        "intimacy": 0
+      },
+      "score": 5
+    },
+    {
+      "id": "2027-01-25_lse-seac-theologies-of-remembering",
+      "date": "2027-01-25",
+      "domains": [
+        "Asia-Pacific"
+      ],
+      "end": "18:15",
+      "format": "Book launch (Islamic Indonesia)",
+      "kind": "event",
+      "org": "LSE Saw Swee Hock Southeast Asia Centre",
+      "provisional": false,
+      "score": 3,
+      "scoreNote": "Up close: seminar room.",
+      "scoreParts": {
+        "base": 1,
+        "intimacy": 1,
+        "rarity": 0,
+        "stature": 1
+      },
+      "speakers": "Dr Verena Meyer",
+      "start": "17:00",
+      "title": "Theologies of Remembering",
+      "type": "Book launch",
+      "venue": "MAR.2.06, Marshall Building, LSE"
+    },
+    {
+      "id": "2027-01-25_soas-magnus-peak-china",
+      "date": "2027-01-25",
+      "domains": [
+        "Asia-Pacific",
+        "Dev Econ & Econ History"
+      ],
+      "format": "Book talk",
+      "kind": "event",
+      "notes": "",
+      "org": "SOAS China Institute",
+      "provisional": false,
+      "score": 3,
+      "scoreNote": "",
+      "scoreParts": {
+        "base": 1,
+        "intimacy": 0,
+        "rarity": 0,
+        "stature": 2
+      },
+      "speakers": "George Magnus",
+      "title": "Peak China? The battle for global economic supremacy",
+      "type": "Book launch",
+      "venue": "Room RG01, SOAS Main Building",
+      "start": "17:00",
+      "url": "https://interestingtalks.in/London/peak-china-the-battle-for-global-economic-supremacy-2027-01-25"
+    },
+    {
+      "id": "2027-01-25_lse-global-justice-report",
+      "kind": "event",
+      "online": false,
+      "provisional": false,
+      "scoreNote": "Piketty joins online only, so stature reflects the speakers in the room.",
+      "title": "Discussing the Global Justice Report",
+      "org": "LSE (Alternatives to Capitalism and LSE Law School)",
+      "date": "2027-01-25",
+      "start": "18:30",
+      "end": "20:00",
+      "type": "Talk",
+      "domains": [
+        "Dev Econ & Econ History",
+        "Climate & environment"
+      ],
+      "speakers": "Lucas Chancel; Thomas Piketty (joining online); discussant Tania Burchardt; Lea Ypi",
+      "venue": "LSE campus (venue to ticketholders)",
+      "format": "Public event, in person and online",
+      "access": "Free, ticketed",
+      "url": "https://www.lse.ac.uk/events/justice-1",
+      "notes": "Lea Ypi’s role (chair or speaker) is not clear on the page.",
+      "scoreParts": {
+        "base": 1,
+        "stature": 2,
+        "rarity": 0,
+        "intimacy": 0
+      },
+      "score": 3
+    },
+    {
+      "id": "2027-01-26_lse-arthur-lewis-development-theory",
+      "date": "2027-01-26",
+      "domains": [
+        "Dev Econ & Econ History"
+      ],
+      "end": "20:00",
+      "format": "Public event",
+      "kind": "event",
+      "notes": "Venue not confirmed.",
+      "org": "LSE International Development",
+      "provisional": true,
+      "score": 1,
+      "scoreNote": "",
+      "scoreParts": {
+        "base": 1,
+        "intimacy": 0,
+        "rarity": 0,
+        "stature": 0
+      },
+      "start": "18:30",
+      "title": "Coming full circle? Sir Arthur Lewis and the future of development theory",
+      "type": "Talk"
+    },
+    {
+      "id": "2027-01-26_lse-kaldor-experimental-junctures",
+      "access": "In-person public event",
+      "date": "2027-01-26",
+      "domains": [
+        "Geopolitics"
+      ],
+      "end": "20:00",
+      "format": "Book launch with drinks reception and signing",
+      "kind": "event",
+      "org": "LSE",
+      "provisional": false,
+      "score": 5,
+      "scoreNote": "Rarity: Slaughter is US-based and rarely speaks in London.",
+      "scoreParts": {
+        "base": 1,
+        "intimacy": 0,
+        "rarity": 1,
+        "stature": 3
+      },
+      "speakers": "Mary Kaldor, Anne-Marie Slaughter",
+      "start": "18:30",
+      "title": "Experimental Junctures (book launch)",
+      "type": "Book launch",
+      "venue": "PAN.G.01, Pankhurst House, LSE"
+    },
+    {
+      "id": "2027-01-26_5x15-bregman-moral-revolution",
+      "kind": "event",
+      "online": false,
+      "provisional": false,
+      "scoreNote": "No rarity point: book-launch tour.",
+      "title": "5x15 Special: Rutger Bregman on Why We Need a Moral Revolution",
+      "org": "5x15 at Conway Hall",
+      "date": "2027-01-26",
+      "start": "19:00",
+      "end": "20:15",
+      "type": "Book launch",
+      "domains": [
+        "Philosophy",
+        "History & exhibitions"
+      ],
+      "speakers": "Rutger Bregman (2025 Reith Lecturer)",
+      "venue": "Conway Hall, 25 Red Lion Square (doors 18:30)",
+      "format": "In conversation; each ticket includes a discounted copy of Moral Revolution",
+      "access": "Paid tickets (price not checked)",
+      "url": "https://www.conwayhall.org.uk/whats-on/event/rutger-bregman-on-why-we-need-a-moral-revolution/",
+      "scoreParts": {
+        "base": 1,
+        "stature": 3,
+        "rarity": 0,
+        "intimacy": 0
+      },
+      "score": 4
+    },
+    {
+      "id": "2027-01-26_soas-tim-lang-food-defence",
+      "kind": "event",
+      "online": false,
+      "provisional": false,
+      "scoreNote": "Rarity: annual distinguished lecture.",
+      "title": "The return of food defence: why food weaponisation brings realism to food security",
+      "org": "SOAS Food Studies Centre (Annual Distinguished Lecture 2027)",
+      "date": "2027-01-26",
+      "start": "19:00",
+      "end": "21:00",
+      "type": "Talk",
+      "domains": [
+        "Geopolitics",
+        "Dev Econ & Econ History"
+      ],
+      "speakers": "Prof Tim Lang (City St George’s)",
+      "venue": "SOAS Gallery, SOAS",
+      "format": "Annual distinguished lecture",
+      "access": "Check the SOAS page for registration",
+      "url": "https://www.soas.ac.uk/about/event/professor-tim-lang-return-food-defence",
+      "scoreParts": {
+        "base": 1,
+        "stature": 2,
+        "rarity": 1,
+        "intimacy": 0
+      },
+      "score": 4
+    },
+    {
+      "id": "2027-01-27_ifg-ai-public-services",
+      "kind": "event",
+      "online": false,
+      "provisional": true,
+      "scoreNote": "",
+      "title": "How can government turn AI ambition into improved public services?",
+      "org": "Institute for Government",
+      "date": "2027-01-27",
+      "start": "12:30",
+      "type": "Talk",
+      "domains": [
+        "Tech & AI policy"
+      ],
+      "venue": "Institute for Government (hybrid)",
+      "format": "Expert panel",
+      "access": "Free",
+      "url": "https://londontalks.uk/events/12835",
+      "notes": "Panel names not listed.",
+      "scoreParts": {
+        "base": 1,
+        "stature": 0,
+        "rarity": 0,
+        "intimacy": 0
+      },
+      "score": 1
+    },
+    {
+      "id": "2027-01-27_chatham-house-road-to-2028",
+      "kind": "event",
+      "online": false,
+      "provisional": true,
+      "scoreNote": "",
+      "title": "The Road to 2028: What will be America’s global role?",
+      "org": "Chatham House",
+      "date": "2027-01-27",
+      "start": "18:00",
+      "end": "19:00",
+      "type": "Talk",
+      "domains": [
+        "Geopolitics"
+      ],
+      "venue": "Chatham House, 10 St James’s Square",
+      "format": "Panel (in person only)",
+      "access": "Register; members get priority",
+      "url": "https://www.chathamhouse.org/events/upcoming/event_format/364",
+      "notes": "Speakers not yet announced.",
+      "scoreParts": {
+        "base": 1,
+        "stature": 0,
+        "rarity": 0,
+        "intimacy": 0
+      },
+      "score": 1
+    },
+    {
+      "id": "2027-01-27_lse-predatory-ai",
+      "kind": "event",
+      "online": false,
+      "provisional": false,
+      "scoreNote": "",
+      "title": "Predatory AI: how we can resist corporate capture of the human mind",
+      "org": "LSE",
+      "date": "2027-01-27",
+      "start": "18:30",
+      "end": "20:00",
+      "type": "Talk",
+      "domains": [
+        "Tech & AI policy"
+      ],
+      "speakers": "Prof Nick Couldry, Prof Gina Neff",
+      "venue": "LSE campus (venue to ticketholders)",
+      "format": "Public event, in person and online",
+      "access": "Free, ticketed",
+      "url": "https://www.lse.ac.uk/events/search-events",
+      "scoreParts": {
+        "base": 1,
+        "stature": 2,
+        "rarity": 0,
+        "intimacy": 0
+      },
+      "score": 3
+    },
+    {
+      "id": "2027-01-27_soas-digital-food-failures",
+      "kind": "event",
+      "online": false,
+      "provisional": false,
+      "scoreNote": "Stature: David Keen.",
+      "title": "Digital food failures and capital accumulation across the globe",
+      "org": "SOAS Food Studies Centre",
+      "date": "2027-01-27",
+      "type": "Talk",
+      "domains": [
+        "Dev Econ & Econ History"
+      ],
+      "speakers": "David Keen, Sarah El-Kazaz, Susanne Jaspars",
+      "venue": "SOAS",
+      "notes": "Time and room not checked.",
+      "scoreParts": {
+        "base": 1,
+        "stature": 2,
+        "rarity": 0,
+        "intimacy": 0
+      },
+      "score": 3
+    },
+    {
+      "id": "2027-01-28_lse-phelan-uncertain-world",
+      "date": "2027-01-28",
+      "domains": [
+        "Geopolitics"
+      ],
+      "end": "20:00",
+      "format": "Public lecture, in person and online",
+      "kind": "event",
+      "notes": "",
+      "org": "LSE Phelan US Centre",
+      "provisional": false,
+      "score": 5,
+      "scoreNote": "Rescored: stature for a former Director of National Intelligence; rarity as she is US-based and rarely speaks in London.",
+      "scoreParts": {
+        "base": 1,
+        "stature": 3,
+        "rarity": 1,
+        "intimacy": 0
+      },
+      "start": "18:30",
+      "title": "Preparing for an uncertain world: what America needs to do",
+      "type": "Talk",
+      "venue": "LSE campus (venue to ticketholders)",
+      "speakers": "Avril Haines (President, Carnegie Endowment; US Director of National Intelligence 2021–25)",
+      "access": "Free, ticketed",
+      "url": "https://www.lse.ac.uk/events/uncertain-world"
+    },
+    {
+      "id": "2027-01-28_lse-trade-order-discontents",
+      "date": "2027-01-28",
+      "domains": [
+        "Dev Econ & Econ History",
+        "Geopolitics"
+      ],
+      "end": "20:00",
+      "format": "Public event",
+      "kind": "event",
+      "org": "LSE Economic History",
+      "provisional": false,
+      "score": 3,
+      "scoreNote": "Stature: Kevin O’Rourke.",
+      "scoreParts": {
+        "base": 1,
+        "intimacy": 0,
+        "rarity": 0,
+        "stature": 2
+      },
+      "speakers": "Alan Beattie, Miriam Manchin, Kevin O’Rourke",
+      "start": "18:30",
+      "title": "The international trade order and its discontents",
+      "type": "Talk",
+      "venue": "Alumni Theatre, Cheng Kin Ku Building (CKK), LSE",
+      "url": "https://www.lse.ac.uk/economic-history/events/economic-history-event-listing"
+    },
+    {
+      "id": "2027-01-28_kcl-china-male-marriage-squeeze",
+      "kind": "event",
+      "online": false,
+      "provisional": true,
+      "scoreNote": "Up close: research-group seminar (inferred).",
+      "title": "Masculine imaginaries and imagined masculinities in China: the male marriage squeeze as discursive practice",
+      "org": "King’s College London, Creative Contestations and Social Justice Research Group",
+      "date": "2027-01-28",
+      "type": "Talk",
+      "domains": [
+        "Asia-Pacific"
+      ],
+      "speakers": "Dr Lisa (surname cut off on the listing)",
+      "venue": "King’s College London",
+      "url": "https://www.kcl.ac.uk/sspp/schools/global-affairs/index.aspx",
+      "notes": "Time, room and full speaker name not checked.",
+      "scoreParts": {
+        "base": 1,
+        "stature": 0,
+        "rarity": 0,
+        "intimacy": 1
+      },
+      "score": 2
+    },
+    {
+      "id": "2027-01-28_rip-gheaus-socialist-childhood",
+      "access": "Free",
+      "date": "2027-01-28",
+      "domains": [
+        "Philosophy"
+      ],
+      "kind": "event",
+      "notes": "Time not listed.",
+      "org": "Royal Institute of Philosophy (London Lectures: Children in Philosophy)",
+      "provisional": false,
+      "score": 3,
+      "scoreNote": "Up close: seminar room.",
+      "scoreParts": {
+        "base": 1,
+        "intimacy": 1,
+        "rarity": 0,
+        "stature": 1
+      },
+      "speakers": "Anca Gheaus",
+      "title": "Socialist childhood?",
+      "type": "Talk",
+      "url": "https://londontalks.uk/events/9759",
+      "venue": "Room 349, Senate House"
+    },
+    {
+      "id": "2027-01-28_rip-philosophers-yard-time",
+      "kind": "event",
+      "online": false,
+      "provisional": true,
+      "scoreNote": "Up close: small-group discussion format (inferred).",
+      "title": "The Philosophers’ Yard: Time",
+      "org": "Royal Institute of Philosophy",
+      "date": "2027-01-28",
+      "type": "Talk",
+      "domains": [
+        "Philosophy"
+      ],
+      "format": "Talks, a Kathak dance performance and small-group discussions",
+      "access": "Free",
+      "url": "https://londontalks.uk/events/12543",
+      "notes": "Venue, time and speakers not listed.",
+      "scoreParts": {
+        "base": 1,
+        "stature": 0,
+        "rarity": 0,
+        "intimacy": 1
+      },
+      "score": 2
+    },
+    {
+      "id": "2027-01-28_soas-food-assistance-india",
+      "kind": "event",
+      "online": false,
+      "provisional": true,
+      "scoreNote": "",
+      "title": "Digitalisation and Food Assistance in India: Marginalising the marginalised",
+      "org": "SOAS",
+      "date": "2027-01-28",
+      "type": "Talk",
+      "domains": [
+        "Dev Econ & Econ History"
+      ],
+      "venue": "SOAS",
+      "notes": "Speaker, time and room not checked.",
+      "scoreParts": {
+        "base": 1,
+        "stature": 0,
+        "rarity": 0,
+        "intimacy": 0
+      },
+      "score": 1
+    },
+    {
+      "id": "2027-02-02_isq-mcauley-holocaust-memory",
+      "access": "Paid tickets",
+      "date": "2027-02-02",
+      "domains": [
+        "History & exhibitions"
+      ],
+      "format": "Talk",
+      "kind": "event",
+      "org": "Intelligence Squared",
+      "provisional": false,
+      "score": 2,
+      "scoreNote": "",
+      "scoreParts": {
+        "base": 1,
+        "intimacy": 0,
+        "rarity": 0,
+        "stature": 1
+      },
+      "speakers": "James McAuley",
+      "start": "19:00",
+      "title": "The Making of Holocaust Memory",
+      "type": "Talk",
+      "url": "https://londontalks.uk/events/7806",
+      "venue": "Swedenborg House"
+    },
+    {
+      "id": "2027-02-03_chatham-house-mena-next-decade",
+      "kind": "event",
+      "online": false,
+      "provisional": true,
+      "scoreNote": "",
+      "title": "The Middle East and North Africa: Shaping the next decade",
+      "org": "Chatham House",
+      "date": "2027-02-03",
+      "start": "08:30",
+      "end": "19:15",
+      "type": "Conference & workshop",
+      "domains": [
+        "Geopolitics"
+      ],
+      "venue": "Chatham House, 10 St James’s Square",
+      "access": "Conference; likely paid (not checked)",
+      "url": "https://www.chathamhouse.org/topics/politics-and-law",
+      "notes": "Speakers and pricing not checked.",
+      "scoreParts": {
+        "base": 1,
+        "stature": 0,
+        "rarity": 0,
+        "intimacy": 0
+      },
+      "score": 1
+    },
+    {
+      "id": "2027-02-03_soas-light-novels-healing-fiction",
+      "kind": "event",
+      "online": false,
+      "provisional": true,
+      "scoreNote": "",
+      "title": "Between Light Novels and Healing Fiction",
+      "org": "SOAS",
+      "date": "2027-02-03",
+      "type": "Talk",
+      "domains": [
+        "Asia-Pacific"
+      ],
+      "format": "Talk on Japanese popular fiction",
+      "venue": "SOAS",
+      "url": "https://www.soas.ac.uk/study/find-course/ma-chinese-studies",
+      "notes": "Speaker, time and room not checked.",
+      "scoreParts": {
+        "base": 1,
+        "stature": 0,
+        "rarity": 0,
+        "intimacy": 0
+      },
+      "score": 1
+    },
+    {
+      "id": "2027-02-04_rip-bennett-can-children-be-blamed",
+      "access": "Free",
+      "date": "2027-02-04",
+      "domains": [
+        "Philosophy"
+      ],
+      "kind": "event",
+      "notes": "Time not listed.",
+      "org": "Royal Institute of Philosophy (London Lectures: Children in Philosophy)",
+      "provisional": false,
+      "score": 3,
+      "scoreNote": "Up close: seminar room.",
+      "scoreParts": {
+        "base": 1,
+        "intimacy": 1,
+        "rarity": 0,
+        "stature": 1
+      },
+      "speakers": "Prof Christopher Bennett",
+      "title": "Can children be blamed?",
+      "type": "Talk",
+      "url": "https://londontalks.uk/events/11156",
+      "venue": "Room 349, Senate House"
+    },
+    {
+      "id": "2027-02-08_lse-six-challenges-political-economy",
+      "kind": "event",
+      "online": false,
+      "provisional": true,
+      "scoreNote": "",
+      "title": "Six challenges for the social sciences: political economy",
+      "org": "LSE",
+      "date": "2027-02-08",
+      "start": "18:30",
+      "end": "20:00",
+      "type": "Talk",
+      "domains": [
+        "Dev Econ & Econ History"
+      ],
+      "speakers": "To be announced (series chaired by LSE President Larry Kramer)",
+      "venue": "LSE campus",
+      "format": "Public event",
+      "url": "https://www.lse.ac.uk/government/events/events-programme",
+      "scoreParts": {
+        "base": 1,
+        "stature": 0,
+        "rarity": 0,
+        "intimacy": 0
+      },
+      "score": 1
+    },
+    {
+      "id": "2027-02-11_rip-berg-survival-of-humanity",
+      "access": "Free",
+      "date": "2027-02-11",
+      "domains": [
+        "Philosophy"
+      ],
+      "kind": "event",
+      "notes": "Time not listed.",
+      "org": "Royal Institute of Philosophy (London Lectures: Children in Philosophy)",
+      "provisional": false,
+      "score": 3,
+      "scoreNote": "Up close: seminar room.",
+      "scoreParts": {
+        "base": 1,
+        "intimacy": 1,
+        "rarity": 0,
+        "stature": 1
+      },
+      "speakers": "Anastasia Berg",
+      "title": "Coming to an End: Why Care About the Survival of Humanity?",
+      "type": "Talk",
+      "url": "https://londontalks.uk/events/11157",
+      "venue": "Room 349, Senate House"
+    },
+    {
+      "id": "2027-02-17_hinton-harari-barbican",
+      "access": "Paid tickets; likely to sell fast",
+      "date": "2027-02-17",
+      "domains": [
+        "Philosophy",
+        "Tech & AI policy"
+      ],
+      "format": "Conversation on AI and humanity’s future",
+      "kind": "event",
+      "org": "Intelligence Squared",
+      "provisional": false,
+      "score": 5,
+      "scoreNote": "Rarity: rare joint appearance.",
+      "scoreParts": {
+        "base": 1,
+        "intimacy": 0,
+        "rarity": 1,
+        "stature": 3
+      },
+      "speakers": "Geoffrey Hinton, Yuval Noah Harari",
+      "start": "19:00",
+      "title": "Geoffrey Hinton & Yuval Noah Harari: AI and Humanity’s Future",
+      "type": "Talk",
+      "url": "https://londontalks.uk/events/11765",
+      "venue": "Barbican Hall"
+    },
+    {
+      "id": "2027-02-18_rip-cook-justice-schooling",
+      "access": "Free",
+      "date": "2027-02-18",
+      "domains": [
+        "Philosophy"
+      ],
+      "kind": "event",
+      "notes": "Time not listed.",
+      "org": "Royal Institute of Philosophy (London Lectures: Children in Philosophy)",
+      "provisional": false,
+      "score": 3,
+      "scoreNote": "Up close: seminar room.",
+      "scoreParts": {
+        "base": 1,
+        "intimacy": 1,
+        "rarity": 0,
+        "stature": 1
+      },
+      "speakers": "Dr Phillip Cook",
+      "title": "Is There Any Difference Between Justice in Schooling and Justice in Education?",
+      "type": "Talk",
+      "url": "https://londontalks.uk/events/11359",
+      "venue": "Room 349, Senate House"
+    },
+    {
+      "id": "2027-02-24_isq-tooze-green-energy-china",
+      "access": "Ticketed; check price",
+      "date": "2027-02-24",
+      "domains": [
+        "Geopolitics",
+        "Dev Econ & Econ History",
+        "Asia-Pacific",
+        "Climate & environment"
+      ],
+      "format": "Talk",
+      "kind": "event",
+      "org": "Intelligence Squared",
+      "provisional": false,
+      "score": 4,
+      "scoreNote": "",
+      "scoreParts": {
+        "base": 1,
+        "intimacy": 0,
+        "rarity": 0,
+        "stature": 3
+      },
+      "speakers": "Adam Tooze",
+      "start": "19:30",
+      "title": "Has the West Lost the Green-Energy Race to China?",
+      "type": "Talk",
+      "url": "https://londontalks.uk/events/12975",
+      "venue": "Conway Hall"
+    },
+    {
+      "id": "2027-03-02_rusi-uk-cyber-effects-conference",
+      "date": "2027-03-02",
+      "domains": [
+        "Geopolitics"
+      ],
+      "format": "Conference on offensive cyber effects operations",
+      "kind": "event",
+      "notes": "Time and access not listed.",
+      "org": "RUSI",
+      "provisional": true,
+      "score": 1,
+      "scoreNote": "",
+      "scoreParts": {
+        "base": 1,
+        "intimacy": 0,
+        "rarity": 0,
+        "stature": 0
+      },
+      "title": "UK Cyber Effects Network Conference 2027",
+      "type": "Conference & workshop",
+      "url": "https://my.rusi.org/events/uk-cyber-effects-network-conference-2027.html",
+      "venue": "London",
+      "endDate": "2027-03-03"
+    },
+    {
+      "id": "2027-03-04_rip-olsaretti-pronatalism",
+      "access": "Free",
+      "date": "2027-03-04",
+      "domains": [
+        "Philosophy"
+      ],
+      "kind": "event",
+      "notes": "Time not listed.",
+      "org": "Royal Institute of Philosophy (London Lectures: Children in Philosophy)",
+      "provisional": false,
+      "score": 3,
+      "scoreNote": "Up close: seminar room.",
+      "scoreParts": {
+        "base": 1,
+        "intimacy": 1,
+        "rarity": 0,
+        "stature": 1
+      },
+      "speakers": "Prof Serena Olsaretti",
+      "title": "The Ethics of Pronatalism",
+      "type": "Talk",
+      "url": "https://londontalks.uk/events/12202",
+      "venue": "Room 349, Senate House"
+    },
+    {
+      "id": "2027-03-11_rip-schaubroeck-loved-as-child",
+      "access": "Free",
+      "date": "2027-03-11",
+      "domains": [
+        "Philosophy"
+      ],
+      "kind": "event",
+      "notes": "Time not listed.",
+      "org": "Royal Institute of Philosophy (London Lectures: Children in Philosophy)",
+      "provisional": false,
+      "score": 3,
+      "scoreNote": "Up close: seminar room.",
+      "scoreParts": {
+        "base": 1,
+        "intimacy": 1,
+        "rarity": 0,
+        "stature": 1
+      },
+      "speakers": "Prof Katrien Schaubroeck",
+      "title": "Can being loved as a child make you a better person?",
+      "type": "Talk",
+      "url": "https://londontalks.uk/events/12678",
+      "venue": "Room 349, Senate House"
+    },
+    {
+      "id": "2027-04-29_rip-crane-annual-london-lecture",
+      "date": "2027-04-29",
+      "domains": [
+        "Philosophy"
+      ],
+      "format": "Annual London Lecture",
+      "kind": "event",
+      "notes": "Venue and time TBC.",
+      "org": "Royal Institute of Philosophy",
+      "provisional": false,
+      "score": 4,
+      "scoreNote": "Rarity: Annual London Lecture.",
+      "scoreParts": {
+        "base": 1,
+        "intimacy": 0,
+        "rarity": 1,
+        "stature": 2
+      },
+      "speakers": "Prof Tim Crane",
+      "title": "How is the human mind embodied?",
+      "type": "Talk",
+      "url": "https://londontalks.uk/events/12980"
+    }
+  ]
 }
