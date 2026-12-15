@@ -103,8 +103,6 @@ button, input, select { font: inherit; color: inherit; }
 
 /* ---------- section headings ---------- */
 h2.section { font-stretch: 70%; font-weight: 700; font-size: 1.6rem; margin: 0 0 var(--sp-3); line-height: 1.1; }
-.onnow { margin-top: var(--sp-5); }
-.onnow-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: var(--sp-3); list-style: none; margin: 0; padding: 0; }
 
 .month { margin-top: 36px; }
 .month-h { margin: 0; }
@@ -295,6 +293,63 @@ h2.section { font-stretch: 70%; font-weight: 700; font-size: 1.6rem; margin: 0 0
 .howto-foot { margin: 20px 0 0; padding-top: 12px; border-top: 1px solid var(--line); font-size: var(--fs-small); color: var(--muted); }
 .more-body .linkish { align-self: flex-start; font-size: var(--fs-small); padding: 0; }
 
+/* ---------- exhibitions view ---------- */
+body[data-view="exhibitions"] .minscore, body[data-view="exhibitions"] #filters-btn,
+body[data-view="exhibitions"] #filters-panel, body[data-view="exhibitions"] #active-row { display: none !important; }
+.x-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 16px; margin: var(--sp-5) 0 var(--sp-2); }
+.x-head h2 { margin: 0; font-stretch: 70%; font-weight: 700; font-size: clamp(1.8rem, 4vw, 2.6rem); line-height: 1.05; }
+.x-head p { margin: 0; color: var(--muted); font-size: var(--fs-meta); }
+.x-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; margin: 10px 0 var(--sp-4); }
+.x-tools > span { font-size: var(--fs-small); color: var(--muted); font-weight: 600; }
+
+.tl { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px 10px; }
+.tl h3 { margin: 0 0 10px; font-size: var(--fs-meta); font-weight: 700; }
+.tl-grid { display: grid; grid-template-columns: minmax(150px, 230px) 1fr; column-gap: 14px; }
+.tl-axis { position: relative; height: 20px; border-bottom: 1px solid var(--line); margin-bottom: 4px; }
+.tl-axis span { position: absolute; top: 0; transform: translateX(-1px); font-size: 0.75rem; color: var(--muted); padding-left: 4px; border-left: 1px solid var(--line); line-height: 18px; }
+.tl-label { all: unset; cursor: pointer; padding: 5px 0; min-width: 0; display: flex; flex-direction: column; }
+.tl-label b { font-size: var(--fs-small); font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.tl-label span { font-size: 0.76rem; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.tl-label:hover b { text-decoration: underline; }
+.tl-label:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+.tl-track { position: relative; height: 100%; min-height: 34px; }
+.tl-track::before { content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 1px; background: var(--line); }
+.tl-today { position: absolute; top: 0; bottom: 0; width: 2px; background: var(--accent); opacity: 0.8; pointer-events: none; }
+.tl-today-label { position: absolute; top: 0; transform: translateX(-50%); font-size: 0.72rem; font-weight: 700; color: var(--accent); background: var(--surface); padding: 0 4px; }
+.tl-bar { position: absolute; top: 50%; height: 12px; transform: translateY(-50%); border-radius: 6px; background: var(--tone); cursor: pointer; border: 0; padding: 0; }
+.tl-bar.open { background: linear-gradient(90deg, var(--tone) 70%, transparent); }
+.tl-bar.future { background: repeating-linear-gradient(45deg, var(--tone) 0 6px, transparent 6px 10px); box-shadow: inset 0 0 0 1.5px var(--tone); }
+.tl-end { position: absolute; top: 50%; transform: translate(6px, -50%); font-size: 0.74rem; font-weight: 700; color: var(--muted); white-space: nowrap; pointer-events: none; }
+.tl-end.left { transform: translate(calc(-100% - 6px), -50%); }
+.tl-legend { display: flex; flex-wrap: wrap; gap: 6px 16px; margin-top: 10px; font-size: var(--fs-small); color: var(--muted); }
+.tl-legend i { display: inline-block; width: 18px; height: 8px; border-radius: 4px; margin-right: 6px; vertical-align: 1px; background: var(--tone); }
+
+.x-sec { margin-top: 30px; }
+.x-sec > h2 { display: flex; align-items: baseline; gap: 10px; margin: 0 0 12px; font-stretch: 70%; font-weight: 700; font-size: 1.6rem; line-height: 1.1; }
+.x-sec > h2 span { font-family: inherit; font-stretch: 100%; font-size: var(--fs-meta); font-weight: 600; color: var(--muted); }
+.x-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; }
+.x-card { --tone: var(--accent); background: var(--surface); border-radius: 10px; overflow: hidden; display: flex; flex-direction: column; border: 1px solid var(--line); }
+.x-card.focus { box-shadow: 0 0 0 2px var(--accent); }
+.x-count { display: flex; align-items: baseline; gap: 8px; padding: 12px 16px 10px; background: color-mix(in srgb, var(--tone) 14%, var(--surface)); border-bottom: 1px solid var(--line); }
+.x-count b { font-stretch: 62%; font-weight: 800; font-size: 2.4rem; line-height: 0.9; color: var(--tone); font-variant-numeric: tabular-nums; }
+.x-count span { font-size: var(--fs-meta); font-weight: 600; }
+.x-count .x-date { margin-left: auto; font-size: var(--fs-small); color: var(--muted); font-weight: 500; text-align: right; }
+.x-run { height: 4px; background: var(--surface-3); }
+.x-run i { display: block; height: 100%; background: var(--tone); }
+.x-body { padding: 14px 16px 14px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
+.x-body h3 { margin: 0; font-size: 1.15rem; line-height: 1.3; font-weight: 700; }
+.x-body h3 a { color: inherit; text-decoration-color: var(--line); text-underline-offset: 3px; }
+.x-body h3 a:hover { text-decoration-color: currentColor; }
+.x-badges { display: flex; flex-wrap: wrap; gap: 6px; }
+.badge.free { color: var(--t-clim); border-color: currentColor; }
+.badge.good { color: var(--accent); border-color: currentColor; }
+.x-access { margin: 0; font-size: var(--fs-meta); color: var(--muted); }
+.x-body .more { margin-top: auto; }
+.tone-last { --tone: var(--clash); }
+.tone-now { --tone: var(--accent); }
+.tone-soon { --tone: var(--t-econ); }
+.tone-open { --tone: var(--t-china); }
+
 /* ---------- floating button ---------- */
 .today-btn { position: fixed; right: max(16px, env(safe-area-inset-right, 0px)); bottom: calc(16px + env(safe-area-inset-bottom, 0px)); z-index: 7; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25); }
 
@@ -329,6 +384,12 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
   .mo-dots i { width: 7px; height: 7px; }
   .mo-dots i.must { width: 9px; height: 9px; }
   .today-btn { left: 50%; right: auto; transform: translateX(-50%); }
+  .tl-grid { grid-template-columns: 1fr; }
+  .tl-label { padding: 8px 0 0; }
+  .tl-track { min-height: 26px; }
+  .tl-axis-wrap { display: none; }
+  .x-grid { grid-template-columns: 1fr; }
+  .x-tools .seg .ctl { padding: 7px 10px; }
   .filters-panel { max-height: 70vh; }
   .panel-foot .ctl { margin-left: 0; }
   .howto { padding: 18px 16px 20px; }
@@ -347,7 +408,7 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
 <div class="bar" id="bar">
   <div class="wrap bar-row">
     <nav class="seg tabs" aria-label="Views">
-      <a class="ctl" href="#list" data-view="list">List</a><a class="ctl" href="#week" data-view="week">Week</a><a class="ctl" href="#month" data-view="month">Month</a>
+      <a class="ctl" href="#list" data-view="list">List</a><a class="ctl" href="#week" data-view="week">Week</a><a class="ctl" href="#month" data-view="month">Month</a><a class="ctl" href="#exhibitions" data-view="exhibitions">Exhibitions</a>
     </nav>
     <div class="minscore">
       <span id="minscore-label">Score</span>
@@ -382,13 +443,10 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
 </div>
 
 <main class="wrap">
-  <section class="onnow" id="onnow" hidden>
-    <h2 class="section">Exhibitions on now</h2>
-    <ul class="onnow-list" id="onnow-list"></ul>
-  </section>
   <section id="view-list"></section>
   <section id="view-week" hidden></section>
   <section id="view-month" hidden></section>
+  <section id="view-exhibitions" hidden></section>
 </main>
 
 <button class="ctl today-btn" id="today-btn" type="button" hidden>Back to today</button>
@@ -512,6 +570,8 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
     types: new Set(),
     hosts: new Set(),
     showAllHosts: false,
+    exhSort: "closing",
+    exhFree: false,
     minScore: PRESET_MIN,
     hideOnline: false,
     weekStart: mondayOf(today()),
@@ -562,13 +622,13 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
     box.appendChild(b);
   }
   THEMES.forEach(function (t) { makeChip(t.key, state.themes, t.c, themesBox, "theme"); });
-  TYPES.forEach(function (t) { makeChip(t, state.types, null, typesBox, "type"); });
+  TYPES.filter(function (x) { return x !== "Exhibition"; }).forEach(function (t) { makeChip(t, state.types, null, typesBox, "type"); });
   var HOST_TOP = 10;
   function buildHosts() {
     hostsBox.textContent = "";
     var tt = today(), counts = {}, types = {};
     data.events.forEach(function (e) {
-      if (e.restricted || endOf(e) < tt) return;
+      if (e.restricted || isExhibition(e) || endOf(e) < tt) return;
       counts[e.host] = (counts[e.host] || 0) + 1;
       if (e.hostType) types[e.host] = e.hostType;
     });
@@ -947,28 +1007,183 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
     monthNav.hidden = false;
   }
 
-  function renderOnNow(visible) {
+  /* ---------- exhibitions view ---------- */
+  function daysTo(s) { return Math.round((asDate(s) - asDate(today())) / 86400000); }
+  var LAST_CHANCE_DAYS = 42;
+  var XSTATUS = {
+    last: { label: "Last chance", note: "closing within six weeks", cls: "tone-last" },
+    now: { label: "On now", note: "", cls: "tone-now" },
+    soon: { label: "Opening soon", note: "", cls: "tone-soon" },
+    open: { label: "No closing date", note: "permanent or open-ended", cls: "tone-open" }
+  };
+  function exhStatus(e) {
     var t = today();
-    var exh = visible.filter(function (e) { return isExhibition(e) && e.date <= t && endOf(e) >= t; })
-      .sort(function (a, b) { return endOf(a).localeCompare(endOf(b)); });
-    var ul = document.getElementById("onnow-list"); ul.textContent = "";
-    exh.forEach(function (e) {
-      var li = el("li", "exh"); li.style.setProperty("--c", colorOf(e));
-      li.id = "ev-" + e.id;
-      var top = el("div", "card-top");
-      top.appendChild(pips(e.score));
-      if (endOf(e) <= addDays(t, 21)) top.appendChild(el("span", "badge soon", "Closes soon"));
-      if (isPaid(e)) top.appendChild(el("span", "badge paid", "Paid"));
-      top.appendChild(shareBtn(e));
-      li.appendChild(top);
-      li.appendChild(titleInto(el("h3"), e));
-      if (e.venue) { var vp = el("p", "org"); var vi = hostIcon(e.hostType); if (vi) vp.appendChild(vi); vp.appendChild(document.createTextNode(e.venue)); li.appendChild(vp); }
-      li.appendChild(el("p", null, [e.endDate ? "Until " + fmt(e.endDate, { day: "numeric", month: "long", year: "numeric" }) : "No closing date listed", e.access].filter(Boolean).join(". ")));
-      if (e.notes) li.appendChild(annot("check", "Check:", e.notes));
-      li.appendChild(moreSection(e, []));
-      ul.appendChild(li);
+    if (e.date > t) return "soon";
+    if (!e.endDate) return "open";
+    return daysTo(e.endDate) <= LAST_CHANCE_DAYS ? "last" : "now";
+  }
+  function exhBadges(e) {
+    var a = e.access || "", out = [];
+    if (!isPaid(e) && /\bfree\b/i.test(a)) out.push(["Free", "free"]);
+    if (isPaid(e)) out.push(["Paid", "paid"]);
+    if (/timed|book ahead|booking/i.test(a)) out.push(["Book ahead", ""]);
+    if (/\bstudents?\b/i.test(a)) out.push(["Student offer", "good"]);
+    if (/open (?:until|to) 2\d[:.]\d\d|\blate\b/i.test(a)) out.push(["Late opening", "good"]);
+    if (/sold out/i.test(a)) out.push(["Some dates sold out", "soon"]);
+    return out;
+  }
+  function exhCard(e) {
+    var st = exhStatus(e), t = today();
+    var li = el("li", "x-card " + XSTATUS[st].cls);
+    li.id = "ev-" + e.id;
+    var cnt = el("div", "x-count");
+    if (st === "soon") {
+      var n0 = daysTo(e.date);
+      cnt.appendChild(el("b", null, String(n0)));
+      cnt.appendChild(el("span", null, n0 === 1 ? "day until it opens" : "days until it opens"));
+      cnt.appendChild(el("span", "x-date", "Opens " + fmt(e.date, { weekday: "short", day: "numeric", month: "short" })));
+    } else if (st === "open") {
+      cnt.appendChild(el("b", null, "Open"));
+      cnt.appendChild(el("span", null, "no closing date"));
+      cnt.appendChild(el("span", "x-date", "Since " + fmt(e.date, { day: "numeric", month: "short", year: "numeric" })));
+    } else {
+      var n = daysTo(e.endDate);
+      cnt.appendChild(el("b", null, n === 0 ? "Today" : String(n)));
+      cnt.appendChild(el("span", null, n === 0 ? "last day" : n === 1 ? "day left" : "days left"));
+      cnt.appendChild(el("span", "x-date", "Until " + fmt(e.endDate, { weekday: "short", day: "numeric", month: "short", year: "numeric" })));
+    }
+    li.appendChild(cnt);
+    if (e.endDate && e.date <= t) {
+      var total = Math.max(1, (asDate(e.endDate) - asDate(e.date)) / 86400000);
+      var done = Math.min(1, Math.max(0, (asDate(t) - asDate(e.date)) / 86400000 / total));
+      var run = el("div", "x-run");
+      run.setAttribute("role", "img");
+      run.setAttribute("aria-label", Math.round(done * 100) + "% of the run has passed");
+      run.title = Math.round(done * 100) + "% of the run has passed";
+      var bar = el("i"); bar.style.width = (done * 100).toFixed(1) + "%"; run.appendChild(bar);
+      li.appendChild(run);
+    }
+    var b = el("div", "x-body");
+    var top = el("div", "card-top");
+    top.appendChild(pips(e.score));
+    top.appendChild(shareBtn(e));
+    b.appendChild(top);
+    b.appendChild(titleInto(el("h3"), e));
+    if (e.venue) { var vp = el("p", "org"); var vi = hostIcon(e.hostType); if (vi) vp.appendChild(vi); vp.appendChild(document.createTextNode(e.venue)); b.appendChild(vp); }
+    var bs = exhBadges(e);
+    if (bs.length) { var bw = el("div", "x-badges"); bs.forEach(function (x) { bw.appendChild(el("span", "badge" + (x[1] ? " " + x[1] : ""), x[0])); }); b.appendChild(bw); }
+    if (e.access) b.appendChild(el("p", "x-access", e.access));
+    if (e.notes) b.appendChild(annot("check", "Check:", e.notes));
+    b.appendChild(moreSection(e, []));
+    li.appendChild(b);
+    return li;
+  }
+  function focusExhibition(id) {
+    var n = document.getElementById("ev-" + id);
+    if (!n) return;
+    Array.prototype.forEach.call(document.querySelectorAll(".x-card.focus"), function (x) { x.classList.remove("focus"); });
+    n.classList.add("focus");
+    scrollToEl(n);
+  }
+  function renderTimeline(box, list) {
+    var t = today(), start = addDays(t, -14), span = 196;
+    function pos(s) { var d = (asDate(s) - asDate(start)) / 86400000; return Math.max(0, Math.min(1, d / span)) * 100; }
+    var wrap = el("div", "tl");
+    wrap.appendChild(el("h3", null, "Next six months at a glance"));
+    var g = el("div", "tl-grid");
+    g.appendChild(el("div"));
+    var axis = el("div", "tl-axis");
+    for (var m = nextMonthKey(monthKey(start)); (m + "-01") <= addDays(start, span); m = nextMonthKey(m)) {
+      var lab = el("span", null, fmt(m + "-01", { month: "short" }));
+      lab.style.left = pos(m + "-01") + "%";
+      axis.appendChild(lab);
+    }
+    var tl = el("span", "tl-today-label", "Today"); tl.style.left = pos(t) + "%"; axis.appendChild(tl);
+    g.appendChild(axis);
+    list.forEach(function (e) {
+      var st = exhStatus(e);
+      var lb = el("button", "tl-label"); lb.type = "button";
+      lb.appendChild(el("b", null, e.title));
+      lb.appendChild(el("span", null, e.host || e.venue));
+      lb.addEventListener("click", function () { focusExhibition(e.id); });
+      g.appendChild(lb);
+      var tr = el("div", "tl-track " + XSTATUS[st].cls);
+      var td = el("span", "tl-today"); td.style.left = pos(t) + "%"; tr.appendChild(td);
+      var l = pos(e.date), r = e.endDate ? pos(e.endDate) : 100;
+      var bar = el("button", "tl-bar" + (!e.endDate ? " open" : "") + (st === "soon" ? " future" : "")); bar.type = "button";
+      bar.style.left = l + "%"; bar.style.width = Math.max(1.5, r - l) + "%";
+      bar.setAttribute("aria-label", e.title + ", " + (e.endDate ? "until " + fmt(e.endDate, { day: "numeric", month: "long" }) : "no closing date") + (st === "soon" ? ", opens " + fmt(e.date, { day: "numeric", month: "long" }) : ""));
+      bar.addEventListener("click", function () { focusExhibition(e.id); });
+      tr.appendChild(bar);
+      var endTxt = e.endDate ? fmt(e.endDate, { day: "numeric", month: "short" }) : "open";
+      if (st === "soon") endTxt = "opens " + fmt(e.date, { day: "numeric", month: "short" });
+      var et = el("span", "tl-end" + (r > 78 ? " left" : ""), endTxt);
+      et.style.left = (st === "soon" && r > 78 ? l : r) + "%";
+      if (st === "soon" && r > 78) et.className = "tl-end left";
+      tr.appendChild(et);
+      g.appendChild(tr);
     });
-    document.getElementById("onnow").hidden = !(state.view === "list" && exh.length);
+    wrap.appendChild(g);
+    var lg = el("div", "tl-legend");
+    ["last", "now", "soon", "open"].forEach(function (k) {
+      var s = el("span", XSTATUS[k].cls); s.appendChild(el("i")); s.appendChild(document.createTextNode(XSTATUS[k].label)); lg.appendChild(s);
+    });
+    wrap.appendChild(lg);
+    box.appendChild(wrap);
+  }
+  function renderExhibitions(box) {
+    var t = today();
+    var all = data.events.filter(function (e) { return isExhibition(e) && !e.restricted && (endOf(e) >= t || e.id === state.focus); });
+    var list = all.filter(function (e) {
+      if (state.exhFree && isPaid(e)) return false;
+      if (state.q) {
+        var hay = [e.title, e.org, e.host, e.venue, e.access, e.notes].join(" ").toLowerCase();
+        if (hay.indexOf(state.q) === -1) return false;
+      }
+      return true;
+    });
+    var closing = function (a, b) {
+      var ka = exhStatus(a) === "soon" ? a.date : endOf(a), kb = exhStatus(b) === "soon" ? b.date : endOf(b);
+      return ka.localeCompare(kb) || b.score - a.score;
+    };
+    list.sort(state.exhSort === "top" ? function (a, b) { return b.score - a.score || closing(a, b); } : closing);
+
+    var head = el("div", "x-head");
+    head.appendChild(el("h2", null, "Exhibitions"));
+    var lastN = all.filter(function (e) { return exhStatus(e) === "last"; }).length;
+    head.appendChild(el("p", null, all.length + (all.length === 1 ? " exhibition" : " exhibitions") + (lastN ? ". " + lastN + " close" + (lastN === 1 ? "s" : "") + " within six weeks." : ".")));
+    box.appendChild(head);
+
+    var tools = el("div", "x-tools");
+    tools.appendChild(el("span", null, "Sort"));
+    var seg = el("div", "seg");
+    [["closing", "Closing soonest"], ["top", "Top rated"]].forEach(function (o) {
+      var b = el("button", "ctl", o[1]); b.type = "button";
+      b.setAttribute("aria-pressed", state.exhSort === o[0] ? "true" : "false");
+      b.addEventListener("click", function () { state.exhSort = o[0]; render(); });
+      seg.appendChild(b);
+    });
+    tools.appendChild(seg);
+    var fl = el("label", "toggle"); var cb = el("input"); cb.type = "checkbox"; cb.checked = state.exhFree;
+    cb.addEventListener("change", function () { state.exhFree = cb.checked; render(); });
+    fl.appendChild(cb); fl.appendChild(document.createTextNode(" Free only"));
+    tools.appendChild(fl);
+    box.appendChild(tools);
+
+    if (!list.length) { box.appendChild(el("p", "empty", "No exhibitions match. Try clearing the search or the Free only filter.")); return; }
+    renderTimeline(box, list);
+    ["last", "now", "soon", "open"].forEach(function (k) {
+      var items = list.filter(function (e) { return exhStatus(e) === k; });
+      if (!items.length) return;
+      var sec = el("section", "x-sec");
+      var h = el("h2", null, XSTATUS[k].label);
+      h.appendChild(el("span", null, items.length + (XSTATUS[k].note ? ", " + XSTATUS[k].note : "")));
+      sec.appendChild(h);
+      var ul = el("ul", "x-grid");
+      items.forEach(function (e) { ul.appendChild(exhCard(e)); });
+      sec.appendChild(ul);
+      box.appendChild(sec);
+    });
   }
 
   /* ---------- calendar shared ---------- */
@@ -1259,6 +1474,7 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
     var t = today();
     if (state.view === "week") todayBtn.hidden = state.weekStart === mondayOf(t);
     else if (state.view === "month") todayBtn.hidden = monthKey(state.monthStart) === monthKey(t);
+    else if (state.view === "exhibitions") todayBtn.hidden = true;
     else onScroll();
     todayBtn.textContent = state.view === "week" ? "Back to this week" : state.view === "month" ? "Back to this month" : "Back to today";
   }
@@ -1292,8 +1508,10 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
     state.focus = null;
     if (h.indexOf("ev-") === 0) {
       try { state.focus = decodeURIComponent(h.slice(3)); } catch (err) { state.focus = h.slice(3); }
-      state.view = "list";
-    } else state.view = (h === "week" || h === "month") ? h : "list";
+      var fe = data.events.filter(function (x) { return x.id === state.focus; })[0];
+      state.view = fe && isExhibition(fe) ? "exhibitions" : "list";
+    } else state.view = (h === "week" || h === "month" || h === "exhibitions") ? h : "list";
+    document.body.setAttribute("data-view", state.view);
     Array.prototype.forEach.call(document.querySelectorAll(".tabs a"), function (a) {
       if (a.getAttribute("data-view") === state.view) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
     });
@@ -1339,8 +1557,8 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
     document.getElementById("hint").textContent = hint;
     renderActive();
     document.getElementById("updated").textContent = data.updated ? "Last checked " + fmt(data.updated, { day: "numeric", month: "long", year: "numeric" }) + "." : "";
-    renderOnNow(visible);
-    ["list", "week", "month"].forEach(function (v) {
+    if (state.view === "exhibitions" && !fPanel.hidden) setPanel(false);
+    ["list", "week", "month", "exhibitions"].forEach(function (v) {
       var box = document.getElementById("view-" + v);
       box.hidden = state.view !== v;
       box.textContent = "";
@@ -1349,6 +1567,7 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
     var box = document.getElementById("view-" + state.view);
     if (state.view === "week") renderWeek(box, visible);
     else if (state.view === "month") renderMonth(box, visible);
+    else if (state.view === "exhibitions") renderExhibitions(box);
     else renderList(box, visible);
     syncBar();
     syncTodayBtn();
