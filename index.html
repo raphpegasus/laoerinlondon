@@ -144,6 +144,7 @@ h2.section { font-stretch: 70%; font-weight: 700; font-size: 1.6rem; margin: 0 0
 .badge.tbc { color: var(--warn); }
 .badge.soon { background: var(--clash-bg); color: var(--clash); border-color: transparent; }
 .badge.paid { color: var(--ink); border-color: var(--faint); }
+.badge.trip { color: var(--accent); border-color: currentColor; }
 .share { margin-left: auto; display: inline-flex; align-items: center; gap: 5px; height: 30px; min-width: 30px; padding: 0 7px; border: 1px solid transparent; border-radius: 7px; background: none; color: var(--muted); cursor: pointer; font-size: var(--fs-small); font-weight: 700; }
 .share:hover { color: var(--ink); background: var(--surface-2); border-color: var(--line); }
 .share svg { width: 16px; height: 16px; }
@@ -473,6 +474,7 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
   <h3>Labels on events</h3>
   <dl class="howto-list">
     <dt>Speakers TBC</dt><dd>Scored on what’s known so far and rescored once speakers are named. Flagship events still show at 4+.</dd>
+    <dt>Day trip</dt><dd>In Oxford or Cambridge, about an hour by train. Only listed when it scores 5 or 6 with a household-name speaker.</dd>
     <dt>Paid</dt><dd>Tickets cost money. Free events carry no label.</dd>
     <dt>Clash</dt><dd>Overlaps another listed event that day. The event says which one.</dd>
     <dt>Check</dt><dd>A detail that couldn’t be confirmed on the organiser’s page.</dd>
@@ -549,7 +551,8 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
           parts: (e.scoreParts && typeof e.scoreParts === "object") ? e.scoreParts : {},
           provisional: e.provisional === true, scoreNote: str(e.scoreNote),
           paid: e.paid === true ? true : (e.paid === false ? false : null),
-          host: str(e.host) || str(e.org).split(",")[0].trim(), hostType: str(e.hostType)
+          host: str(e.host) || str(e.org).split(",")[0].trim(), hostType: str(e.hostType),
+          city: str(e.city)
         };
       });
   }
@@ -763,6 +766,7 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
   }
 
   /* ---------- paid and sharing ---------- */
+  function isTrip(e) { return !!e.city && !/^london$/i.test(e.city); }
   function isPaid(e) {
     if (e.paid === true) return true;
     if (e.paid === false) return false;
@@ -888,6 +892,7 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
     var top = el("div", "card-top");
     top.appendChild(el("span", "time" + (e.start ? "" : " tbc"), timeText(e)));
     top.appendChild(pips(e.score));
+    if (isTrip(e)) top.appendChild(el("span", "badge trip", "Day trip: " + e.city));
     if (e.provisional) top.appendChild(el("span", "badge tbc", "Speakers TBC"));
     if (isPaid(e)) top.appendChild(el("span", "badge paid", "Paid"));
     if (e.online) top.appendChild(el("span", "badge", "Online only"));
@@ -1024,6 +1029,7 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
   }
   function exhBadges(e) {
     var a = e.access || "", out = [];
+    if (isTrip(e)) out.push(["Day trip: " + e.city, "trip"]);
     if (!isPaid(e) && /\bfree\b/i.test(a)) out.push(["Free", "free"]);
     if (isPaid(e)) out.push(["Paid", "paid"]);
     if (/timed|book ahead|booking/i.test(a)) out.push(["Book ahead", ""]);
