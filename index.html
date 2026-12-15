@@ -138,9 +138,9 @@ h2.section { font-stretch: 70%; font-weight: 700; font-size: 1.6rem; margin: 0 0
 .time.tbc { color: var(--muted); font-weight: 600; }
 .score { display: inline-flex; align-items: center; gap: 6px; font-size: var(--fs-small); font-weight: 700; color: var(--muted); font-variant-numeric: tabular-nums; }
 .score.must { color: var(--accent); }
-.pips { display: inline-flex; gap: 3px; align-items: center; }
-.pips i { width: 8px; height: 8px; border: 1.5px solid currentColor; border-radius: 2px; }
-.pips i.on { background: currentColor; }
+.pips { display: inline-flex; gap: 1px; align-items: center; }
+.pips svg { width: 13px; height: 13px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linejoin: round; opacity: 0.5; }
+.pips svg.on { fill: currentColor; opacity: 1; }
 .badge { font-size: 0.8rem; font-weight: 700; padding: 2px 8px; border-radius: 999px; background: var(--surface-2); color: var(--muted); border: 1px solid var(--line); line-height: 1.4; }
 .badge.clash { background: var(--clash-bg); color: var(--clash); border-color: transparent; }
 .badge.tbc { color: var(--warn); }
@@ -764,7 +764,15 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
     var w = el("span", "score" + (score >= 4 ? " must" : ""));
     var p = el("span", "pips");
     p.setAttribute("aria-hidden", "true");
-    for (var i = 1; i <= 6; i++) p.appendChild(el("i", i <= score ? "on" : ""));
+    for (var i = 1; i <= 6; i++) {
+      var s = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+      s.setAttribute("viewBox", "0 0 24 24");
+      if (i <= score) s.setAttribute("class", "on");
+      var path = document.createElementNS("http://www.w3.org/2000/svg", "path");
+      path.setAttribute("d", "M12 2.8l2.85 5.95 6.55.88-4.8 4.55 1.2 6.5L12 17.55l-5.8 3.13 1.2-6.5-4.8-4.55 6.55-.88z");
+      s.appendChild(path);
+      p.appendChild(s);
+    }
     w.appendChild(p);
     w.appendChild(el("span", null, score + "/6"));
     w.title = "Must-go score " + score + " of 6";
