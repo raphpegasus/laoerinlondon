@@ -198,6 +198,15 @@ h2.section { font-stretch: 70%; font-weight: 700; font-size: 1.6rem; margin: 0 0
 .note-more ul { margin: 4px 0 0 23px; padding: 0; font-size: var(--fs-small); color: var(--muted); }
 .more summary .bars { width: 15px; height: 15px; vertical-align: -3px; margin-right: 6px; }
 
+/* highlight the event being read */
+.card, .x-card { transition: background-color 0.12s ease, box-shadow 0.12s ease; }
+.card:focus-within, .x-card:focus-within { background: var(--surface-2); background: color-mix(in srgb, var(--surface-3) 70%, var(--surface)); box-shadow: var(--card-edge), 0 0 0 1px var(--faint); }
+@media (hover: hover) {
+  .card:hover, .x-card:hover { background: var(--surface-2); background: color-mix(in srgb, var(--surface-3) 70%, var(--surface)); box-shadow: var(--card-edge), 0 0 0 1px var(--faint); }
+  .card:hover .org, .card:hover .facts-row dt, .card:hover .note, .x-card:hover .org, .x-card:hover .x-access { color: color-mix(in srgb, var(--muted) 45%, var(--ink)); }
+}
+@media (prefers-reduced-motion: reduce) { .card, .x-card { transition: none; } }
+
 /* editorial annotations: visually distinct from event facts */
 .annots { display: flex; flex-direction: column; gap: 6px; }
 .annot { margin: 0; padding: 5px 10px; border-left: 3px solid var(--faint); background: var(--note-bg); border-radius: 0 6px 6px 0; font-size: var(--fs-small); max-width: 72ch; }
@@ -387,11 +396,11 @@ body[data-view="exhibitions"] #filters-panel, body[data-view="exhibitions"] #act
 .tone-open { --tone: var(--t-china); }
 
 /* ---------- date scrubber (wide screens with a mouse, list view only) ---------- */
-.scrub { display: none; position: fixed; z-index: 4; top: calc(env(safe-area-inset-top, 0px) + var(--bar-h) + 28px); bottom: 32px; left: max(8px, calc((100vw - 1120px) / 2 - 80px)); width: 62px; user-select: none; -webkit-user-select: none; touch-action: none; }
+.scrub { display: none; position: fixed; z-index: 4; top: calc(env(safe-area-inset-top, 0px) + var(--bar-h) + 28px); bottom: 32px; left: max(8px, calc((100vw - 1120px) / 2 - 96px)); width: 62px; user-select: none; -webkit-user-select: none; touch-action: none; }
 @media (min-width: 1024px) and (hover: hover) and (pointer: fine) {
   body[data-view="list"] .scrub:not([hidden]) { display: block; }
   /* On narrower desktops, keep a gutter on the left so the scrubber never covers the page. Matches the normal margin from 1260px up. */
-  .wrap { padding-left: max(20px, calc(90px - max(0px, (100vw - 1120px) / 2))); }
+  .wrap { padding-left: max(20px, calc(106px - max(0px, (100vw - 1120px) / 2))); }
 }
 .scrub-hit { position: absolute; inset: -8px 0; cursor: pointer; }
 .scrub-track { position: absolute; top: 8px; bottom: 8px; right: 14px; width: 2px; border-radius: 2px; background: var(--line); }
