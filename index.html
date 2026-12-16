@@ -387,9 +387,11 @@ body[data-view="exhibitions"] #filters-panel, body[data-view="exhibitions"] #act
 .tone-open { --tone: var(--t-china); }
 
 /* ---------- date scrubber (wide screens with a mouse, list view only) ---------- */
-.scrub { display: none; position: fixed; z-index: 4; top: calc(env(safe-area-inset-top, 0px) + var(--bar-h) + 28px); bottom: 32px; left: max(10px, calc((100vw - 1120px) / 2 - 80px)); width: 62px; user-select: none; -webkit-user-select: none; touch-action: none; }
-@media (min-width: 1260px) and (hover: hover) and (pointer: fine) {
+.scrub { display: none; position: fixed; z-index: 4; top: calc(env(safe-area-inset-top, 0px) + var(--bar-h) + 28px); bottom: 32px; left: max(8px, calc((100vw - 1120px) / 2 - 80px)); width: 62px; user-select: none; -webkit-user-select: none; touch-action: none; }
+@media (min-width: 1024px) and (hover: hover) and (pointer: fine) {
   body[data-view="list"] .scrub:not([hidden]) { display: block; }
+  /* On narrower desktops, keep a gutter on the left so the scrubber never covers the page. Matches the normal margin from 1260px up. */
+  .wrap { padding-left: max(20px, calc(90px - max(0px, (100vw - 1120px) / 2))); }
 }
 .scrub-hit { position: absolute; inset: -8px 0; cursor: pointer; }
 .scrub-track { position: absolute; top: 8px; bottom: 8px; right: 14px; width: 2px; border-radius: 2px; background: var(--line); }
@@ -1643,7 +1645,7 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
   var listDays = [];
   var scrub = document.getElementById("scrub"), scrubHit = document.getElementById("scrub-hit");
   var scrubMarks = document.getElementById("scrub-marks"), scrubThumb = document.getElementById("scrub-thumb"), scrubTip = document.getElementById("scrub-tip");
-  var wideQ = window.matchMedia ? window.matchMedia("(min-width: 1260px) and (hover: hover) and (pointer: fine)") : null;
+  var wideQ = window.matchMedia ? window.matchMedia("(min-width: 1024px) and (hover: hover) and (pointer: fine)") : null;
   var scrubRange = { a: 0, span: 1 }, scrubIdx = 0, scrubbing = false, scrubFrame = null;
   function dayNum(s) { return Math.round(asDate(s).getTime() / 86400000); }
   function scrubOn() { return state.view === "list" && listDays.length > 0 && !!(wideQ && wideQ.matches); }
