@@ -193,6 +193,7 @@ h2.section { font-stretch: 70%; font-weight: 700; font-size: 1.6rem; margin: 0 0
 .note-more summary { cursor: pointer; list-style: none; display: flex; gap: 8px; align-items: flex-start; font-size: var(--fs-small); color: var(--muted); }
 .note-more summary::-webkit-details-marker { display: none; }
 .note-more summary svg { flex: 0 0 auto; width: 15px; height: 15px; margin-top: 1px; }
+.note-more summary b { font-weight: 700; margin-right: 6px; }
 .note-more summary .more-hint { text-decoration: underline; text-underline-offset: 2px; }
 .note-more ul { margin: 4px 0 0 23px; padding: 0; font-size: var(--fs-small); color: var(--muted); }
 .more summary .bars { width: 15px; height: 15px; vertical-align: -3px; margin-right: 6px; }
@@ -385,6 +386,25 @@ body[data-view="exhibitions"] #filters-panel, body[data-view="exhibitions"] #act
 .tone-soon { --tone: var(--t-econ); }
 .tone-open { --tone: var(--t-china); }
 
+/* ---------- date scrubber (wide screens with a mouse, list view only) ---------- */
+.scrub { display: none; position: fixed; z-index: 4; top: calc(env(safe-area-inset-top, 0px) + var(--bar-h) + 28px); bottom: 32px; left: max(10px, calc((100vw - 1120px) / 2 - 80px)); width: 62px; user-select: none; -webkit-user-select: none; touch-action: none; }
+@media (min-width: 1260px) and (hover: hover) and (pointer: fine) {
+  body[data-view="list"] .scrub:not([hidden]) { display: block; }
+}
+.scrub-hit { position: absolute; inset: -8px 0; cursor: pointer; }
+.scrub-track { position: absolute; top: 8px; bottom: 8px; right: 14px; width: 2px; border-radius: 2px; background: var(--line); }
+.scrub-marks { position: absolute; top: 8px; bottom: 8px; left: 0; right: 0; pointer-events: none; }
+.scrub-month { position: absolute; right: 26px; transform: translateY(-50%); font-size: var(--fs-small); font-weight: 700; font-stretch: 75%; color: var(--muted); white-space: nowrap; }
+.scrub-mtick { position: absolute; right: 9px; width: 12px; height: 2px; margin-top: -1px; background: var(--faint); border-radius: 1px; }
+.scrub-day { position: absolute; right: 12px; width: 6px; height: 2px; margin-top: -1px; background: var(--faint); border-radius: 1px; opacity: 0.8; }
+.scrub-day.must { right: 11px; width: 8px; height: 8px; margin-top: -4px; border-radius: 50%; background: var(--accent); opacity: 1; }
+.scrub-thumb { position: absolute; right: 6px; width: 18px; height: 18px; margin-top: -9px; border-radius: 50%; background: var(--ink); border: 3px solid var(--bg); box-shadow: 0 0 0 1px var(--faint); cursor: grab; }
+.scrub-thumb:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.scrub.dragging .scrub-thumb, .scrub.dragging .scrub-hit { cursor: grabbing; }
+.scrub-tip { position: absolute; left: calc(100% + 4px); transform: translateY(-50%); padding: 4px 9px; border-radius: 6px; background: var(--ink); color: var(--bg); font-size: var(--fs-small); font-weight: 700; white-space: nowrap; pointer-events: none; opacity: 0; transition: opacity 0.12s ease; }
+.scrub.active .scrub-tip { opacity: 1; }
+@media (prefers-reduced-motion: reduce) { .scrub-tip { transition: none; } }
+
 /* ---------- floating button ---------- */
 .today-btn { position: fixed; right: max(16px, env(safe-area-inset-right, 0px)); bottom: calc(16px + env(safe-area-inset-bottom, 0px)); z-index: 7; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25); }
 
@@ -501,6 +521,11 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
 </main>
 
 <button class="ctl today-btn" id="today-btn" type="button" hidden>Back to today</button>
+<div class="scrub" id="scrub" hidden>
+  <div class="scrub-hit" id="scrub-hit"><div class="scrub-track"></div><div class="scrub-marks" id="scrub-marks"></div></div>
+  <div class="scrub-thumb" id="scrub-thumb" role="slider" tabindex="0" aria-orientation="vertical" aria-label="Jump to a date"></div>
+  <div class="scrub-tip" id="scrub-tip" aria-hidden="true"></div>
+</div>
 
 <dialog class="howto" id="howto" aria-labelledby="howto-title">
   <div class="howto-head">
@@ -1051,10 +1076,12 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
     list.sort(function (a, b) { return a.date.localeCompare(b.date) || byTime(a, b); });
     monthNav.textContent = "";
     todayAnchor = null;
+    listDays = [];
     if (!list.length) { box.appendChild(el("p", "empty", "No upcoming events match these filters. Try a lower score or reset the filters.")); monthNav.hidden = true; return; }
 
     var groups = {};
     list.forEach(function (e) { var d = e.date < t ? t : e.date; (groups[d] = groups[d] || []).push(e); });
+    listDays = Object.keys(groups).sort().map(function (d) { return { date: d, count: groups[d].length, must: groups[d].some(isMust) }; });
     var byMonth = {};
     Object.keys(groups).sort().forEach(function (d) { (byMonth[monthKey(d)] = byMonth[monthKey(d)] || []).push(d); });
     var limit = nextMonthKey(monthKey(t));
@@ -1577,6 +1604,7 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
       Array.prototype.forEach.call(monthNav.children, function (b) {
         if (b.dataset.month === active) b.setAttribute("aria-current", "true"); else b.removeAttribute("aria-current");
       });
+      syncScrubFromScroll(barBottom);
       if (todayAnchor) {
         var r = todayAnchor.getBoundingClientRect();
         todayBtn.hidden = !(r.bottom < barBottom || r.top > window.innerHeight);
@@ -1610,6 +1638,139 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
     else onScroll();
     todayBtn.textContent = state.view === "week" ? "Back to this week" : state.view === "month" ? "Back to this month" : "Back to today";
   }
+
+  /* ---------- date scrubber ---------- */
+  var listDays = [];
+  var scrub = document.getElementById("scrub"), scrubHit = document.getElementById("scrub-hit");
+  var scrubMarks = document.getElementById("scrub-marks"), scrubThumb = document.getElementById("scrub-thumb"), scrubTip = document.getElementById("scrub-tip");
+  var wideQ = window.matchMedia ? window.matchMedia("(min-width: 1260px) and (hover: hover) and (pointer: fine)") : null;
+  var scrubRange = { a: 0, span: 1 }, scrubIdx = 0, scrubbing = false, scrubFrame = null;
+  function dayNum(s) { return Math.round(asDate(s).getTime() / 86400000); }
+  function scrubOn() { return state.view === "list" && listDays.length > 0 && !!(wideQ && wideQ.matches); }
+  function fracOf(date) { return (dayNum(date) - scrubRange.a) / scrubRange.span; }
+  function dayLabel(d) { return fmt(d.date, { weekday: "short", day: "numeric", month: "short" }) + ", " + d.count + (d.count === 1 ? " event" : " events") + (d.must ? ", must-go" : ""); }
+  function buildScrubber() {
+    if (!scrubOn()) { scrub.hidden = true; return; }
+    scrub.hidden = false;
+    scrubMarks.textContent = "";
+    var a = dayNum(listDays[0].date), z = dayNum(listDays[listDays.length - 1].date);
+    scrubRange = { a: a, span: Math.max(1, z - a) };
+    var seen = {};
+    listDays.forEach(function (d) {
+      var m = monthKey(d.date);
+      if (!seen[m]) {
+        seen[m] = true;
+        var f = Math.max(0, fracOf(m + "-01")) * 100;
+        var lab = el("span", "scrub-month", fmt(m + "-01", { month: "short" })); lab.style.top = f + "%"; scrubMarks.appendChild(lab);
+        var tk = el("span", "scrub-mtick"); tk.style.top = f + "%"; scrubMarks.appendChild(tk);
+      }
+      var mk = el("span", "scrub-day" + (d.must ? " must" : "")); mk.style.top = (fracOf(d.date) * 100) + "%"; scrubMarks.appendChild(mk);
+    });
+    scrubThumb.setAttribute("aria-valuemin", "0");
+    scrubThumb.setAttribute("aria-valuemax", String(listDays.length - 1));
+    placeThumb(Math.min(scrubIdx, listDays.length - 1));
+  }
+  function placeThumb(i) {
+    scrubIdx = Math.max(0, Math.min(listDays.length - 1, i));
+    var d = listDays[scrubIdx]; if (!d) return;
+    var pct = "calc(8px + (100% - 16px) * " + fracOf(d.date).toFixed(4) + ")";
+    scrubThumb.style.top = pct; scrubTip.style.top = pct;
+    scrubTip.textContent = dayLabel(d);
+    scrubThumb.setAttribute("aria-valuenow", String(scrubIdx));
+    scrubThumb.setAttribute("aria-valuetext", dayLabel(d));
+  }
+  function nearestIdx(frac) {
+    var target = scrubRange.a + frac * scrubRange.span, best = 0, bd = Infinity;
+    listDays.forEach(function (d, i) { var x = Math.abs(dayNum(d.date) - target); if (x < bd) { bd = x; best = i; } });
+    return best;
+  }
+  function scrollToNode(n) {
+    if (!n) return;
+    var y = n.getBoundingClientRect().top + (window.pageYOffset || 0) - (bar.offsetHeight + 12);
+    window.scrollTo(0, Math.max(0, y));
+  }
+  function jumpToIdx(i, final) {
+    var d = listDays[i]; if (!d) return;
+    var m = monthKey(d.date);
+    if (state.collapsed.has(m)) {
+      if (!final) { scrollToNode(document.getElementById("m-" + m)); return; }
+      state.collapsed.delete(m); render();
+    }
+    scrollToNode(document.getElementById("d-" + d.date) || document.getElementById("m-" + m));
+    placeThumb(i);
+  }
+  function fracFromY(clientY) {
+    var r = scrubHit.getBoundingClientRect(), top = r.top + 16, h = Math.max(1, r.height - 32);
+    return Math.max(0, Math.min(1, (clientY - top) / h));
+  }
+  function dragTo(clientY, final) {
+    var i = nearestIdx(fracFromY(clientY));
+    placeThumb(i);
+    if (final) { jumpToIdx(i, true); return; }
+    if (scrubFrame) return;
+    scrubFrame = requestAnimationFrame(function () { scrubFrame = null; jumpToIdx(scrubIdx, false); });
+  }
+  function previewAt(clientY) {
+    var d = listDays[nearestIdx(fracFromY(clientY))]; if (!d) return;
+    var pct = "calc(8px + (100% - 16px) * " + fracOf(d.date).toFixed(4) + ")";
+    scrubTip.style.top = pct; scrubTip.textContent = dayLabel(d);
+    scrub.classList.add("active");
+  }
+  function startDrag(ev) {
+    if (ev.button !== undefined && ev.button !== 0) return;
+    ev.preventDefault();
+    scrubbing = true; scrub.classList.add("dragging", "active");
+    if (scrub.setPointerCapture && ev.pointerId !== undefined) { try { scrub.setPointerCapture(ev.pointerId); } catch (err) {} }
+    dragTo(ev.clientY, false);
+  }
+  scrubHit.addEventListener("pointerdown", startDrag);
+  scrubThumb.addEventListener("pointerdown", startDrag);
+  scrub.addEventListener("pointermove", function (ev) { if (scrubbing) dragTo(ev.clientY, false); else previewAt(ev.clientY); });
+  scrub.addEventListener("pointerup", function (ev) {
+    if (!scrubbing) return;
+    scrubbing = false; scrub.classList.remove("dragging");
+    dragTo(ev.clientY, true);
+  });
+  scrub.addEventListener("pointercancel", function () { scrubbing = false; scrub.classList.remove("dragging", "active"); });
+  scrub.addEventListener("pointerleave", function () {
+    if (scrubbing || document.activeElement === scrubThumb) return;
+    scrub.classList.remove("active"); placeThumb(scrubIdx);
+  });
+  scrubThumb.addEventListener("focus", function () { scrub.classList.add("active"); });
+  scrubThumb.addEventListener("blur", function () { if (!scrubbing) scrub.classList.remove("active"); });
+  scrubThumb.addEventListener("keydown", function (ev) {
+    var i = scrubIdx, cur = listDays[i]; if (!cur) return;
+    var m = monthKey(cur.date), k = ev.key;
+    if (k === "ArrowDown" || k === "ArrowRight") i++;
+    else if (k === "ArrowUp" || k === "ArrowLeft") i--;
+    else if (k === "PageDown") { while (i < listDays.length - 1 && monthKey(listDays[i].date) === m) i++; }
+    else if (k === "PageUp") {
+      var j = i; while (j > 0 && monthKey(listDays[j].date) === m) j--;
+      var pm = monthKey(listDays[j].date); while (j > 0 && monthKey(listDays[j - 1].date) === pm) j--;
+      i = monthKey(listDays[i].date) === m && j < i ? j : 0;
+    }
+    else if (k === "Home") i = 0;
+    else if (k === "End") i = listDays.length - 1;
+    else return;
+    ev.preventDefault();
+    i = Math.max(0, Math.min(listDays.length - 1, i));
+    placeThumb(i); jumpToIdx(i, true); scrubThumb.focus();
+  });
+  function syncScrubFromScroll(barBottom) {
+    if (scrubbing || scrub.hidden || !listDays.length) return;
+    var line = barBottom + 24, found = null;
+    Array.prototype.forEach.call(document.querySelectorAll("#view-list .month"), function (sec) {
+      if (sec.getBoundingClientRect().top > line) return;
+      var mk = sec.dataset.month;
+      if (state.collapsed.has(mk)) { found = listDays.filter(function (d) { return monthKey(d.date) === mk; })[0] || found; return; }
+      Array.prototype.forEach.call(sec.querySelectorAll(".day"), function (ds) {
+        if (ds.getBoundingClientRect().top <= line) { var id = ds.id.slice(2); found = listDays.filter(function (d) { return d.date === id; })[0] || found; }
+      });
+    });
+    var i = found ? listDays.indexOf(found) : 0;
+    if (i !== scrubIdx || !scrubThumb.style.top) placeThumb(i);
+  }
+  if (wideQ && wideQ.addEventListener) wideQ.addEventListener("change", function () { buildScrubber(); });
 
   /* ---------- scoring help dialog ---------- */
   var howto = document.getElementById("howto");
@@ -1702,6 +1863,8 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
     else if (state.view === "exhibitions") renderExhibitions(box);
     else renderList(box, visible);
     syncBar();
+    if (state.view !== "list") listDays = [];
+    buildScrubber();
     syncTodayBtn();
   }
   function focusCard() {
