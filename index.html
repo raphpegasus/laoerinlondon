@@ -1385,8 +1385,17 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
     var evs = visible.filter(function (e) { return !isExhibition(e) && e.date <= days[6] && endOf(e) >= days[0]; });
     var perDay = days.map(function (d) { return evs.filter(function (e) { return covers(e, d); }).sort(byTime); });
 
-    if (state.weekMode === "agenda") renderAgenda(box, days, perDay);
-    else renderWeekGrid(box, days, perDay);
+    /* Weekdays always show; Saturday and Sunday only when something is on (with the current filters). */
+    var show = days.map(function (d, i) { return i < 5 || perDay[i].length > 0; });
+    var vDays = days.filter(function (d, i) { return show[i]; });
+    var vPer = perDay.filter(function (p, i) { return show[i]; });
+    var hiddenDays = days.filter(function (d, i) { return !show[i]; });
+    if (state.weekMode === "agenda") renderAgenda(box, vDays, vPer);
+    else renderWeekGrid(box, vDays, vPer);
+    if (hiddenDays.length) {
+      box.appendChild(el("p", "hint", (hiddenDays.length === 2 ? "Weekend hidden: nothing on " : "Hidden: nothing on ") +
+        hiddenDays.map(function (d) { return fmt(d, { weekday: "short", day: "numeric" }); }).join(" or ") + " with these filters."));
+    }
 
     if (!evs.length) box.appendChild(el("p", "empty", "Nothing this week with these filters. Try the next week or a lower score."));
     if (state.weekMode === "grid") {
@@ -1407,6 +1416,8 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
     var t = today();
     var scroll = el("div", "scroll");
     var g = el("div", "wk");
+    g.style.gridTemplateColumns = "64px repeat(" + days.length + ", minmax(116px, 1fr))";
+    g.style.minWidth = (64 + days.length * 116) + "px";
     g.appendChild(el("div", "wk-corner"));
     days.forEach(function (d, i) {
       var h = el("div", "wk-h" + (d === t ? " is-today" : ""));
