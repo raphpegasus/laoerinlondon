@@ -160,6 +160,7 @@
    "host": "Royal Academy",
    "hostType": "Museum & gallery",
    "kind": "exhibition",
+   "notes": "",
    "online": false,
    "open": [],
    "org": "Royal Academy of Arts",
@@ -221,6 +222,7 @@
    "host": "Tate Britain",
    "hostType": "Museum & gallery",
    "kind": "exhibition",
+   "notes": "",
    "online": false,
    "open": [],
    "org": "Tate Britain",
@@ -255,6 +257,7 @@
    "org": "LSE Library",
    "provisional": false,
    "score": 2,
+   "scoreNote": "",
    "scoreParts": {
     "base": 1,
     "rarity": 0,
@@ -356,6 +359,37 @@
    "verified": "2026-12-15"
   },
   {
+   "id": "exh_royal-academy-peggy-guggenheim",
+   "access": "Tickets £17; open until 21:00 on Fridays and Saturdays; closed Mondays",
+   "date": "2026-11-21",
+   "domains": [
+    "History & exhibitions"
+   ],
+   "endDate": "2027-03-14",
+   "format": "Modern art and the collector’s London gallery",
+   "host": "Royal Academy",
+   "hostType": "Museum & gallery",
+   "kind": "exhibition",
+   "notes": "",
+   "online": false,
+   "open": [],
+   "org": "Royal Academy of Arts",
+   "paid": true,
+   "provisional": false,
+   "score": 4,
+   "scoreNote": "Rarity: major temporary show.",
+   "scoreParts": {
+    "base": 1,
+    "rarity": 1,
+    "significance": 2
+   },
+   "title": "Peggy Guggenheim in London",
+   "type": "Exhibition",
+   "url": "https://www.royalacademy.org.uk/exhibition/peggy-guggenheim-in-london",
+   "venue": "Sackler Wing, Royal Academy, Burlington House",
+   "verified": "2026-12-24"
+  },
+  {
    "id": "exh_national-gallery-van-eyck-portraits",
    "access": "£18 incl. audio guide; concessions £13; under-18s free; timed entry, book ahead. Pay what you wish on Friday evenings (slots 17:30–19:45, 11 Dec–26 Mar)",
    "date": "2026-11-21",
@@ -384,36 +418,6 @@
    "url": "https://www.nationalgallery.org.uk/exhibitions/van-eyck-the-portraits",
    "venue": "Ground Floor Galleries, National Gallery, Trafalgar Square",
    "verified": "2026-12-15"
-  },
-  {
-   "id": "exh_royal-academy-peggy-guggenheim",
-   "access": "Tickets £17; open until 21:00 on Fridays and Saturdays; closed Mondays",
-   "date": "2026-11-21",
-   "domains": [
-    "History & exhibitions"
-   ],
-   "endDate": "2027-03-14",
-   "format": "Modern art and the collector’s London gallery",
-   "host": "Royal Academy",
-   "hostType": "Museum & gallery",
-   "kind": "exhibition",
-   "online": false,
-   "open": [],
-   "org": "Royal Academy of Arts",
-   "paid": true,
-   "provisional": false,
-   "score": 4,
-   "scoreNote": "Rarity: major temporary show.",
-   "scoreParts": {
-    "base": 1,
-    "rarity": 1,
-    "significance": 2
-   },
-   "title": "Peggy Guggenheim in London",
-   "type": "Exhibition",
-   "url": "https://www.royalacademy.org.uk/exhibition/peggy-guggenheim-in-london",
-   "venue": "Sackler Wing, Royal Academy, Burlington House",
-   "verified": "2026-12-24"
   },
   {
    "id": "exh_london-museum-smithfield",
@@ -463,6 +467,7 @@
    "org": "LSE Hayek Programme / STICERD",
    "provisional": false,
    "score": 3,
+   "scoreNote": "",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
@@ -496,6 +501,7 @@
    "org": "SOAS (Tony Allan Society and SOAS Middle East Institute)",
    "provisional": true,
    "score": 1,
+   "scoreNote": "",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
@@ -529,6 +535,7 @@
    "org": "King’s College London",
    "provisional": true,
    "score": 1,
+   "scoreNote": "",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
@@ -623,6 +630,7 @@
    "org": "Think Labour",
    "provisional": true,
    "score": 1,
+   "scoreNote": "",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
@@ -914,13 +922,13 @@
    ],
    "org": "Resolution Foundation",
    "provisional": false,
-   "score": 5,
-   "scoreNote": "Rescored: David Gauke (former Cabinet minister). Rarity: annual New Year Outlook.",
+   "score": 4,
+   "scoreNote": "Stature: David Gauke, former Justice Secretary (not one of the top cabinet jobs, so 2). Rarity: annual New Year Outlook.",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
     "rarity": 1,
-    "stature": 3
+    "stature": 2
    },
    "speakers": "David Gauke (former Justice Secretary), Greg Thwaites (Resolution Foundation); chair Ruth Curtice; further speakers TBC",
    "start": "09:30",
@@ -951,6 +959,7 @@
    "org": "Institute for Fiscal Studies",
    "provisional": true,
    "score": 1,
+   "scoreNote": "",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
@@ -983,13 +992,13 @@
    "org": "Irish Cultural Centre Hammersmith",
    "paid": true,
    "provisional": false,
-   "score": 4,
-   "scoreNote": "Stature: former minister, Labour peer and Kindertransport refugee.",
+   "score": 3,
+   "scoreNote": "Stature: Lord Dubs, former minister, Labour peer and Kindertransport refugee.",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
     "rarity": 0,
-    "stature": 3
+    "stature": 2
    },
    "speakers": "Lord Alf Dubs, interviewed by Anne Flaherty (journalist)",
    "start": "20:00",
@@ -1246,6 +1255,7 @@
    "host": "Gresham College",
    "hostType": "Talks series",
    "kind": "event",
+   "notes": "",
    "online": false,
    "open": [],
    "org": "Gresham College",
@@ -1313,6 +1323,7 @@
    "host": "ICA",
    "hostType": "Other venue",
    "kind": "event",
+   "notes": "",
    "online": false,
    "open": [
     "price"
@@ -1588,6 +1599,7 @@
    "host": "LSE",
    "hostType": "University",
    "kind": "event",
+   "notes": "",
    "open": [],
    "org": "LSE Contemporary Turkish Studies",
    "provisional": false,
@@ -1670,38 +1682,38 @@
    "venue": "Chatham House, 10 St James’s Square, and online"
   },
   {
-   "id": "2027-01-14_lse-berman-deaths-international-law",
+   "id": "2027-01-14_ras-khutba-scrolls-maritime-southeast-asia",
+   "access": "Free and open to all; register to join on Zoom",
    "date": "2027-01-14",
    "domains": [
-    "Law & human rights",
-    "Geopolitics"
+    "Asia-Pacific",
+    "History & exhibitions"
    ],
-   "end": "19:45",
-   "format": "Public lecture",
-   "host": "LSE",
-   "hostType": "University",
+   "end": "20:00",
+   "format": "Lecture with reception",
+   "host": "Royal Asiatic Society",
+   "hostType": "Learned society",
    "kind": "event",
+   "notes": "Speaker and time confirmed on the RAS page on 16 Dec.",
    "online": false,
-   "open": [
-    "access"
-   ],
-   "org": "LSE Law School",
+   "open": [],
+   "org": "Royal Asiatic Society (Maritime Asia series)",
    "provisional": false,
    "score": 2,
-   "scoreNote": "Stature: established international law scholar.",
+   "scoreNote": "Up close: small lecture room with reception (inferred). Stature: early-career researcher.",
    "scoreParts": {
     "base": 1,
-    "intimacy": 0,
+    "intimacy": 1,
     "rarity": 0,
-    "stature": 1
+    "stature": 0
    },
-   "speakers": "Nathaniel Berman",
+   "speakers": "Jessica Rahardjo (SOAS; Khalili Research Centre, Oxford)",
    "start": "18:30",
-   "title": "“When a Conversation is Almost A Crime”: The Countless Deaths of International Law",
+   "title": "Beyond the codex: The materiality of sermon (khutba) scrolls in maritime Southeast Asia",
    "type": "Talk",
-   "url": "https://www.lse.ac.uk/law/events/public/when-a-conversation-is-almost-a-crime-the-countless-deaths-of-international-law",
-   "venue": "MAR.2.04, Marshall Building, LSE",
-   "verified": "2026-12-24"
+   "url": "https://royalasiaticsociety.org/lectures-event/beyond-the-codex-the-materiality-of-sermon-khu%e1%b9%adba-scrolls-in-maritime-southeast-asia/",
+   "venue": "RAS Lecture Theatre, 14 Stephenson Way",
+   "verified": "2026-12-16"
   },
   {
    "id": "2027-01-14_lse-martin-lewis-causes-of-things",
@@ -1739,38 +1751,38 @@
    "verified": "2026-12-24"
   },
   {
-   "id": "2027-01-14_ras-khutba-scrolls-maritime-southeast-asia",
-   "access": "Free and open to all; register to join on Zoom",
+   "id": "2027-01-14_lse-berman-deaths-international-law",
    "date": "2027-01-14",
    "domains": [
-    "Asia-Pacific",
-    "History & exhibitions"
+    "Law & human rights",
+    "Geopolitics"
    ],
-   "end": "20:00",
-   "format": "Lecture with reception",
-   "host": "Royal Asiatic Society",
-   "hostType": "Learned society",
+   "end": "19:45",
+   "format": "Public lecture",
+   "host": "LSE",
+   "hostType": "University",
    "kind": "event",
-   "notes": "Speaker and time confirmed on the RAS page on 16 Dec.",
    "online": false,
-   "open": [],
-   "org": "Royal Asiatic Society (Maritime Asia series)",
+   "open": [
+    "access"
+   ],
+   "org": "LSE Law School",
    "provisional": false,
    "score": 2,
-   "scoreNote": "Up close: small lecture room with reception (inferred). Stature: early-career researcher.",
+   "scoreNote": "Stature: established international law scholar.",
    "scoreParts": {
     "base": 1,
-    "intimacy": 1,
+    "intimacy": 0,
     "rarity": 0,
-    "stature": 0
+    "stature": 1
    },
-   "speakers": "Jessica Rahardjo (SOAS; Khalili Research Centre, Oxford)",
+   "speakers": "Nathaniel Berman",
    "start": "18:30",
-   "title": "Beyond the codex: The materiality of sermon (khutba) scrolls in maritime Southeast Asia",
+   "title": "“When a Conversation is Almost A Crime”: The Countless Deaths of International Law",
    "type": "Talk",
-   "url": "https://royalasiaticsociety.org/lectures-event/beyond-the-codex-the-materiality-of-sermon-khu%e1%b9%adba-scrolls-in-maritime-southeast-asia/",
-   "venue": "RAS Lecture Theatre, 14 Stephenson Way",
-   "verified": "2026-12-16"
+   "url": "https://www.lse.ac.uk/law/events/public/when-a-conversation-is-almost-a-crime-the-countless-deaths-of-international-law",
+   "venue": "MAR.2.04, Marshall Building, LSE",
+   "verified": "2026-12-24"
   },
   {
    "id": "2027-01-14_treadwells-mystery-traditions-greece",
@@ -1828,6 +1840,7 @@
    "org": "King’s College London",
    "provisional": true,
    "score": 1,
+   "scoreNote": "",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
@@ -1860,6 +1873,7 @@
    "org": "Resolution Foundation",
    "provisional": true,
    "score": 1,
+   "scoreNote": "",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
@@ -1892,6 +1906,7 @@
    "org": "SOAS Gallery",
    "provisional": false,
    "score": 2,
+   "scoreNote": "",
    "scoreParts": {
     "base": 1,
     "rarity": 0,
@@ -1958,6 +1973,7 @@
    "org": "King’s College London, Jean Monnet Centre of Excellence",
    "provisional": true,
    "score": 1,
+   "scoreNote": "",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
@@ -2059,6 +2075,7 @@
    "org": "SOAS",
    "provisional": false,
    "score": 2,
+   "scoreNote": "",
    "scoreParts": {
     "base": 1,
     "rarity": 0,
@@ -2190,6 +2207,7 @@
    "org": "King’s College London, Arts & Humanities",
    "provisional": true,
    "score": 1,
+   "scoreNote": "",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
@@ -2238,6 +2256,41 @@
    "verified": "2026-12-16"
   },
   {
+   "id": "2027-01-18_soas-dld-green-industrialisation-africa",
+   "access": "Reserve a spot via Eventbrite; in person only; price not shown",
+   "date": "2027-01-18",
+   "domains": [
+    "Dev Econ & Econ History"
+   ],
+   "end": "19:45",
+   "format": "High-level panel dialogue marking a book launch",
+   "host": "SOAS",
+   "hostType": "University",
+   "kind": "event",
+   "notes": "Speakers confirmed on the SOAS page on 16 Dec.",
+   "online": false,
+   "open": [
+    "price"
+   ],
+   "org": "SOAS",
+   "provisional": false,
+   "score": 4,
+   "scoreNote": "Stature: Ha-Joon Chang, leading development economist. Rarity: annual DLD High-Level Dialogue and launch of Oqubay’s Greening African Economic Development.",
+   "scoreParts": {
+    "base": 1,
+    "intimacy": 0,
+    "rarity": 1,
+    "stature": 2
+   },
+   "speakers": "Arkebe Oqubay (SOAS), Leslie Maasdorp (British International Investment), Fiona Tregenna (UNU-MERIT), Ha-Joon Chang (SOAS); chair Christopher Cramer (SOAS DLD)",
+   "start": "18:30",
+   "title": "SOAS DLD High-Level Dialogue 2027: Green Industrialisation in Africa",
+   "type": "Talk",
+   "url": "https://www.soas.ac.uk/about/event/soas-dld-high-level-dialogue-2027-green-industrialisation-africa",
+   "venue": "SOAS Gallery Lecture Theatre, 10 Thornhaugh Street (in person only)",
+   "verified": "2026-12-16"
+  },
+  {
    "id": "2027-01-18_lse-six-challenges-inequality",
    "access": "Free, ticketed",
    "date": "2027-01-18",
@@ -2271,41 +2324,6 @@
    "verified": "2026-12-24"
   },
   {
-   "id": "2027-01-18_soas-dld-green-industrialisation-africa",
-   "access": "Reserve a spot via Eventbrite; in person only; price not shown",
-   "date": "2027-01-18",
-   "domains": [
-    "Dev Econ & Econ History"
-   ],
-   "end": "19:45",
-   "format": "High-level panel dialogue marking a book launch",
-   "host": "SOAS",
-   "hostType": "University",
-   "kind": "event",
-   "notes": "Speakers confirmed on the SOAS page on 16 Dec.",
-   "online": false,
-   "open": [
-    "price"
-   ],
-   "org": "SOAS",
-   "provisional": false,
-   "score": 5,
-   "scoreNote": "Stature: Ha-Joon Chang. Rarity: annual DLD High-Level Dialogue and launch of Oqubay’s Greening African Economic Development.",
-   "scoreParts": {
-    "base": 1,
-    "intimacy": 0,
-    "rarity": 1,
-    "stature": 3
-   },
-   "speakers": "Arkebe Oqubay (SOAS), Leslie Maasdorp (British International Investment), Fiona Tregenna (UNU-MERIT), Ha-Joon Chang (SOAS); chair Christopher Cramer (SOAS DLD)",
-   "start": "18:30",
-   "title": "SOAS DLD High-Level Dialogue 2027: Green Industrialisation in Africa",
-   "type": "Talk",
-   "url": "https://www.soas.ac.uk/about/event/soas-dld-high-level-dialogue-2027-green-industrialisation-africa",
-   "venue": "SOAS Gallery Lecture Theatre, 10 Thornhaugh Street (in person only)",
-   "verified": "2026-12-16"
-  },
-  {
    "id": "2027-01-18_isq-frankopan-new-history-future",
    "access": "Paid, from about £30",
    "date": "2027-01-18",
@@ -2323,6 +2341,7 @@
    "paid": true,
    "provisional": false,
    "score": 4,
+   "scoreNote": "",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
@@ -2390,6 +2409,7 @@
    "org": "King’s College London",
    "provisional": true,
    "score": 1,
+   "scoreNote": "",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
@@ -2422,6 +2442,7 @@
    "org": "SOAS Centre of Southeast Asian Studies",
    "provisional": true,
    "score": 1,
+   "scoreNote": "",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
@@ -2523,6 +2544,7 @@
    "org": "SOAS",
    "provisional": false,
    "score": 2,
+   "scoreNote": "",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
@@ -2537,38 +2559,35 @@
    "venue": "SOAS Gallery Lecture Theatre, SOAS Gallery"
   },
   {
-   "id": "2027-01-20_lse-bates-uk-strategy-global-economic-order",
-   "access": "Free, ticketed",
+   "id": "2027-01-20_rsaa-howell-axis-of-upheaval-online",
+   "access": "Online",
    "date": "2027-01-20",
    "domains": [
     "Geopolitics",
-    "Dev Econ & Econ History"
+    "Asia-Pacific"
    ],
-   "end": "20:00",
-   "format": "Talk on a refreshed UK strategy for the changing global economic order",
-   "host": "LSE",
-   "hostType": "University",
+   "format": "Book talk",
+   "host": "Royal Society for Asian Affairs",
+   "hostType": "Learned society",
    "kind": "event",
-   "open": [
-    "venue"
-   ],
-   "org": "LSE School of Public Policy and Huth Initiative for a New Political Economy",
+   "online": true,
+   "open": [],
+   "org": "Royal Society for Asian Affairs",
    "provisional": false,
-   "score": 3,
-   "scoreNote": "Stature: former FCDO Director General (China and Indo-Pacific; then Economics, Climate and Global Issues), Heywood Fellow 2025–26. No rarity point: she has presented this work at several venues.",
+   "score": 1,
+   "scoreNote": "Online only, so no in-person point.",
    "scoreParts": {
-    "base": 1,
+    "base": 0,
     "intimacy": 0,
     "rarity": 0,
-    "stature": 2
+    "stature": 1
    },
-   "speakers": "Jenny Bates (former FCDO Director General; Heywood Fellow 2025–26)",
+   "speakers": "Dr Edward Howell",
    "start": "18:30",
-   "title": "Navigating the changing global economic order: a refreshed UK strategy",
-   "type": "Talk",
-   "url": "https://www.lse.ac.uk/school-of-public-policy/events/2026-27/navigating-the-changing-global-economic-order-a-refreshed-uk-strategy",
-   "venue": "LSE campus (venue to ticketholders)",
-   "verified": "2026-12-24"
+   "title": "A New Axis of Upheaval: North Korea, Russia, China, Iran",
+   "type": "Book launch",
+   "url": "https://rsaa.org.uk/?p=32447",
+   "venue": "Online"
   },
   {
    "id": "2027-01-20_lse-ir-centenary-opener",
@@ -2604,35 +2623,38 @@
    "verified": "2026-12-24"
   },
   {
-   "id": "2027-01-20_rsaa-howell-axis-of-upheaval-online",
-   "access": "Online",
+   "id": "2027-01-20_lse-bates-uk-strategy-global-economic-order",
+   "access": "Free, ticketed",
    "date": "2027-01-20",
    "domains": [
     "Geopolitics",
-    "Asia-Pacific"
+    "Dev Econ & Econ History"
    ],
-   "format": "Book talk",
-   "host": "Royal Society for Asian Affairs",
-   "hostType": "Learned society",
+   "end": "20:00",
+   "format": "Talk on a refreshed UK strategy for the changing global economic order",
+   "host": "LSE",
+   "hostType": "University",
    "kind": "event",
-   "online": true,
-   "open": [],
-   "org": "Royal Society for Asian Affairs",
+   "open": [
+    "venue"
+   ],
+   "org": "LSE School of Public Policy and Huth Initiative for a New Political Economy",
    "provisional": false,
-   "score": 1,
-   "scoreNote": "Online only, so no in-person point.",
+   "score": 3,
+   "scoreNote": "Stature: former FCDO Director General (China and Indo-Pacific; then Economics, Climate and Global Issues), Heywood Fellow 2025–26. No rarity point: she has presented this work at several venues.",
    "scoreParts": {
-    "base": 0,
+    "base": 1,
     "intimacy": 0,
     "rarity": 0,
-    "stature": 1
+    "stature": 2
    },
-   "speakers": "Dr Edward Howell",
+   "speakers": "Jenny Bates (former FCDO Director General; Heywood Fellow 2025–26)",
    "start": "18:30",
-   "title": "A New Axis of Upheaval: North Korea, Russia, China, Iran",
-   "type": "Book launch",
-   "url": "https://rsaa.org.uk/?p=32447",
-   "venue": "Online"
+   "title": "Navigating the changing global economic order: a refreshed UK strategy",
+   "type": "Talk",
+   "url": "https://www.lse.ac.uk/school-of-public-policy/events/2026-27/navigating-the-changing-global-economic-order-a-refreshed-uk-strategy",
+   "venue": "LSE campus (venue to ticketholders)",
+   "verified": "2026-12-24"
   },
   {
    "id": "2027-01-20_rip-waller-ai-agency",
@@ -2701,6 +2723,38 @@
    "verified": "2026-12-24"
   },
   {
+   "id": "2027-01-21_soas-indigenous-social-protection",
+   "date": "2027-01-21",
+   "domains": [
+    "Law & human rights"
+   ],
+   "host": "SOAS",
+   "hostType": "University",
+   "kind": "event",
+   "notes": "Link via aggregator. Speakers unknown = provisional.",
+   "online": false,
+   "open": [
+    "speakers",
+    "access"
+   ],
+   "org": "SOAS",
+   "provisional": true,
+   "score": 1,
+   "scoreNote": "",
+   "scoreParts": {
+    "base": 1,
+    "intimacy": 0,
+    "rarity": 0,
+    "stature": 0
+   },
+   "speakers": "Not yet listed",
+   "start": "17:00",
+   "title": "Indigenous Peoples’ right to social protection: Key Challenges and Emerging Approaches",
+   "type": "Talk",
+   "url": "https://interestingtalks.in/London/indigenous-peoples-right-to-social-protection-key-challenges-and-emerging-approaches-2027-01-21",
+   "venue": "Alumni Lecture Theatre, SOAS Senate House"
+  },
+  {
    "id": "2027-01-21_oxford-blavatnik-duque-latin-america",
    "city": "Oxford",
    "date": "2027-01-21",
@@ -2737,37 +2791,6 @@
    "verified": "2026-12-24"
   },
   {
-   "id": "2027-01-21_soas-indigenous-social-protection",
-   "date": "2027-01-21",
-   "domains": [
-    "Law & human rights"
-   ],
-   "host": "SOAS",
-   "hostType": "University",
-   "kind": "event",
-   "notes": "Link via aggregator. Speakers unknown = provisional.",
-   "online": false,
-   "open": [
-    "speakers",
-    "access"
-   ],
-   "org": "SOAS",
-   "provisional": true,
-   "score": 1,
-   "scoreParts": {
-    "base": 1,
-    "intimacy": 0,
-    "rarity": 0,
-    "stature": 0
-   },
-   "speakers": "Not yet listed",
-   "start": "17:00",
-   "title": "Indigenous Peoples’ right to social protection: Key Challenges and Emerging Approaches",
-   "type": "Talk",
-   "url": "https://interestingtalks.in/London/indigenous-peoples-right-to-social-protection-key-challenges-and-emerging-approaches-2027-01-21",
-   "venue": "Alumni Lecture Theatre, SOAS Senate House"
-  },
-  {
    "id": "2027-01-21_bank-of-england-museum-late",
    "access": "Free; booking recommended",
    "date": "2027-01-21",
@@ -2787,6 +2810,7 @@
    "org": "Bank of England Museum",
    "provisional": true,
    "score": 1,
+   "scoreNote": "",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
@@ -2856,6 +2880,7 @@
    "org": "LSE Centre for Macroeconomics",
    "provisional": false,
    "score": 2,
+   "scoreNote": "",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
@@ -3035,6 +3060,38 @@
    "venue": "Chatham House, 10 St James’s Square, and online"
   },
   {
+   "id": "2027-01-25_soas-magnus-peak-china",
+   "date": "2027-01-25",
+   "domains": [
+    "Asia-Pacific",
+    "Dev Econ & Econ History"
+   ],
+   "format": "Book talk",
+   "host": "SOAS",
+   "hostType": "University",
+   "kind": "event",
+   "notes": "Link via aggregator.",
+   "open": [
+    "access"
+   ],
+   "org": "SOAS China Institute",
+   "provisional": false,
+   "score": 3,
+   "scoreNote": "",
+   "scoreParts": {
+    "base": 1,
+    "intimacy": 0,
+    "rarity": 0,
+    "stature": 2
+   },
+   "speakers": "George Magnus",
+   "start": "17:00",
+   "title": "Peak China? The battle for global economic supremacy",
+   "type": "Book launch",
+   "url": "https://interestingtalks.in/London/peak-china-the-battle-for-global-economic-supremacy-2027-01-25",
+   "venue": "Room RG01, SOAS Main Building"
+  },
+  {
    "id": "2027-01-25_lse-seac-theologies-of-remembering",
    "date": "2027-01-25",
    "domains": [
@@ -3065,37 +3122,6 @@
    "type": "Book launch",
    "url": "https://www.lse.ac.uk/seac/events",
    "venue": "MAR.2.06, Marshall Building, LSE"
-  },
-  {
-   "id": "2027-01-25_soas-magnus-peak-china",
-   "date": "2027-01-25",
-   "domains": [
-    "Asia-Pacific",
-    "Dev Econ & Econ History"
-   ],
-   "format": "Book talk",
-   "host": "SOAS",
-   "hostType": "University",
-   "kind": "event",
-   "notes": "Link via aggregator.",
-   "open": [
-    "access"
-   ],
-   "org": "SOAS China Institute",
-   "provisional": false,
-   "score": 3,
-   "scoreParts": {
-    "base": 1,
-    "intimacy": 0,
-    "rarity": 0,
-    "stature": 2
-   },
-   "speakers": "George Magnus",
-   "start": "17:00",
-   "title": "Peak China? The battle for global economic supremacy",
-   "type": "Book launch",
-   "url": "https://interestingtalks.in/London/peak-china-the-battle-for-global-economic-supremacy-2027-01-25",
-   "venue": "Room RG01, SOAS Main Building"
   },
   {
    "id": "2027-01-25_ucl-long-first-world-war-greece",
@@ -3275,13 +3301,13 @@
    "open": [],
    "org": "LSE",
    "provisional": false,
-   "score": 5,
-   "scoreNote": "Rarity: Slaughter is US-based and rarely speaks in London.",
+   "score": 4,
+   "scoreNote": "Stature: Anne-Marie Slaughter, former US State Department policy chief, with Mary Kaldor. Rarity: Slaughter is US-based and rarely speaks in London.",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
     "rarity": 1,
-    "stature": 3
+    "stature": 2
    },
    "speakers": "Mary Kaldor, Anne-Marie Slaughter",
    "start": "18:30",
@@ -3308,13 +3334,13 @@
    "org": "5x15 at Conway Hall",
    "paid": true,
    "provisional": false,
-   "score": 4,
-   "scoreNote": "No rarity point: book-launch tour.",
+   "score": 3,
+   "scoreNote": "Stature: Rutger Bregman, bestselling author and 2025 Reith Lecturer. No rarity point: book-launch tour.",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
     "rarity": 0,
-    "stature": 3
+    "stature": 2
    },
    "speakers": "Rutger Bregman (2025 Reith Lecturer)",
    "start": "19:00",
@@ -3323,40 +3349,6 @@
    "url": "https://www.conwayhall.org.uk/whats-on/event/rutger-bregman-on-why-we-need-a-moral-revolution/",
    "venue": "Conway Hall, 25 Red Lion Square (doors 18:30)",
    "verified": "2026-12-15"
-  },
-  {
-   "id": "2027-01-26_soas-tim-lang-food-defence",
-   "access": "Check the SOAS page for registration",
-   "date": "2027-01-26",
-   "domains": [
-    "Geopolitics",
-    "Dev Econ & Econ History"
-   ],
-   "end": "21:00",
-   "format": "Annual distinguished lecture",
-   "host": "SOAS",
-   "hostType": "University",
-   "kind": "event",
-   "online": false,
-   "open": [
-    "access"
-   ],
-   "org": "SOAS Food Studies Centre (Annual Distinguished Lecture 2027)",
-   "provisional": false,
-   "score": 4,
-   "scoreNote": "Rarity: annual distinguished lecture.",
-   "scoreParts": {
-    "base": 1,
-    "intimacy": 0,
-    "rarity": 1,
-    "stature": 2
-   },
-   "speakers": "Prof Tim Lang (City St George’s)",
-   "start": "19:00",
-   "title": "The return of food defence: why food weaponisation brings realism to food security",
-   "type": "Talk",
-   "url": "https://www.soas.ac.uk/about/event/professor-tim-lang-return-food-defence",
-   "venue": "SOAS Gallery, SOAS"
   },
   {
    "id": "2027-01-26_spectator-superforecasters-2027",
@@ -3393,6 +3385,40 @@
    "type": "Talk",
    "url": "https://events.spectator.co.uk/events/superforecasters-what-will-happen-in-2027",
    "venue": "Not confirmed"
+  },
+  {
+   "id": "2027-01-26_soas-tim-lang-food-defence",
+   "access": "Check the SOAS page for registration",
+   "date": "2027-01-26",
+   "domains": [
+    "Geopolitics",
+    "Dev Econ & Econ History"
+   ],
+   "end": "21:00",
+   "format": "Annual distinguished lecture",
+   "host": "SOAS",
+   "hostType": "University",
+   "kind": "event",
+   "online": false,
+   "open": [
+    "access"
+   ],
+   "org": "SOAS Food Studies Centre (Annual Distinguished Lecture 2027)",
+   "provisional": false,
+   "score": 4,
+   "scoreNote": "Rarity: annual distinguished lecture.",
+   "scoreParts": {
+    "base": 1,
+    "intimacy": 0,
+    "rarity": 1,
+    "stature": 2
+   },
+   "speakers": "Prof Tim Lang (City St George’s)",
+   "start": "19:00",
+   "title": "The return of food defence: why food weaponisation brings realism to food security",
+   "type": "Talk",
+   "url": "https://www.soas.ac.uk/about/event/professor-tim-lang-return-food-defence",
+   "venue": "SOAS Gallery, SOAS"
   },
   {
    "id": "2027-01-26_irish-cultural-centre-rebel-hearts",
@@ -3482,6 +3508,7 @@
    "org": "SOAS Japan Research Centre",
    "provisional": true,
    "score": 1,
+   "scoreNote": "",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
@@ -3516,6 +3543,7 @@
    "org": "King’s College London",
    "provisional": true,
    "score": 1,
+   "scoreNote": "",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
@@ -3613,6 +3641,7 @@
    "org": "LSE Department of Media and Communications",
    "provisional": false,
    "score": 3,
+   "scoreNote": "",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
@@ -3694,39 +3723,6 @@
    "verified": "2026-12-24"
   },
   {
-   "id": "2027-01-28_soas-central-asia-migration-remittances",
-   "date": "2027-01-28",
-   "domains": [
-    "Dev Econ & Econ History",
-    "Geopolitics"
-   ],
-   "format": "Webinar",
-   "host": "SOAS",
-   "hostType": "University",
-   "kind": "event",
-   "notes": "Link via aggregator.",
-   "online": true,
-   "open": [
-    "access"
-   ],
-   "org": "SOAS",
-   "provisional": false,
-   "score": 1,
-   "scoreNote": "Online only. Stature: Bhavna Davé.",
-   "scoreParts": {
-    "base": 0,
-    "intimacy": 0,
-    "rarity": 0,
-    "stature": 1
-   },
-   "speakers": "Bhavna Davé, Matthew Heneghan",
-   "start": "12:00",
-   "title": "The Political Economy of Central Asia: Migration and Remittances",
-   "type": "Talk",
-   "url": "https://interestingtalks.in/London/the-political-economy-of-central-asia-migration-and-remittances-2027-01-28",
-   "venue": "Online"
-  },
-  {
    "id": "2027-01-28_soas-food-assistance-india",
    "access": "Register via Teams; price not shown",
    "date": "2027-01-28",
@@ -3761,6 +3757,39 @@
    "verified": "2026-12-16"
   },
   {
+   "id": "2027-01-28_soas-central-asia-migration-remittances",
+   "date": "2027-01-28",
+   "domains": [
+    "Dev Econ & Econ History",
+    "Geopolitics"
+   ],
+   "format": "Webinar",
+   "host": "SOAS",
+   "hostType": "University",
+   "kind": "event",
+   "notes": "Link via aggregator.",
+   "online": true,
+   "open": [
+    "access"
+   ],
+   "org": "SOAS",
+   "provisional": false,
+   "score": 1,
+   "scoreNote": "Online only. Stature: Bhavna Davé.",
+   "scoreParts": {
+    "base": 0,
+    "intimacy": 0,
+    "rarity": 0,
+    "stature": 1
+   },
+   "speakers": "Bhavna Davé, Matthew Heneghan",
+   "start": "12:00",
+   "title": "The Political Economy of Central Asia: Migration and Remittances",
+   "type": "Talk",
+   "url": "https://interestingtalks.in/London/the-political-economy-of-central-asia-migration-and-remittances-2027-01-28",
+   "venue": "Online"
+  },
+  {
    "id": "2027-01-28_lse-crime-punishment-india-launch",
    "access": "Not stated on listing",
    "date": "2027-01-28",
@@ -3781,6 +3810,7 @@
    "org": "LSE",
    "provisional": false,
    "score": 3,
+   "scoreNote": "",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
@@ -3850,6 +3880,7 @@
    "org": "SOAS",
    "provisional": true,
    "score": 1,
+   "scoreNote": "",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
@@ -3880,13 +3911,13 @@
    "open": [],
    "org": "Chatham House",
    "provisional": false,
-   "score": 4,
-   "scoreNote": "Stature: former Pakistani foreign minister Hina Rabbani Khar and a serving Spanish secretary of state.",
+   "score": 3,
+   "scoreNote": "Stature: Hina Rabbani Khar, former Foreign Minister of Pakistan, with a serving Spanish secretary of state.",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
     "rarity": 0,
-    "stature": 3
+    "stature": 2
    },
    "speakers": "Hina Rabbani Khar (former Foreign Minister of Pakistan), Diego Martínez Belío (Spain’s Secretary of State for Foreign and Global Affairs), Galip Dalay (Chatham House)",
    "start": "18:00",
@@ -3908,18 +3939,19 @@
    "host": "LSE",
    "hostType": "University",
    "kind": "event",
+   "notes": "",
    "open": [
     "venue"
    ],
    "org": "LSE Phelan US Centre",
    "provisional": false,
-   "score": 5,
-   "scoreNote": "Rescored: stature for a former Director of National Intelligence; rarity as she is US-based and rarely speaks in London.",
+   "score": 4,
+   "scoreNote": "Stature: Avril Haines, former US Director of National Intelligence. Rarity: US-based and rarely speaks in London.",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
     "rarity": 1,
-    "stature": 3
+    "stature": 2
    },
    "speakers": "Avril Haines (President, Carnegie Endowment; US Director of National Intelligence 2021–25)",
    "start": "18:30",
@@ -3961,37 +3993,6 @@
    "venue": "Alumni Theatre, Cheng Kin Ku Building (CKK), LSE"
   },
   {
-   "id": "2027-01-28_soas-pahlavi-codex-mk",
-   "date": "2027-01-28",
-   "domains": [
-    "History & exhibitions"
-   ],
-   "host": "SOAS",
-   "hostType": "University",
-   "kind": "event",
-   "notes": "Link via aggregator. Organising institute inferred from the subject. Speakers unknown = provisional.",
-   "online": false,
-   "open": [
-    "speakers",
-    "access"
-   ],
-   "org": "SOAS Shapoorji Pallonji Institute of Zoroastrian Studies",
-   "provisional": true,
-   "score": 1,
-   "scoreParts": {
-    "base": 1,
-    "intimacy": 0,
-    "rarity": 0,
-    "stature": 0
-   },
-   "speakers": "Not yet listed",
-   "start": "19:00",
-   "title": "Book launch of the Pahlavi Codex MK",
-   "type": "Book launch",
-   "url": "https://interestingtalks.in/London/book-launch-of-the-oldest-surviving-pahlavi-manuscript-the-codex-mk-2027-01-28",
-   "venue": "Djam Lecture Theatre, SOAS"
-  },
-  {
    "id": "2027-01-28_soas-yarshater-lectures-persian-art",
    "access": "Free, all welcome; register your interest",
    "date": "2027-01-28",
@@ -4023,6 +4024,38 @@
    "url": "https://www.soas.ac.uk/about/event/2027-yarshater-lectures-persian-art",
    "venue": "Khalili Lecture Theatre, SOAS Russell Square (main building, lower ground floor), and online via Teams",
    "verified": "2026-12-16"
+  },
+  {
+   "id": "2027-01-28_soas-pahlavi-codex-mk",
+   "date": "2027-01-28",
+   "domains": [
+    "History & exhibitions"
+   ],
+   "host": "SOAS",
+   "hostType": "University",
+   "kind": "event",
+   "notes": "Link via aggregator. Organising institute inferred from the subject. Speakers unknown = provisional.",
+   "online": false,
+   "open": [
+    "speakers",
+    "access"
+   ],
+   "org": "SOAS Shapoorji Pallonji Institute of Zoroastrian Studies",
+   "provisional": true,
+   "score": 1,
+   "scoreNote": "",
+   "scoreParts": {
+    "base": 1,
+    "intimacy": 0,
+    "rarity": 0,
+    "stature": 0
+   },
+   "speakers": "Not yet listed",
+   "start": "19:00",
+   "title": "Book launch of the Pahlavi Codex MK",
+   "type": "Book launch",
+   "url": "https://interestingtalks.in/London/book-launch-of-the-oldest-surviving-pahlavi-manuscript-the-codex-mk-2027-01-28",
+   "venue": "Djam Lecture Theatre, SOAS"
   },
   {
    "id": "2027-01-28_jw3-baer-children-of-abraham",
@@ -4191,6 +4224,39 @@
    "verified": "2026-12-24"
   },
   {
+   "id": "2027-02-01_lse-beyond-beauty-art-of-science",
+   "access": "Free, ticketed",
+   "date": "2027-02-01",
+   "domains": [
+    "Philosophy"
+   ],
+   "end": "20:00",
+   "format": "Public lecture, in person and online",
+   "host": "LSE",
+   "hostType": "University",
+   "kind": "event",
+   "online": false,
+   "open": [
+    "venue"
+   ],
+   "org": "LSE Department of Philosophy, Logic and Scientific Method",
+   "provisional": false,
+   "score": 2,
+   "scoreNote": "",
+   "scoreParts": {
+    "base": 1,
+    "intimacy": 0,
+    "rarity": 0,
+    "stature": 1
+   },
+   "speakers": "Prof Bryan W Roberts",
+   "start": "18:30",
+   "title": "Beyond beauty: the art of science",
+   "type": "Talk",
+   "url": "https://www.lse.ac.uk/philosophy/events/upcoming-events",
+   "venue": "LSE campus (venue to ticketholders)"
+  },
+  {
    "id": "2027-02-01_how-to-academy-big-bet-prediction-markets",
    "access": "Paid; ‘last few’ tickets shown (price not checked)",
    "date": "2027-02-01",
@@ -4210,6 +4276,7 @@
    "paid": true,
    "provisional": false,
    "score": 2,
+   "scoreNote": "",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
@@ -4223,71 +4290,6 @@
    "url": "https://howtoacademy.com/events/the-big-bet-prediction-markets-and-the-future-of-democracy/",
    "venue": "The Conduit, London",
    "verified": "2026-12-24"
-  },
-  {
-   "id": "2027-02-01_lse-beyond-beauty-art-of-science",
-   "access": "Free, ticketed",
-   "date": "2027-02-01",
-   "domains": [
-    "Philosophy"
-   ],
-   "end": "20:00",
-   "format": "Public lecture, in person and online",
-   "host": "LSE",
-   "hostType": "University",
-   "kind": "event",
-   "online": false,
-   "open": [
-    "venue"
-   ],
-   "org": "LSE Department of Philosophy, Logic and Scientific Method",
-   "provisional": false,
-   "score": 2,
-   "scoreParts": {
-    "base": 1,
-    "intimacy": 0,
-    "rarity": 0,
-    "stature": 1
-   },
-   "speakers": "Prof Bryan W Roberts",
-   "start": "18:30",
-   "title": "Beyond beauty: the art of science",
-   "type": "Talk",
-   "url": "https://www.lse.ac.uk/philosophy/events/upcoming-events",
-   "venue": "LSE campus (venue to ticketholders)"
-  },
-  {
-   "id": "2027-02-01_daiwa-five-years-ukraine-war-webinar",
-   "date": "2027-02-01",
-   "domains": [
-    "Geopolitics",
-    "Asia-Pacific"
-   ],
-   "format": "Webinar in Japanese",
-   "host": "Daiwa Foundation",
-   "hostType": "Other venue",
-   "kind": "event",
-   "notes": "In Japanese. Time not shown.",
-   "online": true,
-   "open": [
-    "time",
-    "access"
-   ],
-   "org": "Daiwa Anglo-Japanese Foundation",
-   "provisional": false,
-   "score": 0,
-   "scoreNote": "Online only.",
-   "scoreParts": {
-    "base": 0,
-    "intimacy": 0,
-    "rarity": 0,
-    "stature": 0
-   },
-   "speakers": "Journalist 立田成美 (Tatsuta)",
-   "title": "Five years of the Ukraine war: from Japan, Britain and on the ground (webinar in Japanese)",
-   "type": "Talk",
-   "url": "https://dajf.org.uk/event/five-years-ukrainian-war",
-   "venue": "Online"
   },
   {
    "id": "2027-02-01_royal-institution-metaphysics-course",
@@ -4323,6 +4325,39 @@
    "venue": "The Royal Institution, Albemarle Street"
   },
   {
+   "id": "2027-02-01_daiwa-five-years-ukraine-war-webinar",
+   "date": "2027-02-01",
+   "domains": [
+    "Geopolitics",
+    "Asia-Pacific"
+   ],
+   "format": "Webinar in Japanese",
+   "host": "Daiwa Foundation",
+   "hostType": "Other venue",
+   "kind": "event",
+   "notes": "In Japanese. Time not shown.",
+   "online": true,
+   "open": [
+    "time",
+    "access"
+   ],
+   "org": "Daiwa Anglo-Japanese Foundation",
+   "provisional": false,
+   "score": 0,
+   "scoreNote": "Online only.",
+   "scoreParts": {
+    "base": 0,
+    "intimacy": 0,
+    "rarity": 0,
+    "stature": 0
+   },
+   "speakers": "Journalist 立田成美 (Tatsuta)",
+   "title": "Five years of the Ukraine war: from Japan, Britain and on the ground (webinar in Japanese)",
+   "type": "Talk",
+   "url": "https://dajf.org.uk/event/five-years-ukrainian-war",
+   "venue": "Online"
+  },
+  {
    "id": "2027-02-02_lse-how-to-help-animals",
    "access": "Free, ticketed",
    "date": "2027-02-02",
@@ -4342,6 +4377,7 @@
    "org": "LSE",
    "provisional": false,
    "score": 1,
+   "scoreNote": "",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
@@ -4371,6 +4407,7 @@
    "paid": true,
    "provisional": false,
    "score": 2,
+   "scoreNote": "",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
@@ -4396,6 +4433,7 @@
    "host": "Backstory Bookshop",
    "hostType": "Other venue",
    "kind": "event",
+   "notes": "",
    "online": false,
    "open": [],
    "org": "Backstory Bookshop",
@@ -4573,6 +4611,7 @@
    "org": "LSE",
    "provisional": false,
    "score": 2,
+   "scoreNote": "",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
@@ -4606,13 +4645,13 @@
    "org": "Jewish Book Week at Kings Place",
    "paid": true,
    "provisional": false,
-   "score": 4,
-   "scoreNote": "No rarity point: book tour (he is also touring with How To Academy).",
+   "score": 3,
+   "scoreNote": "Stature: Simon Sebag Montefiore, bestselling historian. No rarity point: book tour.",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
     "rarity": 0,
-    "stature": 3
+    "stature": 2
    },
    "speakers": "Simon Sebag Montefiore",
    "start": "19:00",
@@ -4641,6 +4680,7 @@
    "org": "SOAS",
    "provisional": true,
    "score": 1,
+   "scoreNote": "",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
@@ -4672,6 +4712,7 @@
    "org": "SOAS",
    "provisional": true,
    "score": 1,
+   "scoreNote": "",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
@@ -4684,38 +4725,6 @@
    "type": "Talk",
    "url": "https://interestingtalks.in/London/toward-a-politics-of-planetary-care-the-limits-of-more-than-human-approaches-silenced-notes-from-indigenous-forest-worlds-in-india-2027-02-04",
    "venue": "Alumni Lecture Theatre, SOAS Senate House"
-  },
-  {
-   "id": "2027-02-04_gresham-modern-tattoo-industry",
-   "access": "Free",
-   "date": "2027-02-04",
-   "domains": [
-    "History & exhibitions"
-   ],
-   "format": "Lecture",
-   "host": "Gresham College",
-   "hostType": "Talks series",
-   "kind": "event",
-   "notes": "Link via aggregator. Speakers unknown = provisional.",
-   "online": false,
-   "open": [
-    "speakers"
-   ],
-   "org": "Gresham College",
-   "provisional": true,
-   "score": 1,
-   "scoreParts": {
-    "base": 1,
-    "intimacy": 0,
-    "rarity": 0,
-    "stature": 0
-   },
-   "speakers": "Not yet confirmed",
-   "start": "18:00",
-   "title": "One Gay Man’s Accidental Creation of the Modern Tattoo Industry",
-   "type": "Talk",
-   "url": "https://londontalks.uk/events/10056",
-   "venue": "Gresham College"
   },
   {
    "id": "2027-02-04_kcl-runciman-lecture-trapp",
@@ -4749,6 +4758,39 @@
    "url": "https://www.kcl.ac.uk/events/annual-runciman-lecture-making-verse-with-socrates-by-professor-michael-trapp",
    "venue": "Great Hall, King’s Building, KCL Strand",
    "verified": "2026-12-24"
+  },
+  {
+   "id": "2027-02-04_gresham-modern-tattoo-industry",
+   "access": "Free",
+   "date": "2027-02-04",
+   "domains": [
+    "History & exhibitions"
+   ],
+   "format": "Lecture",
+   "host": "Gresham College",
+   "hostType": "Talks series",
+   "kind": "event",
+   "notes": "Link via aggregator. Speakers unknown = provisional.",
+   "online": false,
+   "open": [
+    "speakers"
+   ],
+   "org": "Gresham College",
+   "provisional": true,
+   "score": 1,
+   "scoreNote": "",
+   "scoreParts": {
+    "base": 1,
+    "intimacy": 0,
+    "rarity": 0,
+    "stature": 0
+   },
+   "speakers": "Not yet confirmed",
+   "start": "18:00",
+   "title": "One Gay Man’s Accidental Creation of the Modern Tattoo Industry",
+   "type": "Talk",
+   "url": "https://londontalks.uk/events/10056",
+   "venue": "Gresham College"
   },
   {
    "id": "2027-02-04_burley-fisher-mothering-colonies",
@@ -4997,6 +5039,7 @@
    "org": "Birkbeck, University of London",
    "provisional": true,
    "score": 1,
+   "scoreNote": "",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
@@ -5066,6 +5109,7 @@
    "org": "RUSI Centre for Finance and Security",
    "provisional": true,
    "score": 1,
+   "scoreNote": "",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
@@ -5178,40 +5222,6 @@
    "venue": "Gresham College"
   },
   {
-   "id": "2027-02-10_lse-children-rights-ai-lifecycle",
-   "access": "Free, ticketed",
-   "date": "2027-02-10",
-   "domains": [
-    "Tech & AI policy",
-    "Law & human rights"
-   ],
-   "end": "20:00",
-   "format": "Public event, in person and online",
-   "host": "LSE",
-   "hostType": "University",
-   "kind": "event",
-   "online": false,
-   "open": [
-    "venue"
-   ],
-   "org": "LSE",
-   "provisional": false,
-   "score": 3,
-   "scoreNote": "Stature: Nick Couldry.",
-   "scoreParts": {
-    "base": 1,
-    "intimacy": 0,
-    "rarity": 0,
-    "stature": 2
-   },
-   "speakers": "Prof Nick Couldry, Dr Jean Elphick, Dr Ana Valdivia",
-   "start": "18:30",
-   "title": "From mining minerals to mining data: children’s rights across AI’s lifecycle",
-   "type": "Talk",
-   "url": "https://www.lse.ac.uk/events/search-events",
-   "venue": "LSE campus (venue to ticketholders)"
-  },
-  {
    "id": "2027-02-10_lse-newman-chokepoint-trap",
    "access": "Free LSE public event (registration details not checked)",
    "date": "2027-02-10",
@@ -5245,6 +5255,40 @@
    "url": "https://www.lse.ac.uk/european-institute/events/2026-27/economic-security-or-chokepoint-trap",
    "venue": "MAR.1.04, Marshall Building, LSE",
    "verified": "2026-12-17"
+  },
+  {
+   "id": "2027-02-10_lse-children-rights-ai-lifecycle",
+   "access": "Free, ticketed",
+   "date": "2027-02-10",
+   "domains": [
+    "Tech & AI policy",
+    "Law & human rights"
+   ],
+   "end": "20:00",
+   "format": "Public event, in person and online",
+   "host": "LSE",
+   "hostType": "University",
+   "kind": "event",
+   "online": false,
+   "open": [
+    "venue"
+   ],
+   "org": "LSE",
+   "provisional": false,
+   "score": 3,
+   "scoreNote": "Stature: Nick Couldry.",
+   "scoreParts": {
+    "base": 1,
+    "intimacy": 0,
+    "rarity": 0,
+    "stature": 2
+   },
+   "speakers": "Prof Nick Couldry, Dr Jean Elphick, Dr Ana Valdivia",
+   "start": "18:30",
+   "title": "From mining minerals to mining data: children’s rights across AI’s lifecycle",
+   "type": "Talk",
+   "url": "https://www.lse.ac.uk/events/search-events",
+   "venue": "LSE campus (venue to ticketholders)"
   },
   {
    "id": "2027-02-11_how-to-academy-rio-dark-ages",
@@ -5543,6 +5587,39 @@
    "venue": "LSE campus (venue to ticketholders)"
   },
   {
+   "id": "2027-02-16_kcl-kahn-free-market-climate-adaptation",
+   "date": "2027-02-16",
+   "domains": [
+    "Climate & environment",
+    "Dev Econ & Econ History"
+   ],
+   "format": "Public lecture, in person only",
+   "host": "KCL",
+   "hostType": "University",
+   "kind": "event",
+   "online": false,
+   "open": [
+    "access"
+   ],
+   "org": "KCL Centre for the Study of Governance and Society",
+   "provisional": false,
+   "score": 4,
+   "scoreNote": "Stature: leading environmental economist. Rarity: based in California.",
+   "scoreParts": {
+    "base": 1,
+    "intimacy": 0,
+    "rarity": 1,
+    "stature": 2
+   },
+   "speakers": "Matthew E. Kahn (University of Southern California)",
+   "start": "18:30",
+   "title": "A Free Market Environmentalist Perspective on Adapting to Climate Change",
+   "type": "Talk",
+   "url": "https://csgs.kcl.ac.uk/events/",
+   "venue": "Bush House (NE) -1.01, KCL Strand",
+   "verified": "2026-12-24"
+  },
+  {
    "id": "2027-02-16_isq-hinton-superintelligence",
    "access": "Tickets on sale (price not shown); every ticket includes a copy of his new book, Smarter Than Us (£25)",
    "date": "2027-02-16",
@@ -5579,39 +5656,6 @@
    "verified": "2026-12-24"
   },
   {
-   "id": "2027-02-16_kcl-kahn-free-market-climate-adaptation",
-   "date": "2027-02-16",
-   "domains": [
-    "Climate & environment",
-    "Dev Econ & Econ History"
-   ],
-   "format": "Public lecture, in person only",
-   "host": "KCL",
-   "hostType": "University",
-   "kind": "event",
-   "online": false,
-   "open": [
-    "access"
-   ],
-   "org": "KCL Centre for the Study of Governance and Society",
-   "provisional": false,
-   "score": 4,
-   "scoreNote": "Stature: leading environmental economist. Rarity: based in California.",
-   "scoreParts": {
-    "base": 1,
-    "intimacy": 0,
-    "rarity": 1,
-    "stature": 2
-   },
-   "speakers": "Matthew E. Kahn (University of Southern California)",
-   "start": "18:30",
-   "title": "A Free Market Environmentalist Perspective on Adapting to Climate Change",
-   "type": "Talk",
-   "url": "https://csgs.kcl.ac.uk/events/",
-   "venue": "Bush House (NE) -1.01, KCL Strand",
-   "verified": "2026-12-24"
-  },
-  {
    "id": "2027-02-16_lse-pettifor-wall-street",
    "access": "Free, ticketed (LSE public event)",
    "date": "2027-02-16",
@@ -5631,6 +5675,7 @@
    "org": "LSE",
    "provisional": false,
    "score": 3,
+   "scoreNote": "",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
@@ -5768,6 +5813,7 @@
    "org": "SOAS",
    "provisional": true,
    "score": 1,
+   "scoreNote": "",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
@@ -5898,6 +5944,7 @@
    "org": "LSE",
    "provisional": false,
    "score": 3,
+   "scoreNote": "",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
@@ -5932,6 +5979,7 @@
    "org": "LSE",
    "provisional": false,
    "score": 3,
+   "scoreNote": "",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
@@ -5965,6 +6013,7 @@
    "paid": true,
    "provisional": false,
    "score": 4,
+   "scoreNote": "",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
@@ -6086,6 +6135,40 @@
    "verified": "2026-12-24"
   },
   {
+   "id": "2027-02-24_isq-tooze-green-energy-china",
+   "access": "Paid, from about £20",
+   "date": "2027-02-24",
+   "domains": [
+    "Geopolitics",
+    "Dev Econ & Econ History",
+    "Asia-Pacific",
+    "Climate & environment"
+   ],
+   "format": "Talk",
+   "host": "Intelligence Squared",
+   "hostType": "Talks series",
+   "kind": "event",
+   "open": [],
+   "org": "Intelligence Squared",
+   "paid": true,
+   "provisional": false,
+   "score": 4,
+   "scoreNote": "",
+   "scoreParts": {
+    "base": 1,
+    "intimacy": 0,
+    "rarity": 0,
+    "stature": 3
+   },
+   "speakers": "Adam Tooze, Martin Wolf",
+   "start": "19:30",
+   "title": "Has the West Lost the Green-Energy Race to China?",
+   "type": "Talk",
+   "url": "https://www.intelligencesquared.com/events/adam-tooze-has-the-west-lost-the-green-energy-race-to-china/",
+   "venue": "Conway Hall",
+   "verified": "2026-12-24"
+  },
+  {
    "id": "2027-02-18_how-to-academy-nazanin-zaghari-ratcliffe",
    "access": "Paid, from £34.95; last few tickets",
    "date": "2027-02-24",
@@ -6117,39 +6200,6 @@
    "type": "Talk",
    "url": "https://howtoacademy.com/events/nazanin-zaghari-ratcliffe-on-freedom/",
    "venue": "Richmond Theatre, Richmond",
-   "verified": "2026-12-24"
-  },
-  {
-   "id": "2027-02-24_isq-tooze-green-energy-china",
-   "access": "Paid, from about £20",
-   "date": "2027-02-24",
-   "domains": [
-    "Geopolitics",
-    "Dev Econ & Econ History",
-    "Asia-Pacific",
-    "Climate & environment"
-   ],
-   "format": "Talk",
-   "host": "Intelligence Squared",
-   "hostType": "Talks series",
-   "kind": "event",
-   "open": [],
-   "org": "Intelligence Squared",
-   "paid": true,
-   "provisional": false,
-   "score": 4,
-   "scoreParts": {
-    "base": 1,
-    "intimacy": 0,
-    "rarity": 0,
-    "stature": 3
-   },
-   "speakers": "Adam Tooze, Martin Wolf",
-   "start": "19:30",
-   "title": "Has the West Lost the Green-Energy Race to China?",
-   "type": "Talk",
-   "url": "https://www.intelligencesquared.com/events/adam-tooze-has-the-west-lost-the-green-energy-race-to-china/",
-   "venue": "Conway Hall",
    "verified": "2026-12-24"
   },
   {
@@ -6207,6 +6257,7 @@
    "org": "Royal Institute of Philosophy",
    "provisional": true,
    "score": 1,
+   "scoreNote": "",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
@@ -6236,13 +6287,13 @@
    ],
    "org": "SOAS",
    "provisional": false,
-   "score": 4,
+   "score": 3,
    "scoreNote": "Stature: Arkebe Oqubay, former Ethiopian senior minister (role to be confirmed).",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
     "rarity": 0,
-    "stature": 3
+    "stature": 2
    },
    "speakers": "Arkebe Oqubay",
    "start": "16:00",
@@ -6333,6 +6384,7 @@
    "org": "SOAS China Institute",
    "provisional": true,
    "score": 1,
+   "scoreNote": "",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
@@ -6367,6 +6419,7 @@
    "org": "LSE",
    "provisional": false,
    "score": 2,
+   "scoreNote": "",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
@@ -6437,6 +6490,7 @@
    "org": "RUSI",
    "provisional": true,
    "score": 1,
+   "scoreNote": "",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
@@ -6536,6 +6590,7 @@
    "org": "SOAS Centre of Korean Studies",
    "provisional": true,
    "score": 1,
+   "scoreNote": "",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
@@ -6643,6 +6698,7 @@
    "org": "LSE",
    "provisional": false,
    "score": 2,
+   "scoreNote": "",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
@@ -6678,6 +6734,7 @@
    "paid": true,
    "provisional": false,
    "score": 3,
+   "scoreNote": "",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
@@ -6851,6 +6908,7 @@
    "org": "SOAS South Asia Institute",
    "provisional": true,
    "score": 1,
+   "scoreNote": "",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
@@ -7013,6 +7071,7 @@
    "org": "SOAS Centre of Korean Studies",
    "provisional": true,
    "score": 1,
+   "scoreNote": "",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
@@ -7143,6 +7202,7 @@
    "paid": true,
    "provisional": true,
    "score": 1,
+   "scoreNote": "",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
@@ -7281,13 +7341,13 @@
    "org": "Chatham House",
    "paid": true,
    "provisional": false,
-   "score": 5,
-   "scoreNote": "Stature: a serving minister (Kanishka Narayan MP). Rarity: Chatham House’s flagship annual trade conference.",
+   "score": 4,
+   "scoreNote": "Stature: Kanishka Narayan MP, serving minister, and Robert Staiger, WTO chief economist. Rarity: Chatham House’s flagship annual trade conference.",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
     "rarity": 1,
-    "stature": 3
+    "stature": 2
    },
    "speakers": "Kanishka Narayan MP (Minister of State); Robert W. Staiger (Chief Economist, WTO); Maria Pagan (Hinrich Foundation; former Deputy US Trade Representative); Yeling Tan (Blavatnik School, Oxford); Creon Butler and David Lubin (Chatham House); 40+ speakers",
    "start": "09:00",
@@ -7349,13 +7409,13 @@
    ],
    "org": "LSE Phelan US Centre",
    "provisional": false,
-   "score": 4,
-   "scoreNote": "Stature: former Portuguese secretary of state for European affairs, counted as a former minister.",
+   "score": 3,
+   "scoreNote": "Stature: Bruno Maçães, author and former Portuguese secretary of state for European affairs.",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
     "rarity": 0,
-    "stature": 3
+    "stature": 2
    },
    "speakers": "Bruno Maçães; chair Peter Trubowitz",
    "start": "18:30",
@@ -7480,13 +7540,13 @@
    "open": [],
    "org": "Chatham House",
    "provisional": false,
-   "score": 5,
-   "scoreNote": "Rescored: speakers named. Stature: Stéphane Dion, former foreign minister. Rarity: based in Montréal and rarely speaks in London.",
+   "score": 4,
+   "scoreNote": "Stature: Stéphane Dion, former Canadian foreign minister. Rarity: based in Montréal and rarely speaks in London.",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
     "rarity": 1,
-    "stature": 3
+    "stature": 2
    },
    "speakers": "Stéphane Dion (Université de Montréal; former Minister of Foreign Affairs of Canada), Laurel Rapp (Chatham House)",
    "start": "17:00",
@@ -7517,13 +7577,13 @@
    ],
    "org": "LSE",
    "provisional": false,
-   "score": 4,
-   "scoreNote": "Stature: Anne-Marie Slaughter.",
+   "score": 3,
+   "scoreNote": "Stature: Anne-Marie Slaughter, former US State Department policy chief.",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
     "rarity": 0,
-    "stature": 3
+    "stature": 2
    },
    "speakers": "Dr Mona Paulsen, Prof Anne-Marie Slaughter, Prof Peter Trubowitz (Prof Anne Orford also profiled); chair Larry Kramer",
    "start": "18:30",
@@ -7622,13 +7682,13 @@
    "org": "Intelligence Squared",
    "paid": true,
    "provisional": false,
-   "score": 4,
-   "scoreNote": "Stature: household-name economics broadcaster; tour date, so no rarity.",
+   "score": 3,
+   "scoreNote": "Stature: Tim Harford, economics broadcaster and bestselling author. No rarity point: tour date.",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
     "rarity": 0,
-    "stature": 3
+    "stature": 2
    },
    "speakers": "Tim Harford",
    "start": "19:00",
@@ -7671,40 +7731,6 @@
    "type": "Talk",
    "url": "https://www.chathamhouse.org/events/all/standard-event/europe-elects-what-next-post-macron-france",
    "venue": "Chatham House, 10 St James’s Square, and online",
-   "verified": "2026-12-24"
-  },
-  {
-   "id": "2027-04-09_how-to-academy-philippe-sands-ecocide",
-   "access": "Paid, from £36.95 (Richmond from £32.95); a limited number of student tickets on request by email",
-   "date": "2027-04-09",
-   "domains": [
-    "Law & human rights",
-    "Climate & environment"
-   ],
-   "format": "Live in conversation (tour)",
-   "host": "How To Academy",
-   "hostType": "Talks series",
-   "kind": "event",
-   "notes": "Second London date: Richmond Theatre, Mon 12 April, 19:30. London host to be announced.",
-   "online": false,
-   "open": [],
-   "org": "How To Academy with the Times Literary Supplement",
-   "paid": true,
-   "provisional": false,
-   "score": 4,
-   "scoreNote": "Stature: one of the best-known international lawyers and a bestselling author. Tour stop, so no rarity point.",
-   "scoreParts": {
-    "base": 1,
-    "intimacy": 0,
-    "rarity": 0,
-    "stature": 3
-   },
-   "speakers": "Philippe Sands",
-   "start": "19:30",
-   "title": "Philippe Sands: On Ecocide, Justice and Hope",
-   "type": "Talk",
-   "url": "https://howtoacademy.com/events/philippe-sands-on-ecocide-justice-and-hope/",
-   "venue": "Royal Geographical Society, 1 Kensington Gore",
    "verified": "2026-12-24"
   },
   {
@@ -7755,13 +7781,13 @@
    "open": [],
    "org": "Chatham House",
    "provisional": false,
-   "score": 5,
-   "scoreNote": "Rescored: speakers named. Stature: Anneliese Dodds, former minister, with the former head of GCHQ. Rarity: centenary of the Chatham House Rule.",
+   "score": 4,
+   "scoreNote": "Stature: Anneliese Dodds, former minister, and Sir Jeremy Fleming, former GCHQ director. Rarity: centenary of the Chatham House Rule.",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
     "rarity": 1,
-    "stature": 3
+    "stature": 2
    },
    "speakers": "Anneliese Dodds MP (former Minister for Development), Sir Jeremy Fleming (former Director, GCHQ)",
    "start": "18:00",
@@ -7790,6 +7816,7 @@
    "org": "Gresham College",
    "provisional": true,
    "score": 1,
+   "scoreNote": "",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
@@ -7822,6 +7849,7 @@
    "org": "SOAS Centre of Southeast Asian Studies",
    "provisional": true,
    "score": 1,
+   "scoreNote": "",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
@@ -7854,13 +7882,13 @@
    "org": "How To Academy",
    "paid": true,
    "provisional": false,
-   "score": 5,
-   "scoreNote": "Stature: bestselling author. Rarity: based in California.",
+   "score": 4,
+   "scoreNote": "Stature: Michael Pollan, bestselling author. Rarity: based in California.",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
     "rarity": 1,
-    "stature": 3
+    "stature": 2
    },
    "speakers": "Michael Pollan, Merlin Sheldrake",
    "start": "19:30",
@@ -7954,13 +7982,13 @@
    "org": "How To Academy",
    "paid": true,
    "provisional": false,
-   "score": 4,
-   "scoreNote": "Stature: bestselling spy historian.",
+   "score": 3,
+   "scoreNote": "Stature: Ben Macintyre, bestselling spy historian.",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
     "rarity": 0,
-    "stature": 3
+    "stature": 2
    },
    "speakers": "Ben Macintyre",
    "start": "19:30",
@@ -8019,13 +8047,13 @@
    "org": "How To Academy",
    "paid": true,
    "provisional": false,
-   "score": 4,
-   "scoreNote": "Stature: bestselling military historian and former newspaper editor.",
+   "score": 3,
+   "scoreNote": "Stature: Max Hastings, bestselling military historian and former newspaper editor.",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
     "rarity": 0,
-    "stature": 3
+    "stature": 2
    },
    "speakers": "Max Hastings",
    "start": "19:30",
@@ -8085,13 +8113,13 @@
    "org": "Intelligence Squared",
    "paid": true,
    "provisional": false,
-   "score": 5,
-   "scoreNote": "Stature: two household-name novelists. Rarity: rare joint appearance; Kingsolver is US-based.",
+   "score": 4,
+   "scoreNote": "Stature: Barbara Kingsolver and Maggie O’Farrell, prize-winning novelists. Rarity: rare joint appearance; Kingsolver is US-based.",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
     "rarity": 1,
-    "stature": 3
+    "stature": 2
    },
    "speakers": "Barbara Kingsolver, Maggie O’Farrell; host Katie Razzall",
    "start": "18:00",
@@ -8118,6 +8146,7 @@
    "org": "Royal Society for Asian Affairs with the Royal Asiatic Society",
    "provisional": false,
    "score": 2,
+   "scoreNote": "",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
@@ -8186,13 +8215,13 @@
    "org": "How To Academy",
    "paid": true,
    "provisional": false,
-   "score": 4,
-   "scoreNote": "Stature: William Dalrymple.",
+   "score": 3,
+   "scoreNote": "Stature: William Dalrymple, bestselling historian and broadcaster.",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
     "rarity": 0,
-    "stature": 3
+    "stature": 2
    },
    "speakers": "William Dalrymple, Sam Dalrymple",
    "start": "19:30",
