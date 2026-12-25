@@ -336,7 +336,35 @@ h2.section { font-stretch: 70%; font-weight: 700; font-size: 1.6rem; margin: 0 0
 
 /* ---------- exhibitions view ---------- */
 body[data-view="exhibitions"] .minscore, body[data-view="exhibitions"] #filters-btn,
-body[data-view="exhibitions"] #filters-panel, body[data-view="exhibitions"] #active-row { display: none !important; }
+body[data-view="exhibitions"] #filters-panel, body[data-view="exhibitions"] #active-row,
+body[data-view="saved"] .minscore, body[data-view="saved"] #filters-btn, body[data-view="saved"] #filters-panel, body[data-view="saved"] #active-row,
+body[data-view="saved"] .search, body[data-view="saved"] .q-btn { display: none !important; }
+
+/* ---------- saved ---------- */
+.card-acts { display: flex; flex: 0 0 auto; align-self: flex-start; gap: 2px; }
+.card-acts .share { margin-left: 0; }
+.save svg { transition: transform 0.18s ease; }
+.save[aria-pressed="true"] { color: var(--accent); }
+.save[aria-pressed="true"] svg { fill: currentColor; }
+.save.pop svg { animation: save-pop 0.28s ease; }
+@keyframes save-pop { 40% { transform: scale(1.35) translateY(-1px); } }
+.s-count { margin-left: 6px; font-weight: 700; font-variant-numeric: tabular-nums; color: var(--accent); }
+.tabs a[aria-current="page"] .s-count { color: inherit; opacity: 0.75; }
+.ctl.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.s-acts { margin-left: auto; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; }
+.s-days { border-top: 3px solid var(--ink); margin-top: 14px; }
+.s-empty { margin: 56px auto; max-width: 420px; text-align: center; color: var(--muted); }
+.s-empty svg { width: 34px; height: 34px; color: var(--accent); }
+.s-empty h2 { margin: 10px 0 6px; font-stretch: 70%; font-weight: 700; font-size: 1.9rem; line-height: 1.1; color: var(--ink); }
+.s-empty p { margin: 0 0 18px; text-wrap: balance; }
+.s-empty .ctl { display: inline-flex; text-decoration: none; }
+.pl-mark { display: none; width: 11px; height: 11px; margin-left: auto; color: var(--accent); fill: currentColor; align-self: center; }
+.pl-ev.is-saved .pl-mark { display: block; }
+.toast { position: fixed; z-index: 30; left: 50%; bottom: calc(env(safe-area-inset-bottom, 0px) + 22px); transform: translateX(-50%); display: flex; align-items: center; gap: 12px; width: max-content; max-width: min(520px, calc(100vw - 28px)); padding: 11px 16px; border-radius: 10px; background: var(--ink); color: var(--bg); font-size: var(--fs-meta); font-weight: 600; line-height: 1.35; box-shadow: 0 8px 28px rgba(5, 8, 14, 0.35); animation: toast-in 0.2s ease; }
+.toast[hidden], .toast .linkish[hidden] { display: none; }
+.toast .linkish { color: inherit; font-weight: 700; flex: 0 0 auto; }
+@keyframes toast-in { from { opacity: 0; transform: translate(-50%, 8px); } }
+@media (prefers-reduced-motion: reduce) { .save svg, .save.pop svg, .toast { transition: none; animation: none; } }
 .x-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 16px; margin: var(--sp-5) 0 var(--sp-2); }
 .x-head h2 { margin: 0; font-stretch: 70%; font-weight: 700; font-size: clamp(1.8rem, 4vw, 2.6rem); line-height: 1.05; }
 .x-head p { margin: 0; color: var(--muted); font-size: var(--fs-meta); }
@@ -446,6 +474,9 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
   .facts-row { flex-direction: column; gap: 3px; }
   .facts-row > div { display: grid; grid-template-columns: 66px 1fr; flex: none !important; }
   .step-txt { display: none; }
+  .s-acts { margin-left: 0; width: 100%; }
+  .s-acts .primary { order: -1; }
+  .s-count { margin-left: 4px; }
   .more summary { padding: 4px 0; }
   .step { min-width: 42px; justify-content: center; }
   .cal-nav h2 { flex: 1 0 100%; }
@@ -483,6 +514,10 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
   .howto-list { grid-template-columns: 1fr; gap: 2px; }
   .howto-list dd { margin-bottom: 8px; }
 }
+@media (max-width: 355px) {
+  .bar-row .tabs .ctl { padding-left: 3px; padding-right: 3px; font-size: 0.8rem; }
+  .s-count { margin-left: 3px; }
+}
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .bar { transition: none; } }
 </style>
 </head>
@@ -495,7 +530,7 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
 <div class="bar" id="bar">
   <div class="wrap bar-row">
     <nav class="seg tabs" aria-label="Views">
-      <a class="ctl" href="#list" data-view="list">List</a><a class="ctl" href="#week" data-view="week">Week</a><a class="ctl" href="#month" data-view="month">Month</a><a class="ctl" href="#exhibitions" data-view="exhibitions">Exhibitions</a>
+      <a class="ctl" href="#list" data-view="list">List</a><a class="ctl" href="#week" data-view="week">Week</a><a class="ctl" href="#month" data-view="month">Month</a><a class="ctl" href="#exhibitions" data-view="exhibitions">Exhibitions</a><a class="ctl" href="#saved" data-view="saved">Saved<b class="s-count" id="s-count" hidden></b></a>
     </nav>
     <div class="minscore">
       <span id="minscore-label">Score</span>
@@ -535,6 +570,7 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
   <section id="view-week" hidden></section>
   <section id="view-month" hidden></section>
   <section id="view-exhibitions" hidden></section>
+  <section id="view-saved" hidden></section>
 </main>
 
 <button class="ctl today-btn" id="today-btn" type="button" hidden>Back to today</button>
@@ -543,6 +579,8 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
   <div class="scrub-thumb" id="scrub-thumb" role="slider" tabindex="0" aria-orientation="vertical" aria-label="Jump to a date"></div>
   <div class="scrub-tip" id="scrub-tip" aria-hidden="true"></div>
 </div>
+
+<div class="toast" id="toast" role="status" hidden><span id="toast-text"></span><button class="linkish" id="toast-undo" type="button" hidden>Undo</button></div>
 
 <dialog class="howto evbox" id="evbox" aria-labelledby="evbox-date">
   <div class="howto-head"><h2 id="evbox-date"></h2><button class="ctl" id="evbox-close" type="button">Close</button></div>
@@ -554,10 +592,10 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
     <h2 id="howto-title">How scores work</h2>
     <button class="ctl" type="button" data-close>Close</button>
   </div>
-  <p class="howto-lede">Every event gets a score out of 6. <b>4 or more is a must-go,</b> unless it’s sold out with no waitlist. The site opens at 3+; use the Score buttons to see more or fewer.</p>
+  <p class="howto-lede">Every event gets a score out of 6. <b>4 or more is a must-go.</b> The site opens at 3+; use the Score buttons to see more or fewer.</p>
   <h3>Talks, launches and screenings</h3>
   <dl class="howto-list">
-    <dt>In person</dt><dd><b>+1</b> for events you can attend in person. Online-only events get 0.</dd>
+    <dt>In person</dt><dd><b>+1</b> for events you can attend in person. Online-only events get 0, and are hidden unless you turn them on in Filters.</dd>
     <dt>Speaker</dt><dd><b>Up to +3.</b> 3 is a head of government, one of the top cabinet jobs, a Nobel laureate, or a name most people know, such as Yuval Noah Harari or Tim Marshall. 2 is another minister, a senior official, a bestselling author or a leading scholar. 1 is an established academic or practitioner. 0 is early-career, or speakers not announced yet.</dd>
     <dt>Rare</dt><dd><b>+1</b> for a flagship annual lecture, a major report launch, a centenary, a rare joint appearance, or a speaker who seldom comes to London. Tours and repeat talks don’t count.</dd>
     <dt>Paid</dt><dd><b>−1</b> if tickets cost money.</dd>
@@ -574,7 +612,7 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
   <dl class="howto-list">
     <dt>Speakers TBC</dt><dd>Scored on what’s known so far and rescored once speakers are named. Flagship events still show at 4+.</dd>
     <dt>Day trip</dt><dd>In Oxford or Cambridge, about an hour by train. Only listed when it scores 5 or 6 with a household-name speaker.</dd>
-    <dt>Sold out</dt><dd>No tickets left when last checked. Not counted as a must-go, or shown at 4+, unless there’s a waitlist or returns.</dd>
+    <dt>Waitlist only</dt><dd>Sold out, but there’s a waitlist or returns queue. Events with no way in are left off the site.</dd>
     <dt>Paid</dt><dd>Tickets cost money, which takes 1 off the score. Free events carry no label.</dd>
     <dt>Clash</dt><dd>Overlaps another listed event that day. The event says which one.</dd>
     <dt>Check</dt><dd>Something conflicting or changed, such as two different dates or a new speaker. Worth confirming before you go.</dd>
@@ -630,9 +668,9 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
   function endOf(e) { return str(e.endDate) || (isExhibition(e) ? "9999-12-31" : str(e.date)); }
   function isMulti(e) { return !!(e.endDate && e.endDate !== e.date); }
   function isExhibition(e) { return e.kind === "exhibition" || e.type === "Exhibition"; }
-  /* Must-go = 4+, unless there is no way to get a ticket. */
+  /* Sold out with no waitlist or returns: left off the site altogether. */
   function isGone(e) { return isSoldOut(e) && !/waitlist|waiting list|returns/i.test(e.access); }
-  function isMust(e) { return e.score >= 4 && !isGone(e); }
+  function isMust(e) { return e.score >= 4; }
   function timeText(e) { var s = str(e.start), n = str(e.end); return s ? (n ? s + "\u2013" + n : s) : "Time TBC"; }
   function reduceMotion() { return !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches); }
   function narrow() { return !!(window.matchMedia && window.matchMedia("(max-width: 640px)").matches); }
@@ -658,7 +696,7 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
         };
       });
   }
-  var data = { updated: "", events: [] };
+  var data = { updated: "", events: [], gone: [] };
 
   /* ---------- state ---------- */
   /* Presets: every visit opens on List at 3+, with no topic or type filters. Nothing is remembered between visits. */
@@ -676,7 +714,7 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
     tlOpen: !narrow(),
     tlAll: false,
     minScore: PRESET_MIN,
-    hideOnline: false,
+    hideOnline: true,
     weekStart: mondayOf(today()),
     monthStart: monthKey(today()) + "-01",
     weekMode: narrow() ? "agenda" : "grid",
@@ -731,7 +769,7 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
     hostsBox.textContent = "";
     var tt = today(), counts = {}, types = {};
     data.events.forEach(function (e) {
-      if (e.restricted || isExhibition(e) || endOf(e) < tt) return;
+      if (e.restricted || isExhibition(e) || endOf(e) < tt || (state.hideOnline && e.online)) return;
       counts[e.host] = (counts[e.host] || 0) + 1;
       if (e.hostType) types[e.host] = e.hostType;
     });
@@ -795,11 +833,11 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
 
   var cbOn = document.getElementById("online");
   function clearFilters() {
-    state.themes.clear(); state.types.clear(); state.hosts.clear(); state.hideOnline = false; state.q = "";
-    document.getElementById("q").value = ""; cbOn.checked = false;
+    state.themes.clear(); state.types.clear(); state.hosts.clear(); state.hideOnline = true; state.q = "";
+    document.getElementById("q").value = ""; cbOn.checked = true;
   }
   cbOn.checked = state.hideOnline;
-  cbOn.addEventListener("change", function () { state.hideOnline = cbOn.checked; savePrefs(); render(); });
+  cbOn.addEventListener("change", function () { state.hideOnline = cbOn.checked; buildHosts(); render(); });
   document.getElementById("clear").addEventListener("click", function () {
     clearFilters(); state.minScore = PRESET_MIN;
     syncScore(); render();
@@ -826,7 +864,6 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
     if (state.minScore > 0) {
       var flagshipTBC = e.provisional && num(e.parts.rarity) >= 1 && state.minScore <= 4;
       if (e.score < state.minScore && !flagshipTBC) return false;
-      if (state.minScore >= 4 && isGone(e)) return false;
     }
     if (state.hideOnline && e.online) return false;
     if (state.themes.size && !e.domains.some(function (d) { return state.themes.has(d); })) return false;
@@ -899,7 +936,7 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
       ? (e.endDate ? "On until " + fmt(e.endDate, { day: "numeric", month: "short" }) : "On now")
       : fmt(e.date, { weekday: "short", day: "numeric", month: "short" }) + (e.start ? ", " + timeText(e) : "");
     var where = e.venue || e.org;
-    return e.title + "\n" + when + (where ? ", " + where : "") + "\nScore " + e.score + "/6" + (isSoldOut(e) ? ", sold out" : isPaid(e) ? ", paid" : "") + "\n" + shareUrl(e);
+    return e.title + "\n" + when + (where ? ", " + where : "") + "\nScore " + e.score + "/6" + (isSoldOut(e) ? (isGone(e) ? ", sold out" : ", waitlist only") : isPaid(e) ? ", paid" : "") + "\n" + shareUrl(e);
   }
   function copyText(text) {
     if (navigator.clipboard && window.isSecureContext) return navigator.clipboard.writeText(text);
@@ -939,6 +976,87 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
       }, function () { announce("Couldn\u2019t copy. Press and hold the event title to copy its link instead."); });
     });
     return b;
+  }
+
+  /* ---------- saved events (kept in this browser) ---------- */
+  var SAVED_KEY = "le-saved";
+  var saved = readSaved();
+  function readSaved() {
+    var o = load(SAVED_KEY, {}), out = {};
+    if (o && typeof o === "object" && !Array.isArray(o)) Object.keys(o).forEach(function (id) { var v = o[id] || {}; out[id] = { t: str(v.t), d: str(v.d) }; });
+    return out;
+  }
+  function isSaved(id) { return Object.prototype.hasOwnProperty.call(saved, id); }
+  function writeSaved() { try { localStorage.setItem(SAVED_KEY, JSON.stringify(saved)); return true; } catch (err) { return false; } }
+  function setSaved(e, on) {
+    if (on) saved[e.id] = { t: e.title, d: endOf(e) }; else delete saved[e.id];
+    var ok = writeSaved();
+    syncSaved();
+    return ok;
+  }
+  function syncSaved() {
+    var n = Object.keys(saved).length, c = document.getElementById("s-count");
+    c.hidden = !n; c.textContent = String(n);
+    Array.prototype.forEach.call(document.querySelectorAll("[data-save]"), function (b) { b.setAttribute("aria-pressed", isSaved(b.dataset.save) ? "true" : "false"); });
+    Array.prototype.forEach.call(document.querySelectorAll("[data-ev]"), function (b) { b.classList.toggle("is-saved", isSaved(b.dataset.ev)); });
+  }
+  function everyEvent() { return data.events.concat(data.gone); }
+  function savedEvents() { var t = today(); return everyEvent().filter(function (e) { return isSaved(e.id) && endOf(e) >= t; }); }
+  /* Other tabs of the site stay in step. */
+  window.addEventListener("storage", function (ev) { if (ev.key === SAVED_KEY) { saved = readSaved(); syncSaved(); if (state.view === "saved") render(); } });
+
+  var toastTimer = null;
+  function toast(msg, undo) {
+    var box = document.getElementById("toast"), u = document.getElementById("toast-undo");
+    var dlg = document.getElementById("evbox"); (dlg.open ? dlg : document.body).appendChild(box);
+    document.getElementById("toast-text").textContent = msg;
+    u.hidden = !undo; u.onclick = undo ? function () { box.hidden = true; undo(); } : null;
+    box.hidden = false;
+    clearTimeout(toastTimer); toastTimer = setTimeout(function () { box.hidden = true; }, undo ? 6000 : 4000);
+  }
+  function markIcon(cls) {
+    var s = document.createElementNS(SVGNS, "svg"), p = document.createElementNS(SVGNS, "path");
+    s.setAttribute("viewBox", "0 0 24 24"); s.setAttribute("aria-hidden", "true"); if (cls) s.setAttribute("class", cls);
+    s.setAttribute("fill", "none"); s.setAttribute("stroke", "currentColor"); s.setAttribute("stroke-width", "2"); s.setAttribute("stroke-linejoin", "round");
+    p.setAttribute("d", "M6 3.5h12a1 1 0 0 1 1 1V21l-7-4.6L5 21V4.5a1 1 0 0 1 1-1z"); s.appendChild(p);
+    return s;
+  }
+  function saveBtn(e) {
+    var b = el("button", "share save"); b.type = "button"; b.dataset.save = e.id;
+    b.title = "Save"; b.setAttribute("aria-label", "Save " + e.title);
+    b.setAttribute("aria-pressed", isSaved(e.id) ? "true" : "false");
+    b.appendChild(markIcon());
+    b.addEventListener("click", function () {
+      var on = !isSaved(e.id), first = on && !Object.keys(saved).length, ok = setSaved(e, on);
+      if (!ok) { toast("Your browser isn\u2019t letting this page save. Private windows often block it."); return; }
+      if (!on) {
+        if (state.view === "saved" && !state.shared) { render(); toast("Removed from Saved.", function () { setSaved(e, true); render(); }); }
+        return;
+      }
+      b.classList.remove("pop"); void b.offsetWidth; b.classList.add("pop");
+      var hit = isExhibition(e) ? null : clashes(savedEvents().filter(function (x) { return x.date === e.date && !isExhibition(x); }))[e.id];
+      if (hit) toast("Saved. It clashes with \u201C" + hit[0].title + "\u201D (" + hit[0].start + "), which you\u2019ve also saved.");
+      else if (first) toast("Saved in this browser. Find it under Saved.");
+      else announce("Saved " + e.title + ".");
+    });
+    return b;
+  }
+  function cardActions(e) { var w = el("div", "card-acts"); w.appendChild(saveBtn(e)); w.appendChild(shareBtn(e)); return w; }
+
+  /* A shared list travels in the link itself, as one short code per event. */
+  function codeOf(id) { var h = 2166136261; for (var i = 0; i < id.length; i++) { h ^= id.charCodeAt(i); h = Math.imul(h, 16777619); } return (h >>> 0).toString(36); }
+  function whenText(e) {
+    if (isExhibition(e)) return e.date > today() ? "Opens " + fmt(e.date, { day: "numeric", month: "short" }) : e.endDate ? "Until " + fmt(e.endDate, { day: "numeric", month: "short" }) : "On now";
+    return fmt(e.date, { weekday: "short", day: "numeric", month: "short" }) + (e.start ? ", " + e.start : "");
+  }
+  function shareList(list, b) {
+    var url = location.href.split("#")[0] + "#list=" + list.map(function (e) { return codeOf(e.id); }).join(".");
+    var text = "My London events\n\n" + list.map(function (e) { return whenText(e) + ": " + e.title; }).join("\n") + "\n\n" + url;
+    function copy() {
+      copyText(text).then(function () { toast("Copied. Paste it to a friend, or open the link on your other devices."); }, function () { toast("Couldn\u2019t copy the list. Try again."); });
+    }
+    if (navigator.share && narrow()) navigator.share({ text: text }).catch(function (err) { if (!err || err.name !== "AbortError") copy(); });
+    else copy();
   }
 
   /* ---------- card ---------- */
@@ -1065,13 +1183,13 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
     var topRow = el("div", "card-top"), top = el("div", "card-top-main");
     top.appendChild(el("span", "time" + (e.start ? "" : " tbc"), timeText(e)));
     top.appendChild(pips(e));
-    if (isSoldOut(e)) top.appendChild(el("span", "badge soon", "Sold out"));
+    if (isSoldOut(e)) top.appendChild(el("span", "badge soon", isGone(e) ? "Sold out" : "Waitlist only"));
     if (isTrip(e)) top.appendChild(el("span", "badge trip", "Day trip: " + e.city));
     if (e.provisional) top.appendChild(el("span", "badge tbc", "Speakers TBC"));
     if (isPaid(e)) top.appendChild(el("span", "badge paid", "Paid"));
     if (e.online) top.appendChild(el("span", "badge", "Online only"));
     if (isMulti(e)) top.appendChild(el("span", "badge", "Until " + fmt(e.endDate, { weekday: "short", day: "numeric", month: "short" })));
-    topRow.appendChild(top); topRow.appendChild(shareBtn(e));
+    topRow.appendChild(top); topRow.appendChild(cardActions(e));
     b.appendChild(topRow);
 
     var head = el("div", "card-head");
@@ -1100,6 +1218,86 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
     b.appendChild(moreSection(e, [["About", e.format], ["Type", e.type]]));
     li.appendChild(b);
     return li;
+  }
+
+  function daySection(d, dayEvs) {
+    var t = today(), cl = clashes(dayEvs);
+    var ds = el("section", "day");
+    ds.setAttribute("aria-label", fmt(d, { weekday: "long", day: "numeric", month: "long" }));
+    var r = el("div", "rail");
+    r.appendChild(el("span", "dow", fmt(d, { weekday: "short" })));
+    r.appendChild(el("span", "dnum", String(asDate(d).getDate())));
+    r.appendChild(el("span", "mon", fmt(d, { month: "short" })));
+    if (d === t) r.appendChild(el("span", "today", "Today"));
+    ds.appendChild(r);
+    var ol = el("ol", "events");
+    dayEvs.forEach(function (e) { ol.appendChild(card(e, cl[e.id])); });
+    ds.appendChild(ol);
+    return ds;
+  }
+
+  /* ---------- saved view ---------- */
+  function renderSaved(box) {
+    var t = today(), shared = state.shared, list;
+    if (shared) list = everyEvent().filter(function (e) { return shared.indexOf(codeOf(e.id)) >= 0 && endOf(e) >= t; });
+    else list = savedEvents();
+    var lost = shared ? shared.length - list.length : 0;
+    var missing = shared ? [] : Object.keys(saved).filter(function (id) { return !everyEvent().some(function (e) { return e.id === id; }); });
+    var evs = list.filter(function (e) { return !isExhibition(e); }).sort(function (a, b) { return a.date.localeCompare(b.date) || byTime(a, b); });
+    var exh = list.filter(isExhibition).sort(function (a, b) { return endOf(a).localeCompare(endOf(b)); });
+
+    if (!list.length && !missing.length) {
+      var em = el("div", "s-empty");
+      em.appendChild(markIcon());
+      em.appendChild(el("h2", null, shared ? "Nothing left on this list" : "Nothing saved yet"));
+      em.appendChild(el("p", null, shared ? "These events have passed or are no longer listed." : "Tap the bookmark on any event or exhibition to keep it here. Your list stays in this browser, and you can share it with a link."));
+      var go = el("a", "ctl primary", "Browse events"); go.href = "#list"; em.appendChild(go);
+      box.appendChild(em); return;
+    }
+    var head = el("div", "x-head");
+    head.appendChild(el("h2", null, shared ? "Shared list" : "Saved"));
+    var bits = [];
+    if (evs.length) bits.push(evs.length + (evs.length === 1 ? " event" : " events"));
+    if (exh.length) bits.push(exh.length + (exh.length === 1 ? " exhibition" : " exhibitions"));
+    head.appendChild(el("p", null, bits.join(" and ")));
+    var acts = el("div", "s-acts");
+    if (shared) {
+      var fresh = list.filter(function (e) { return !isSaved(e.id); });
+      var mine = el("a", "linkish", "My saved list"); mine.href = "#saved"; acts.appendChild(mine);
+      if (fresh.length) {
+        var all = el("button", "ctl primary", fresh.length === list.length ? "Save all" : "Save the other " + fresh.length); all.type = "button";
+        all.addEventListener("click", function () {
+          var ok = true; fresh.forEach(function (e) { ok = setSaved(e, true) && ok; });
+          if (ok) { location.hash = "saved"; toast("Added to your saved list."); } else toast("Your browser isn\u2019t letting this page save. Private windows often block it.");
+        });
+        acts.appendChild(all);
+      }
+    } else if (list.length) {
+      var sb = el("button", "ctl primary", "Share my list"); sb.type = "button";
+      sb.addEventListener("click", function () { shareList(evs.concat(exh), sb); });
+      acts.appendChild(sb);
+    }
+    head.appendChild(acts);
+    box.appendChild(head);
+    if (lost > 0) box.appendChild(el("p", "hint", lost + (lost === 1 ? " event has" : " events have") + " passed or " + (lost === 1 ? "is" : "are") + " no longer listed."));
+
+    if (evs.length) {
+      var days = {}, wrap = el("div", "s-days");
+      evs.forEach(function (e) { var d = e.date < t ? t : e.date; (days[d] = days[d] || []).push(e); });
+      Object.keys(days).sort().forEach(function (d) { wrap.appendChild(daySection(d, days[d])); });
+      box.appendChild(wrap);
+    }
+    if (exh.length) {
+      var sec = el("section", "x-sec"), h = el("h2", null, "Exhibitions"), ul = el("ul", "x-grid");
+      sec.appendChild(h); exh.forEach(function (e) { ul.appendChild(exhCard(e)); }); sec.appendChild(ul); box.appendChild(sec);
+    }
+    missing.forEach(function (id) {
+      var p = el("p", "hint", "\u201C" + (saved[id].t || "A saved event") + "\u201D is no longer listed. It may have been cancelled. ");
+      var b = el("button", "linkish", "Remove"); b.type = "button";
+      b.addEventListener("click", function () { delete saved[id]; writeSaved(); syncSaved(); render(); });
+      p.appendChild(b); box.appendChild(p);
+    });
+    if (!shared) box.appendChild(el("p", "hint", "Saved in this browser only. Clearing your browser data removes the list, so share the link to yourself to keep a copy."));
   }
 
   /* ---------- list view ---------- */
@@ -1156,19 +1354,8 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
         sec.appendChild(el("p", "month-collapsed", "Collapsed. Select the month name to show its events."));
       } else {
         days.forEach(function (d) {
-          var dayEvs = groups[d], cl = clashes(dayEvs);
-          var ds = el("section", "day");
+          var ds = daySection(d, groups[d]);
           ds.id = "d-" + d;
-          ds.setAttribute("aria-label", fmt(d, { weekday: "long", day: "numeric", month: "long" }));
-          var r = el("div", "rail");
-          r.appendChild(el("span", "dow", fmt(d, { weekday: "short" })));
-          r.appendChild(el("span", "dnum", String(asDate(d).getDate())));
-          r.appendChild(el("span", "mon", fmt(d, { month: "short" })));
-          if (d === t) r.appendChild(el("span", "today", "Today"));
-          ds.appendChild(r);
-          var ol = el("ol", "events");
-          dayEvs.forEach(function (e) { ol.appendChild(card(e, cl[e.id])); });
-          ds.appendChild(ol);
           sec.appendChild(ds);
           if (!todayAnchor && d >= t) todayAnchor = ds;
         });
@@ -1212,7 +1399,7 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
     if (/timed|book ahead|booking/i.test(a)) out.push(["Book ahead", ""]);
     if (/\bstudents?\b/i.test(a)) out.push(["Student offer", "good"]);
     if (/open (?:until|to) 2\d[:.]\d\d|\blate\b/i.test(a)) out.push(["Late opening", "good"]);
-    if (isSoldOut(e)) out.push(["Sold out", "soon"]);
+    if (isSoldOut(e)) out.push([isGone(e) ? "Sold out" : "Waitlist only", "soon"]);
     else if (/sold out/i.test(a)) out.push(["Some dates sold out", "soon"]);
     return out;
   }
@@ -1250,7 +1437,7 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
     var b = el("div", "x-body");
     var top = el("div", "card-top"), tm = el("div", "card-top-main");
     tm.appendChild(pips(e));
-    top.appendChild(tm); top.appendChild(shareBtn(e));
+    top.appendChild(tm); top.appendChild(cardActions(e));
     b.appendChild(top);
     b.appendChild(titleInto(el("h3"), e));
     if (e.venue) { var vp = el("p", "org"); var vi = hostIcon(e.hostType); if (vi) vp.appendChild(vi); vp.appendChild(document.createTextNode(e.venue)); b.appendChild(vp); }
@@ -1445,15 +1632,17 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
       function mini(e) {
         var b = el("button", "pl-ev" + (isMust(e) ? " must" : "")); b.type = "button";
         b.style.setProperty("--c", colorOf(e));
+        b.dataset.ev = e.id; if (isSaved(e.id)) b.classList.add("is-saved");
         var top = el("span", "pl-top");
         top.appendChild(el("span", "pl-time", isMulti(e) && !e.start ? "All day" : e.start || "Time TBC"));
+        top.appendChild(markIcon("pl-mark"));
         top.appendChild(el("span", "pl-score", (isMust(e) ? "\u2605 " : "") + e.score + "/6"));
         b.appendChild(top);
         b.appendChild(el("span", "pl-title", e.title));
-        var tag = isSoldOut(e) ? "Sold out" : pick.best === e && pick.count > 1 ? "Top pick" : "";
+        var tag = isSoldOut(e) ? "Waitlist only" : pick.best === e && pick.count > 1 ? "Top pick" : "";
         var ft = el("span", "pl-host", e.host);
         b.appendChild(ft);
-        if (tag) b.appendChild(el("span", "pl-tag" + (tag === "Sold out" ? " out" : ""), tag));
+        if (tag) b.appendChild(el("span", "pl-tag" + (tag === "Waitlist only" ? " out" : ""), tag));
         b.addEventListener("click", function () { openEvent(e, cl[e.id], b); });
         return b;
       }
@@ -1795,12 +1984,15 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
   /* ---------- main render ---------- */
   function setView() {
     var h = (location.hash || "").replace("#", "");
-    state.focus = null;
-    if (h.indexOf("ev-") === 0) {
+    state.focus = null; state.shared = null;
+    if (h.indexOf("list=") === 0) {
+      state.shared = h.slice(5).split(".").filter(function (c, i, a) { return /^[0-9a-z]{1,7}$/.test(c) && a.indexOf(c) === i; }).slice(0, 300);
+      state.view = "saved";
+    } else if (h.indexOf("ev-") === 0) {
       try { state.focus = decodeURIComponent(h.slice(3)); } catch (err) { state.focus = h.slice(3); }
       var fe = data.events.filter(function (x) { return x.id === state.focus; })[0];
       state.view = fe && isExhibition(fe) ? "exhibitions" : "list";
-    } else state.view = (h === "week" || h === "month" || h === "exhibitions") ? h : "list";
+    } else state.view = (h === "week" || h === "month" || h === "exhibitions" || h === "saved") ? h : "list";
     document.body.setAttribute("data-view", state.view);
     Array.prototype.forEach.call(document.querySelectorAll(".tabs a"), function (a) {
       if (a.getAttribute("data-view") === state.view) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
@@ -1813,7 +2005,7 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
     state.themes.forEach(function (k) { items.push([k, function () { state.themes.delete(k); }]); });
     state.hosts.forEach(function (k) { items.push([k, function () { state.hosts.delete(k); }]); });
     state.types.forEach(function (k) { items.push([k, function () { state.types.delete(k); }]); });
-    if (state.hideOnline) items.push(["No online-only", function () { state.hideOnline = false; cbOn.checked = false; }]);
+    if (!state.hideOnline) items.push(["Including online-only", function () { state.hideOnline = true; cbOn.checked = true; }]);
     if (state.q) items.push(["Search: \u201C" + state.q + "\u201D", function () { state.q = ""; document.getElementById("q").value = ""; }]);
     items.forEach(function (it) {
       var b = el("button", "tag"); b.type = "button";
@@ -1828,7 +2020,7 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
       c.addEventListener("click", function () { clearFilters(); render(); });
       row.appendChild(c);
     }
-    var n = state.themes.size + state.types.size + state.hosts.size + (state.hideOnline ? 1 : 0);
+    var n = state.themes.size + state.types.size + state.hosts.size + (state.hideOnline ? 0 : 1);
     var fc = document.getElementById("fcount");
     fc.hidden = !n; fc.textContent = String(n);
     fBtn.setAttribute("aria-label", n ? "Filters, " + n + " active" : "Filters");
@@ -1837,24 +2029,28 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
   function render() {
     var t = today();
     var visible = data.events.filter(passes);
-    var upcomingAll = data.events.filter(function (e) { return !e.restricted && !isExhibition(e) && endOf(e) >= t; }).length;
+    var upcomingAll = data.events.filter(function (e) { return !e.restricted && !isExhibition(e) && endOf(e) >= t && !(state.hideOnline && e.online); }).length;
     var upcomingShown = visible.filter(function (e) { return !isExhibition(e) && endOf(e) >= t; }).length;
     var lvl = SCORE_STEPS.filter(function (s) { return s.v === state.minScore; })[0];
-    var hint = "Showing " + upcomingShown + " of " + upcomingAll + " upcoming events";
+    var hint = "Showing " + upcomingShown + " of " + upcomingAll + " upcoming " + (state.hideOnline ? "in-person " : "") + "events";
     if (state.minScore === 4) hint += " that score 4+ (must-go), plus flagship events whose speakers aren\u2019t announced yet.";
     else if (state.minScore > 0) hint += " that score " + lvl.label + ".";
     else hint += ".";
-    if (state.q && state.minScore > 0) {
-      var keep = state.minScore; state.minScore = 0;
-      var more = data.events.filter(function (e) { return passes(e) && !isExhibition(e) && endOf(e) >= t; }).length - upcomingShown;
-      state.minScore = keep;
-      if (more > 0) hint += more === 1 ? " 1 more result scores lower: choose All to see it." : " " + more + " more results score lower: choose All to see them.";
-    }
-    document.getElementById("hint").textContent = hint;
     renderActive();
+    document.getElementById("hint").textContent = hint;
+    if (state.q && (state.minScore > 0 || state.hideOnline)) {
+      var ks = state.minScore, ko = state.hideOnline; state.minScore = 0; state.hideOnline = false;
+      var more = data.events.filter(function (e) { return passes(e) && !isExhibition(e) && endOf(e) >= t; }).length - upcomingShown;
+      state.minScore = ks; state.hideOnline = ko;
+      if (more > 0) {
+        var hb = el("button", "linkish", "Show " + more + " more (lower-scored or online-only)"); hb.type = "button";
+        hb.addEventListener("click", function () { state.minScore = 0; state.hideOnline = false; cbOn.checked = false; syncScore(); buildHosts(); render(); });
+        document.getElementById("hint").appendChild(document.createTextNode(" ")); document.getElementById("hint").appendChild(hb);
+      }
+    }
     document.getElementById("updated").textContent = data.updated ? "Last checked " + fmt(data.updated, { day: "numeric", month: "long", year: "numeric" }) + "." : "";
-    if (state.view === "exhibitions" && !fPanel.hidden) setPanel(false);
-    ["list", "week", "month", "exhibitions"].forEach(function (v) {
+    if ((state.view === "exhibitions" || state.view === "saved") && !fPanel.hidden) setPanel(false);
+    ["list", "week", "month", "exhibitions", "saved"].forEach(function (v) {
       var box = document.getElementById("view-" + v);
       box.hidden = state.view !== v;
       box.textContent = "";
@@ -1864,6 +2060,7 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
     if (state.view === "week") renderWeek(box, visible);
     else if (state.view === "month") renderMonth(box, visible);
     else if (state.view === "exhibitions") renderExhibitions(box);
+    else if (state.view === "saved") renderSaved(box);
     else renderList(box, visible);
     syncBar();
     if (state.view !== "list") listDays = [];
@@ -1892,7 +2089,11 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
     document.body.setAttribute("data-view", "list");
     main.appendChild(el("p", "empty", "Loading events\u2026"));
     fetch("events.json", { cache: "no-cache" }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (j) {
-      data = { updated: str(j.updated), events: clean(j) };
+      var everything = clean(j);
+      data = { updated: str(j.updated), events: everything.filter(function (e) { return !isGone(e); }), gone: everything.filter(isGone) };
+      var dropped = false; Object.keys(saved).forEach(function (id) { if (saved[id].d && saved[id].d < today()) { delete saved[id]; dropped = true; } });
+      if (dropped) writeSaved();
+      syncSaved();
       if (!data.events.length) throw new Error("empty");
       openOnNextEvents(); buildHosts(); setView(); render(); focusCard();
     }).catch(function () {
