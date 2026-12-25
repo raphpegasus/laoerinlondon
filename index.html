@@ -217,16 +217,11 @@ h2.section { font-stretch: 70%; font-weight: 700; font-size: 1.6rem; margin: 0 0
 .annot.check { border-left-color: var(--warn); color: var(--warn); background: var(--warn-bg); }
 .annot.inferred { color: var(--muted); font-style: italic; }
 
-.more-body { display: none; flex-direction: column; gap: 8px; border-top: 1px solid var(--line); padding-top: 10px; }
-.open .more-body { display: flex; }
+.more { border-top: 1px solid var(--line); padding-top: 8px; }
+.more summary { cursor: pointer; font-size: var(--fs-small); font-weight: 600; color: var(--muted); width: fit-content; }
+@media (hover: hover) { .more summary:hover { color: var(--ink); } }
+.more-body { display: flex; flex-direction: column; gap: 8px; padding-top: 10px; }
 .card-top-main { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; flex: 1; min-width: 0; }
-.card-acts { display: flex; flex: 0 0 auto; align-self: flex-start; }
-.card-acts .share { margin-left: 0; }
-.more-btn[aria-expanded="true"] { color: var(--ink); background: var(--surface-3); }
-.clamp, .card .facts-row dd, .card .note.info > span, .x-access, .x-card .note.info > span { overflow: hidden; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; }
-.card .note.info > span, .x-card .note.info > span { -webkit-line-clamp: 1; }
-.x-access { -webkit-line-clamp: 3; }
-.open .facts-row dd, .open .note.info > span, .open .x-access { display: block !important; overflow: visible; }
 .why { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: var(--fs-small); }
 .part { padding: 1px 8px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface-2); font-weight: 600; }
 .part.zero { color: var(--faint); font-weight: 500; }
@@ -266,7 +261,6 @@ h2.section { font-stretch: 70%; font-weight: 700; font-size: 1.6rem; margin: 0 0
 .pl-eve::after { content: ""; flex: 1; height: 1px; background: var(--line); }
 .evbox { width: min(820px, calc(100vw - 28px)); }
 .evbox .events { margin-top: 14px; }
-.evbox .more-btn { display: none; }
 .evbox .card h3 { margin: 0; font-size: 1.15rem; }
 
 /* ---------- week agenda ---------- */
@@ -451,9 +445,8 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
   .facts { grid-template-columns: 1fr; gap: 0; }
   .facts-row { flex-direction: column; gap: 3px; }
   .facts-row > div { display: grid; grid-template-columns: 66px 1fr; flex: none !important; }
-  .card .f-venue dd, .card .f-access dd { -webkit-line-clamp: 1; }
-  .card:not(.open) .f-format { display: none; }
-  .more-txt, .step-txt { display: none; }
+  .step-txt { display: none; }
+  .more summary { padding: 4px 0; }
   .step { min-width: 42px; justify-content: center; }
   .cal-nav h2 { flex: 1 0 100%; }
   .cal-nav { gap: 8px 6px; }
@@ -567,6 +560,7 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
     <dt>In person</dt><dd><b>+1</b> for events you can attend in person. Online-only events get 0.</dd>
     <dt>Speaker</dt><dd><b>Up to +3.</b> 3 is a head of government, one of the top cabinet jobs, a Nobel laureate, or a name most people know, such as Yuval Noah Harari or Tim Marshall. 2 is another minister, a senior official, a bestselling author or a leading scholar. 1 is an established academic or practitioner. 0 is early-career, or speakers not announced yet.</dd>
     <dt>Rare</dt><dd><b>+1</b> for a flagship annual lecture, a major report launch, a centenary, a rare joint appearance, or a speaker who seldom comes to London. Tours and repeat talks don’t count.</dd>
+    <dt>Paid</dt><dd><b>−1</b> if tickets cost money.</dd>
     <dt>Up close</dt><dd><b>+1</b> if it’s likely under 50 people in a seminar-style room, where you can actually ask a question.</dd>
   </dl>
   <h3>Exhibitions</h3>
@@ -574,18 +568,19 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
     <dt>In person</dt><dd><b>+1</b></dd>
     <dt>Significance</dt><dd><b>Up to +3</b> for how important the objects are.</dd>
     <dt>Rarity</dt><dd><b>Up to +2.</b> 2 is a once-in-a-generation loan or the first major show in decades; 1 is a major temporary show.</dd>
+    <dt>Paid</dt><dd><b>−1</b> if entry costs money.</dd>
   </dl>
   <h3>Labels on events</h3>
   <dl class="howto-list">
     <dt>Speakers TBC</dt><dd>Scored on what’s known so far and rescored once speakers are named. Flagship events still show at 4+.</dd>
     <dt>Day trip</dt><dd>In Oxford or Cambridge, about an hour by train. Only listed when it scores 5 or 6 with a household-name speaker.</dd>
     <dt>Sold out</dt><dd>No tickets left when last checked. Not counted as a must-go, or shown at 4+, unless there’s a waitlist or returns.</dd>
-    <dt>Paid</dt><dd>Tickets cost money. Free events carry no label.</dd>
+    <dt>Paid</dt><dd>Tickets cost money, which takes 1 off the score. Free events carry no label.</dd>
     <dt>Clash</dt><dd>Overlaps another listed event that day. The event says which one.</dd>
     <dt>Check</dt><dd>Something conflicting or changed, such as two different dates or a new speaker. Worth confirming before you go.</dd>
     <dt>Note</dt><dd>A minor detail, such as a room shared only with ticketholders.</dd>
   </dl>
-  <p class="howto-foot">Scores are judgement calls made from each organiser’s listing. Open “Details” on any event to see how its score adds up.</p>
+  <p class="howto-foot">Scores are judgement calls made from each organiser’s listing. Open “Score breakdown and details” on any event to see how its score adds up.</p>
 </dialog>
 
 <footer class="wrap">
@@ -892,7 +887,7 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
   function isSoldOut(e) { return /^\W*(sold out|fully booked)/i.test(e.access); }
   function isPaid(e) {
     if (e.paid === true) return true;
-    if (e.paid === false) return false;
+    if (e.paid === false || /^\W*free\b/i.test(e.access)) return false;
     return /\bpaid\b|\u00A3\s?\d|check price/i.test(e.access);
   }
   function shareUrl(e) {
@@ -977,8 +972,9 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
     var rows = isExhibition(e)
       ? [["In person", p.base], ["Significance", p.significance], ["Rarity", p.rarity]]
       : [[num(p.base) ? "In person" : "Online only", p.base], ["Stature", p.stature], ["Rare", p.rarity], ["Up close", p.intimacy]];
+    if (num(p.paid)) rows.push(["Paid", p.paid]);
     var w = el("div", "why");
-    rows.forEach(function (r) { var v = num(r[1]); w.appendChild(el("span", "part" + (v ? "" : " zero"), r[0] + " +" + v)); });
+    rows.forEach(function (r) { var v = num(r[1]); w.appendChild(el("span", "part" + (v ? "" : " zero"), r[0] + (v < 0 ? " \u2212" + -v : " +" + v))); });
     return w;
   }
   var NOTE_ICONS = {
@@ -1042,9 +1038,11 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
     p.appendChild(document.createTextNode(text));
     return p;
   }
-  function moreBody(e, extraFacts) {
+  function moreSection(e, extraFacts) {
+    var d = el("details", "more"); d.open = state.open.has(e.id);
+    d.addEventListener("toggle", function () { if (d.open) state.open.add(e.id); else state.open.delete(e.id); });
+    var sm = el("summary"); sm.appendChild(icon("bars", "bars")); sm.appendChild(document.createTextNode("Score breakdown and details")); d.appendChild(sm);
     var body = el("div", "more-body");
-    body.id = "more-" + e.id;
     var dl = el("dl", "facts");
     (extraFacts || []).forEach(function (f) { if (!f[1]) return; dl.appendChild(el("dt", null, f[0])); dl.appendChild(el("dd", null, f[1])); });
     if (dl.children.length) body.appendChild(dl);
@@ -1052,24 +1050,8 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
     if (e.scoreNote) body.appendChild(annot("inferred", "Why:", e.scoreNote));
     var how = el("button", "linkish", "How scores work"); how.type = "button"; how.setAttribute("data-howto", "");
     body.appendChild(how);
-    return body;
-  }
-  /* Closed cards trim long text to a line or two; opening one shows everything. */
-  function actions(e, box) {
-    var w = el("div", "card-acts");
-    var b = el("button", "share more-btn"); b.type = "button";
-    b.appendChild(icon("bars")); b.appendChild(el("span", "more-txt", "Details"));
-    b.setAttribute("aria-controls", "more-" + e.id);
-    function sync() {
-      var on = state.open.has(e.id);
-      box.classList.toggle("open", on);
-      b.setAttribute("aria-expanded", on ? "true" : "false");
-      b.setAttribute("aria-label", (on ? "Hide" : "Show") + " details for " + e.title);
-    }
-    b.addEventListener("click", function () { if (state.open.has(e.id)) state.open.delete(e.id); else state.open.add(e.id); sync(); });
-    sync();
-    w.appendChild(b); w.appendChild(shareBtn(e));
-    return w;
+    d.appendChild(body);
+    return d;
   }
   function card(e, clashWith) {
     var t = today();
@@ -1089,7 +1071,7 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
     if (isPaid(e)) top.appendChild(el("span", "badge paid", "Paid"));
     if (e.online) top.appendChild(el("span", "badge", "Online only"));
     if (isMulti(e)) top.appendChild(el("span", "badge", "Until " + fmt(e.endDate, { weekday: "short", day: "numeric", month: "short" })));
-    topRow.appendChild(top); topRow.appendChild(actions(e, li));
+    topRow.appendChild(top); topRow.appendChild(shareBtn(e));
     b.appendChild(topRow);
 
     var head = el("div", "card-head");
@@ -1115,7 +1097,7 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
     if (e.notes) notes.appendChild(noteLine(e.notes));
     if (notes.children.length) b.appendChild(notes);
 
-    b.appendChild(moreBody(e, [["About", e.format], ["Type", e.type]]));
+    b.appendChild(moreSection(e, [["About", e.format], ["Type", e.type]]));
     li.appendChild(b);
     return li;
   }
@@ -1268,7 +1250,7 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
     var b = el("div", "x-body");
     var top = el("div", "card-top"), tm = el("div", "card-top-main");
     tm.appendChild(pips(e));
-    top.appendChild(tm); top.appendChild(actions(e, li));
+    top.appendChild(tm); top.appendChild(shareBtn(e));
     b.appendChild(top);
     b.appendChild(titleInto(el("h3"), e));
     if (e.venue) { var vp = el("p", "org"); var vi = hostIcon(e.hostType); if (vi) vp.appendChild(vi); vp.appendChild(document.createTextNode(e.venue)); b.appendChild(vp); }
@@ -1276,7 +1258,7 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
     if (bs.length) { var bw = el("div", "x-badges"); bs.forEach(function (x) { bw.appendChild(el("span", "badge" + (x[1] ? " " + x[1] : ""), x[0])); }); b.appendChild(bw); }
     if (e.access) b.appendChild(el("p", "x-access", e.access));
     if (e.notes) b.appendChild(noteLine(e.notes));
-    b.appendChild(moreBody(e, []));
+    b.appendChild(moreSection(e, []));
     li.appendChild(b);
     return li;
   }
@@ -1862,6 +1844,12 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
     if (state.minScore === 4) hint += " that score 4+ (must-go), plus flagship events whose speakers aren\u2019t announced yet.";
     else if (state.minScore > 0) hint += " that score " + lvl.label + ".";
     else hint += ".";
+    if (state.q && state.minScore > 0) {
+      var keep = state.minScore; state.minScore = 0;
+      var more = data.events.filter(function (e) { return passes(e) && !isExhibition(e) && endOf(e) >= t; }).length - upcomingShown;
+      state.minScore = keep;
+      if (more > 0) hint += more === 1 ? " 1 more result scores lower: choose All to see it." : " " + more + " more results score lower: choose All to see them.";
+    }
     document.getElementById("hint").textContent = hint;
     renderActive();
     document.getElementById("updated").textContent = data.updated ? "Last checked " + fmt(data.updated, { day: "numeric", month: "long", year: "numeric" }) + "." : "";

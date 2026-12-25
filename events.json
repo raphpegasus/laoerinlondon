@@ -18,10 +18,11 @@
    "org": "Tate Modern",
    "paid": true,
    "provisional": false,
-   "score": 6,
+   "score": 5,
    "scoreNote": "Rarity: first major UK Kahlo exhibition in over twenty years.",
    "scoreParts": {
     "base": 1,
+    "paid": -1,
     "rarity": 2,
     "significance": 3
    },
@@ -77,10 +78,11 @@
    "org": "British Museum",
    "paid": true,
    "provisional": false,
-   "score": 6,
+   "score": 5,
    "scoreNote": "Rarity: historic loan from France.",
    "scoreParts": {
     "base": 1,
+    "paid": -1,
     "rarity": 2,
     "significance": 3
    },
@@ -135,10 +137,11 @@
    "org": "British Museum",
    "paid": true,
    "provisional": false,
-   "score": 5,
+   "score": 4,
    "scoreNote": "Rarity: first major Korea exhibition at the British Museum in over 40 years.",
    "scoreParts": {
     "base": 1,
+    "paid": -1,
     "rarity": 2,
     "significance": 2
    },
@@ -166,10 +169,11 @@
    "org": "Royal Academy of Arts",
    "paid": true,
    "provisional": false,
-   "score": 3,
+   "score": 2,
    "scoreNote": "Rarity: major temporary show.",
    "scoreParts": {
     "base": 1,
+    "paid": -1,
     "rarity": 1,
     "significance": 1
    },
@@ -197,10 +201,11 @@
    "org": "National Gallery",
    "paid": true,
    "provisional": false,
-   "score": 5,
+   "score": 4,
    "scoreNote": "Rescored. Rarity: the gallery calls it the most significant Renoir exhibition in the UK for 20 years.",
    "scoreParts": {
     "base": 1,
+    "paid": -1,
     "rarity": 2,
     "significance": 2
    },
@@ -228,10 +233,11 @@
    "org": "Tate Britain",
    "paid": true,
    "provisional": false,
-   "score": 4,
+   "score": 3,
    "scoreNote": "Rarity: major temporary show.",
    "scoreParts": {
     "base": 1,
+    "paid": -1,
     "rarity": 1,
     "significance": 2
    },
@@ -286,10 +292,11 @@
    "org": "Dulwich Picture Gallery",
    "paid": true,
    "provisional": false,
-   "score": 4,
+   "score": 3,
    "scoreNote": "Major temporary show; closes 17 Jan.",
    "scoreParts": {
     "base": 1,
+    "paid": -1,
     "rarity": 1,
     "significance": 2
    },
@@ -345,10 +352,11 @@
    "org": "V&A",
    "paid": true,
    "provisional": false,
-   "score": 5,
+   "score": 4,
    "scoreNote": "Rarity: first UK exhibition on the city’s full history.",
    "scoreParts": {
     "base": 1,
+    "paid": -1,
     "rarity": 2,
     "significance": 2
    },
@@ -376,10 +384,11 @@
    "org": "Royal Academy of Arts",
    "paid": true,
    "provisional": false,
-   "score": 4,
+   "score": 3,
    "scoreNote": "Rarity: major temporary show.",
    "scoreParts": {
     "base": 1,
+    "paid": -1,
     "rarity": 1,
     "significance": 2
    },
@@ -406,10 +415,11 @@
    "org": "National Gallery",
    "paid": true,
    "provisional": false,
-   "score": 6,
+   "score": 5,
    "scoreNote": "Rarity: first time all ten portraits are shown together.",
    "scoreParts": {
     "base": 1,
+    "paid": -1,
     "rarity": 2,
     "significance": 3
    },
@@ -992,11 +1002,12 @@
    "org": "Irish Cultural Centre Hammersmith",
    "paid": true,
    "provisional": false,
-   "score": 3,
+   "score": 2,
    "scoreNote": "Stature: Lord Dubs, former minister, Labour peer and Kindertransport refugee.",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
+    "paid": -1,
     "rarity": 0,
     "stature": 2
    },
@@ -1025,11 +1036,12 @@
    "org": "Conway Hall Ethical Society",
    "paid": true,
    "provisional": false,
-   "score": 2,
+   "score": 1,
    "scoreNote": "Rescored: speaker named (Farhan Samanani, KCL lecturer).",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
+    "paid": -1,
     "rarity": 0,
     "stature": 1
    },
@@ -1331,11 +1343,12 @@
    "org": "Visible Justice at the Institute of Contemporary Arts",
    "paid": true,
    "provisional": false,
-   "score": 3,
+   "score": 2,
    "scoreNote": "Stature: Tareq Baconi.",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
+    "paid": -1,
     "rarity": 0,
     "stature": 2
    },
@@ -1364,11 +1377,12 @@
    "org": "Backstory Bookshop",
    "paid": true,
    "provisional": false,
-   "score": 4,
+   "score": 3,
    "scoreNote": "Stature: Ed Conway. Up close: bookshop event (inferred).",
    "scoreParts": {
     "base": 1,
     "intimacy": 1,
+    "paid": -1,
     "rarity": 0,
     "stature": 2
    },
@@ -1804,11 +1818,12 @@
    "org": "Treadwell’s Books",
    "paid": true,
    "provisional": false,
-   "score": 3,
+   "score": 2,
    "scoreNote": "Stature: Robin Douglas, scholar and author. Up close: bookshop event (inferred).",
    "scoreParts": {
     "base": 1,
     "intimacy": 1,
+    "paid": -1,
     "rarity": 0,
     "stature": 1
    },
@@ -2005,11 +2020,12 @@
    "org": "British Museum (Korea exhibition programme)",
    "paid": true,
    "provisional": false,
-   "score": 3,
+   "score": 2,
    "scoreNote": "Stature: internationally known Korean artist.",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
+    "paid": -1,
     "rarity": 0,
     "stature": 2
    },
@@ -2039,11 +2055,12 @@
    "org": "Irish Cultural Centre Hammersmith",
    "paid": true,
    "provisional": false,
-   "score": 2,
+   "score": 1,
    "scoreNote": "Stature: James Hawes.",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
+    "paid": -1,
     "rarity": 0,
     "stature": 1
    },
@@ -2340,11 +2357,12 @@
    "org": "Intelligence Squared",
    "paid": true,
    "provisional": false,
-   "score": 4,
+   "score": 3,
    "scoreNote": "",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
+    "paid": -1,
     "rarity": 0,
     "stature": 3
    },
@@ -2945,11 +2963,12 @@
    "org": "Intelligence Squared",
    "paid": true,
    "provisional": false,
-   "score": 4,
+   "score": 3,
    "scoreNote": "No rarity point: part of a UK tour.",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
+    "paid": -1,
     "rarity": 0,
     "stature": 3
    },
@@ -3237,11 +3256,12 @@
    "org": "How To Academy",
    "paid": true,
    "provisional": false,
-   "score": 2,
+   "score": 1,
    "scoreNote": "Stature: Michael Sheridan, foreign correspondent and author.",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
+    "paid": -1,
     "rarity": 0,
     "stature": 1
    },
@@ -3334,11 +3354,12 @@
    "org": "5x15 at Conway Hall",
    "paid": true,
    "provisional": false,
-   "score": 3,
+   "score": 2,
    "scoreNote": "Stature: Rutger Bregman, bestselling author and 2025 Reith Lecturer. No rarity point: book-launch tour.",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
+    "paid": -1,
     "rarity": 0,
     "stature": 2
    },
@@ -3371,11 +3392,12 @@
    "org": "The Spectator",
    "paid": true,
    "provisional": false,
-   "score": 4,
+   "score": 3,
    "scoreNote": "Stature: former cabinet ministers (Gove, Kwarteng). Caught by headliner sweep.",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
+    "paid": -1,
     "rarity": 0,
     "stature": 3
    },
@@ -3440,11 +3462,12 @@
    "org": "Irish Cultural Centre Hammersmith",
    "paid": true,
    "provisional": false,
-   "score": 2,
+   "score": 1,
    "scoreNote": "Stature: Kevin Toolis.",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
+    "paid": -1,
     "rarity": 0,
     "stature": 1
    },
@@ -4077,11 +4100,12 @@
    "org": "JW3",
    "paid": true,
    "provisional": false,
-   "score": 3,
+   "score": 2,
    "scoreNote": "Stature: Marc David Baer (LSE).",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
+    "paid": -1,
     "rarity": 0,
     "stature": 2
    },
@@ -4141,11 +4165,12 @@
    "org": "Southbank Centre",
    "paid": true,
    "provisional": false,
-   "score": 5,
+   "score": 4,
    "scoreNote": "Stature: Mary Beard. Rarity: 125th anniversary.",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
+    "paid": -1,
     "rarity": 1,
     "stature": 3
    },
@@ -4207,11 +4232,12 @@
    "org": "How To Academy",
    "paid": true,
    "provisional": false,
-   "score": 2,
+   "score": 1,
    "scoreNote": "Online only. Stature: Giles Milton.",
    "scoreParts": {
     "base": 0,
     "intimacy": 0,
+    "paid": -1,
     "rarity": 0,
     "stature": 2
    },
@@ -4275,11 +4301,12 @@
    "org": "How To Academy",
    "paid": true,
    "provisional": false,
-   "score": 2,
+   "score": 1,
    "scoreNote": "",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
+    "paid": -1,
     "rarity": 0,
     "stature": 1
    },
@@ -4406,11 +4433,12 @@
    "org": "Intelligence Squared",
    "paid": true,
    "provisional": false,
-   "score": 2,
+   "score": 1,
    "scoreNote": "",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
+    "paid": -1,
     "rarity": 0,
     "stature": 1
    },
@@ -4439,11 +4467,12 @@
    "org": "Backstory Bookshop",
    "paid": true,
    "provisional": false,
-   "score": 4,
+   "score": 3,
    "scoreNote": "Stature: deputy editor of The Economist. Up close: bookshop event (inferred).",
    "scoreParts": {
     "base": 1,
     "intimacy": 1,
+    "paid": -1,
     "rarity": 0,
     "stature": 2
    },
@@ -4645,11 +4674,12 @@
    "org": "Jewish Book Week at Kings Place",
    "paid": true,
    "provisional": false,
-   "score": 3,
+   "score": 2,
    "scoreNote": "Stature: Simon Sebag Montefiore, bestselling historian. No rarity point: book tour.",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
+    "paid": -1,
     "rarity": 0,
     "stature": 2
    },
@@ -4969,11 +4999,12 @@
    "org": "How To Academy",
    "paid": true,
    "provisional": false,
-   "score": 1,
+   "score": 0,
    "scoreNote": "Online only. Stature: investigative journalists.",
    "scoreParts": {
     "base": 0,
     "intimacy": 0,
+    "paid": -1,
     "rarity": 0,
     "stature": 1
    },
@@ -5308,11 +5339,12 @@
    "org": "How To Academy",
    "paid": true,
    "provisional": false,
-   "score": 1,
+   "score": 0,
    "scoreNote": "Online only. Stature: Alice Rio.",
    "scoreParts": {
     "base": 0,
     "intimacy": 0,
+    "paid": -1,
     "rarity": 0,
     "stature": 1
    },
@@ -5477,10 +5509,11 @@
    "org": "National Portrait Gallery",
    "paid": true,
    "provisional": false,
-   "score": 3,
+   "score": 2,
    "scoreNote": "Rarity: major temporary show.",
    "scoreParts": {
     "base": 1,
+    "paid": -1,
     "rarity": 1,
     "significance": 1
    },
@@ -5639,11 +5672,12 @@
    "org": "Intelligence Squared",
    "paid": true,
    "provisional": false,
-   "score": 5,
+   "score": 4,
    "scoreNote": "Stature: Nobel laureate. Rarity: based in Canada and rarely speaks in London.",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
+    "paid": -1,
     "rarity": 1,
     "stature": 3
    },
@@ -5743,11 +5777,12 @@
    "org": "Intelligence Squared",
    "paid": true,
    "provisional": false,
-   "score": 5,
+   "score": 4,
    "scoreNote": "Rarity: rare joint appearance.",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
+    "paid": -1,
     "rarity": 1,
     "stature": 3
    },
@@ -5845,11 +5880,12 @@
    "org": "How To Academy",
    "paid": true,
    "provisional": false,
-   "score": 1,
+   "score": 0,
    "scoreNote": "Online only. Stature: John Dickie.",
    "scoreParts": {
     "base": 0,
     "intimacy": 0,
+    "paid": -1,
     "rarity": 0,
     "stature": 1
    },
@@ -6012,11 +6048,12 @@
    "org": "Intelligence Squared",
    "paid": true,
    "provisional": false,
-   "score": 4,
+   "score": 3,
    "scoreNote": "",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
+    "paid": -1,
     "rarity": 0,
     "stature": 3
    },
@@ -6047,11 +6084,12 @@
    "org": "Intelligence Squared",
    "paid": true,
    "provisional": false,
-   "score": 5,
+   "score": 4,
    "scoreNote": "Stature: head of the ECB. Rarity: based abroad, rarely speaks in London.",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
+    "paid": -1,
     "rarity": 1,
     "stature": 3
    },
@@ -6118,11 +6156,12 @@
    "org": "Intelligence Squared",
    "paid": true,
    "provisional": false,
-   "score": 4,
+   "score": 3,
    "scoreNote": "Stature: Peter Frankopan. Tour stop, so no rarity point.",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
+    "paid": -1,
     "rarity": 0,
     "stature": 3
    },
@@ -6152,11 +6191,12 @@
    "org": "Intelligence Squared",
    "paid": true,
    "provisional": false,
-   "score": 4,
+   "score": 3,
    "scoreNote": "",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
+    "paid": -1,
     "rarity": 0,
     "stature": 3
    },
@@ -6186,11 +6226,12 @@
    "org": "How To Academy",
    "paid": true,
    "provisional": false,
-   "score": 4,
+   "score": 3,
    "scoreNote": "Stature: UK household name.",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
+    "paid": -1,
     "rarity": 0,
     "stature": 3
    },
@@ -6354,10 +6395,11 @@
    "org": "Tate Modern",
    "paid": true,
    "provisional": false,
-   "score": 5,
+   "score": 4,
    "scoreNote": "Rarity: major temporary show; the gallery’s first on Monet.",
    "scoreParts": {
     "base": 1,
+    "paid": -1,
     "rarity": 1,
     "significance": 3
    },
@@ -6624,11 +6666,12 @@
    "org": "Intelligence Squared",
    "paid": true,
    "provisional": false,
-   "score": 3,
+   "score": 2,
    "scoreNote": "Stature: Lyse Doucet.",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
+    "paid": -1,
     "rarity": 0,
     "stature": 2
    },
@@ -6660,11 +6703,12 @@
    "org": "Southbank Centre",
    "paid": true,
    "provisional": false,
-   "score": 5,
+   "score": 4,
    "scoreNote": "Stature: Nobel laureate. Rarity: launch of a new novel; rarely appears in public.",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
+    "paid": -1,
     "rarity": 1,
     "stature": 3
    },
@@ -6733,11 +6777,12 @@
    "org": "Intelligence Squared",
    "paid": true,
    "provisional": false,
-   "score": 3,
+   "score": 2,
    "scoreNote": "",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
+    "paid": -1,
     "rarity": 0,
     "stature": 2
    },
@@ -6802,11 +6847,12 @@
    "org": "Intelligence Squared",
    "paid": true,
    "provisional": false,
-   "score": 4,
+   "score": 3,
    "scoreNote": "Stature: Tim Marshall. Tour stop, so no rarity point.",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
+    "paid": -1,
     "rarity": 0,
     "stature": 3
    },
@@ -6840,11 +6886,12 @@
    "org": "Chatham House",
    "paid": true,
    "provisional": false,
-   "score": 5,
+   "score": 4,
    "scoreNote": "Stature: Deborah Meaden (household name). Rarity: Chatham House’s flagship annual climate and energy summit.",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
+    "paid": -1,
     "rarity": 1,
     "stature": 3
    },
@@ -6974,11 +7021,12 @@
    "org": "How To Academy",
    "paid": true,
    "provisional": false,
-   "score": 2,
+   "score": 1,
    "scoreNote": "Stature: Antonia Senior.",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
+    "paid": -1,
     "rarity": 0,
     "stature": 1
    },
@@ -7040,10 +7088,11 @@
    "org": "National Portrait Gallery",
    "paid": true,
    "provisional": false,
-   "score": 4,
+   "score": 3,
    "scoreNote": "Rarity: centenary show, mostly new to the UK.",
    "scoreParts": {
     "base": 1,
+    "paid": -1,
     "rarity": 1,
     "significance": 2
    },
@@ -7168,11 +7217,12 @@
    "org": "Adelphi Theatre",
    "paid": true,
    "provisional": false,
-   "score": 4,
+   "score": 3,
    "scoreNote": "Stature: former Defence Secretary and broadcaster.",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
+    "paid": -1,
     "rarity": 0,
     "stature": 3
    },
@@ -7201,11 +7251,12 @@
    "org": "RUSI",
    "paid": true,
    "provisional": true,
-   "score": 1,
+   "score": 0,
    "scoreNote": "",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
+    "paid": -1,
     "rarity": 0,
     "stature": 0
    },
@@ -7341,11 +7392,12 @@
    "org": "Chatham House",
    "paid": true,
    "provisional": false,
-   "score": 4,
+   "score": 3,
    "scoreNote": "Stature: Kanishka Narayan MP, serving minister, and Robert Staiger, WTO chief economist. Rarity: Chatham House’s flagship annual trade conference.",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
+    "paid": -1,
     "rarity": 1,
     "stature": 2
    },
@@ -7444,10 +7496,11 @@
    "org": "National Gallery",
    "paid": true,
    "provisional": false,
-   "score": 4,
+   "score": 3,
    "scoreNote": "Rarity: major temporary show.",
    "scoreParts": {
     "base": 1,
+    "paid": -1,
     "rarity": 1,
     "significance": 2
    },
@@ -7507,11 +7560,12 @@
    "org": "How To Academy and Fane",
    "paid": true,
    "provisional": false,
-   "score": 4,
+   "score": 3,
    "scoreNote": "Stature: household-name broadcaster. Tour stop, so no rarity point.",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
+    "paid": -1,
     "rarity": 0,
     "stature": 3
    },
@@ -7646,11 +7700,12 @@
    "org": "Intelligence Squared",
    "paid": true,
    "provisional": false,
-   "score": 3,
+   "score": 2,
    "scoreNote": "Stature: Amelia Gentleman.",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
+    "paid": -1,
     "rarity": 0,
     "stature": 2
    },
@@ -7682,11 +7737,12 @@
    "org": "Intelligence Squared",
    "paid": true,
    "provisional": false,
-   "score": 3,
+   "score": 2,
    "scoreNote": "Stature: Tim Harford, economics broadcaster and bestselling author. No rarity point: tour date.",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
+    "paid": -1,
     "rarity": 0,
     "stature": 2
    },
@@ -7751,10 +7807,11 @@
    "org": "Royal Academy of Arts",
    "paid": true,
    "provisional": false,
-   "score": 4,
+   "score": 3,
    "scoreNote": "Rarity: major temporary show.",
    "scoreParts": {
     "base": 1,
+    "paid": -1,
     "rarity": 1,
     "significance": 2
    },
@@ -7882,11 +7939,12 @@
    "org": "How To Academy",
    "paid": true,
    "provisional": false,
-   "score": 4,
+   "score": 3,
    "scoreNote": "Stature: Michael Pollan, bestselling author. Rarity: based in California.",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
+    "paid": -1,
     "rarity": 1,
     "stature": 2
    },
@@ -7947,11 +8005,12 @@
    "org": "How To Academy",
    "paid": true,
    "provisional": false,
-   "score": 4,
+   "score": 3,
    "scoreNote": "Stature: director of the Pompeii Archaeological Park. Rarity: based in Italy.",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
+    "paid": -1,
     "rarity": 1,
     "stature": 2
    },
@@ -7982,11 +8041,12 @@
    "org": "How To Academy",
    "paid": true,
    "provisional": false,
-   "score": 3,
+   "score": 2,
    "scoreNote": "Stature: Ben Macintyre, bestselling spy historian.",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
+    "paid": -1,
     "rarity": 0,
     "stature": 2
    },
@@ -8017,10 +8077,11 @@
    "org": "Tate Britain",
    "paid": true,
    "provisional": false,
-   "score": 5,
+   "score": 4,
    "scoreNote": "Rarity: first major survey for more than twenty years.",
    "scoreParts": {
     "base": 1,
+    "paid": -1,
     "rarity": 2,
     "significance": 2
    },
@@ -8047,11 +8108,12 @@
    "org": "How To Academy",
    "paid": true,
    "provisional": false,
-   "score": 3,
+   "score": 2,
    "scoreNote": "Stature: Max Hastings, bestselling military historian and former newspaper editor.",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
+    "paid": -1,
     "rarity": 0,
     "stature": 2
    },
@@ -8113,11 +8175,12 @@
    "org": "Intelligence Squared",
    "paid": true,
    "provisional": false,
-   "score": 4,
+   "score": 3,
    "scoreNote": "Stature: Barbara Kingsolver and Maggie O’Farrell, prize-winning novelists. Rarity: rare joint appearance; Kingsolver is US-based.",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
+    "paid": -1,
     "rarity": 1,
     "stature": 2
    },
@@ -8215,11 +8278,12 @@
    "org": "How To Academy",
    "paid": true,
    "provisional": false,
-   "score": 3,
+   "score": 2,
    "scoreNote": "Stature: William Dalrymple, bestselling historian and broadcaster.",
    "scoreParts": {
     "base": 1,
     "intimacy": 0,
+    "paid": -1,
     "rarity": 0,
     "stature": 2
    },
@@ -8280,10 +8344,11 @@
    "org": "Tate Britain",
    "paid": true,
    "provisional": false,
-   "score": 4,
+   "score": 3,
    "scoreNote": "Rarity: major temporary show.",
    "scoreParts": {
     "base": 1,
+    "paid": -1,
     "rarity": 1,
     "significance": 2
    },
