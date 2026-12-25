@@ -240,6 +240,7 @@ h2.section { font-stretch: 70%; font-weight: 700; font-size: 1.6rem; margin: 0 0
 .panel .events { margin-top: 10px; }
 
 /* ---------- week columns ---------- */
+.cal-nav + .hint { margin: 0 0 12px; }
 .pl { display: grid; }
 .pl-day { min-width: 0; padding: 10px 8px 14px; display: flex; flex-direction: column; gap: 7px; }
 .pl-day + .pl-day { border-left: 1px solid var(--line); }
@@ -474,6 +475,8 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
   .facts-row { flex-direction: column; gap: 3px; }
   .facts-row > div { display: grid; grid-template-columns: 66px 1fr; flex: none !important; }
   .step-txt { display: none; }
+  #view-week .scroll { scroll-snap-type: x proximity; }
+  .pl-day { scroll-snap-align: start; }
   .s-acts { margin-left: 0; width: 100%; }
   .s-acts .primary { order: -1; }
   .s-count { margin-left: 4px; }
@@ -717,7 +720,7 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
     hideOnline: true,
     weekStart: mondayOf(today()),
     monthStart: monthKey(today()) + "-01",
-    weekMode: narrow() ? "agenda" : "grid",
+    weekMode: "grid",
     selectedDay: null,
     shut: new Set(),
     shutWhileFiltering: new Set(),
@@ -1618,7 +1621,7 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
   }
   function renderWeekGrid(box, days, perDay) {
     var t = today(), scroll = el("div", "scroll"), g = el("div", "pl");
-    g.style.gridTemplateColumns = "repeat(" + days.length + ", minmax(140px, 1fr))";
+    g.style.gridTemplateColumns = "repeat(" + days.length + ", minmax(" + (narrow() ? "43vw" : "140px") + ", 1fr))";
     days.forEach(function (d, i) {
       var evs = perDay[i], cl = clashes(evs), pick = bestEvening(evs);
       var col = el("section", "pl-day" + (d < t ? " past" : "") + (d === t ? " is-today" : ""));
@@ -1655,6 +1658,10 @@ footer p { margin: 0 0 8px; max-width: 72ch; }
     });
     scroll.appendChild(g);
     box.appendChild(scroll);
+    /* When the columns scroll sideways, start at today, or at the first day with something on. */
+    var at = days.indexOf(t);
+    if (at < 0) at = perDay.findIndex(function (p) { return p.length > 0; });
+    if (at > 0 && scroll.scrollWidth > scroll.clientWidth) scroll.scrollLeft = g.children[at].offsetLeft - g.offsetLeft;
   }
   /* One event, in full, over the week view. */
   var evBox = document.getElementById("evbox"), evReturn = null;
